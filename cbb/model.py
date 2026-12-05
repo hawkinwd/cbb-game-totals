@@ -179,3 +179,23 @@ def build_site(games, today=None):
         "dates": [{"date": k, "n": len(days[k]["games"])} for k in sorted(days)],
     }
     return index, days
+
+def results(games, days):
+    """This season's finished games that had a pick, in the shape criteria are scored on.
+
+    One row per game: [diff, games over (K11), L10 o% (K10), result], where result is 'O' / 'U' for the
+    final total vs the game's saved line, or 'P' for a push. "Games over" is None when none of the ten
+    previous games had a saved line (nothing to count), so criteria on it can't match.
+    """
+    rows = []
+    for date in sorted(days):
+        for r in days[date]["games"]:
+            if r["pick"] is None:
+                continue
+            g = games[r["id"]]
+            if not g["completed"] or g["away"]["score"] is None or g["home"]["score"] is None:
+                continue
+            total = g["away"]["score"] + g["home"]["score"]
+            result = "O" if total > r["line"] else ("U" if total < r["line"] else "P")
+            rows.append([r["diff"], r["g_over"] if r["g_known"] else None, r["l10"], result])
+    return rows

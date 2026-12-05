@@ -1,0 +1,12 @@
+# Cloudflare Worker that stores the shared criteria list (free plan). See worker/README.md.
+name = "cbb-criteria"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "CRITERIA"
+id = "f8203f0389494250a5e5294e3b67c461"   # from: npx wrangler kv namespace create CRITERIA
+
+[vars]
+# Sites allowed to call this from a browser (comma-separated, no trailing slash).
+ALLOWED_ORIGINS = "https://hawkinwd.github.io,http://localhost:8000"

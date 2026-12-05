@@ -26,3 +26,8 @@ SLATE_DAYS_AHEAD = 2
 
 # Games with these ESPN statuses are not shown on the slate.
 HIDDEN_STATUSES = {"STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_CANCELLED"}
+
+# Criteria seed (from the workbook's "Criteria Performance" sheet) and last season's games (its "Database"
+# sheet). The build turns these into docs/data/criteria_default.json and docs/data/history_25_26.json.
+SEED_CRITERIA = ROOT / "seed" / "criteria_seed.json"
+SEED_HISTORY = ROOT / "seed" / "database_25_26.csv"

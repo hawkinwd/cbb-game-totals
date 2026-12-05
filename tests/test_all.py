@@ -230,3 +230,90 @@ class EspnParsing(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+def run_js(payload):
+    """Run the site's criteria.js (via node) on payload; returns its JSON output."""
+    import shutil
+    import subprocess
+    import tempfile
+    node = shutil.which("node")
+    if not node:
+        raise unittest.SkipTest("node not installed")
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
+        json.dump(payload, fh)
+    out = subprocess.run([node, str(Path(__file__).parent / "criteria_eval.js"), fh.name],
+                         capture_output=True, text=True, check=True)
+    Path(fh.name).unlink()
+    return json.loads(out.stdout)
+
+
+class Criteria(unittest.TestCase):
+    """The site's criteria evaluator (docs/criteria.js) against the workbook."""
+
+    def test_reproduces_criteria_performance_sheet(self):
+        from cbb import config, seed
+        sheet = json.loads(config.SEED_CRITERIA.read_text())
+        crit = seed.default_criteria()
+        out = run_js({"criteria": crit, "data": seed.history()})
+        for s, c, p in zip(sheet, crit, out["performance"]):
+            self.assertEqual((p["games"], p["won"]), (s["sheet_games"], s["sheet_won"]), s["text"])
+        # Spot-check the units formula against the sheet (column I): 59-41 -> 10.76
+        self.assertAlmostEqual(out["performance"][0]["units"], 10.7647, places=3)
+
+    def test_display_text_matches_sheet(self):
+        from cbb import config, seed
+        sheet = json.loads(config.SEED_CRITERIA.read_text())
+        out = run_js({"criteria": seed.default_criteria(), "data": seed.history()})
+        for s, t in zip(sheet, out["text"]):
+            if "text_override" not in s:  # those two were corrected from >60% to >=60%
+                self.assertEqual(t.replace(" ", ""), s["text"].replace(" ", ""))
+
+    def test_strictness_and_missing_values(self):
+        crit = [
+            {"id": "gt", "direction": "O", "conditions": [{"field": "diff", "op": ">", "value": 7}]},
+            {"id": "ge", "direction": "O", "conditions": [{"field": "diff", "op": ">=", "value": 7}]},
+            {"id": "pct", "direction": "O", "conditions": [{"field": "l10_over_pct", "op": ">=", "value": 0.7}]},
+            {"id": "cnt", "direction": "U", "conditions": [{"field": "l10_over_count", "op": "<=", "value": 3}]},
+        ]
+        games = [
+            {"pick": "o", "diff": 7.0, "g_over": 7, "g_known": 10, "l10": 0.7},   # exactly on every threshold
+            {"pick": "u", "diff": 9.0, "g_over": 0, "g_known": 0, "l10": 0.69},   # no saved lines -> count unknown
+            {"pick": None, "line": None, "g_over": 0, "g_known": 10},               # no pick -> nothing fires
+        ]
+        out = run_js({"criteria": crit, "data": {"fields": ["diff", "l10_over_count", "l10_over_pct", "result"],
+                                                 "rows": [[7.0, 7, 0.7, "O"], [8.0, 7, 0.7, "P"], [8.0, 2, 0.5, "U"]]},
+                      "games": games})
+        self.assertEqual(out["fires"], [["ge", "pct"], ["gt", "ge"], []])
+        # pushes are left out; won = result equals the direction
+        perf = {c["id"]: p for c, p in zip(crit, out["performance"])}
+        self.assertEqual((perf["ge"]["games"], perf["ge"]["won"]), (2, 1))
+        self.assertEqual((perf["cnt"]["games"], perf["cnt"]["won"]), (1, 1))
+
+    def test_validation(self):
+        ok = {"direction": "U", "status": "normal", "conditions": [{"field": "diff", "op": "<", "value": -9}]}
+        bad = [
+            dict(ok, direction="X"),
+            dict(ok, conditions=[]),
+            dict(ok, conditions=[{"field": "diff", "op": "<", "value": 1}, {"field": "diff", "op": ">", "value": -1}]),
+            dict(ok, conditions=[{"field": "l10_over_count", "op": ">=", "value": 11}]),
+            dict(ok, conditions=[{"field": "l10_over_pct", "op": ">=", "value": 70}]),
+        ]
+        out = run_js({"criteria": [], "data": {"fields": [], "rows": []}, "invalid": [ok] + bad})
+        self.assertIsNone(out["invalid"][0])
+        self.assertTrue(all(out["invalid"][1:]))
+
+
+class Results(unittest.TestCase):
+    def test_results_rows(self):
+        a = [140, 140, 140, 140, 140]
+        games = games_from_totals(a, a, 139.5)
+        t = games["target"]
+        t.update(state="post", status="STATUS_FINAL", completed=True)
+        t["away"]["score"], t["home"]["score"] = 70, 69   # 139 < 139.5 -> U
+        idx, days = model.build_site(games, today=model.et_date(t["date"]))
+        rows = model.results(games, days)
+        self.assertEqual(len(rows), 1)   # the earlier games have no pick (under 5 games), so aren't rows
+        diff, count, pct, result = rows[0]
+        self.assertEqual(result, "U")
+        self.assertIsNone(count)          # none of the previous games had a saved line
+        self.assertEqual(pct, 1.0)

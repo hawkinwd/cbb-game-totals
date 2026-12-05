@@ -12,18 +12,27 @@ import shutil
 import sys
 from datetime import datetime, timedelta, timezone
 
-from cbb import config, espn, model, store
+from cbb import config, espn, model, seed, store
 
 
-def write_site(index, days):
+def dump(path, payload):
+    path.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
+
+
+def write_site(index, days, games):
     out = config.SITE_DATA_DIR
     days_dir = out / "days"
     if days_dir.exists():
         shutil.rmtree(days_dir)  # rebuilt from scratch every run, so nothing stale lingers
     days_dir.mkdir(parents=True, exist_ok=True)
     for date, payload in days.items():
-        (days_dir / f"{date}.json").write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
-    (out / "index.json").write_text(json.dumps(index, separators=(",", ":")), encoding="utf-8")
+        dump(days_dir / f"{date}.json", payload)
+    dump(out / "index.json", index)
+    # For the Criteria screen: this season's finished games, last season's (workbook) games,
+    # and the starting criteria list.
+    dump(out / "results.json", {"season": "2026-27", "fields": seed.ROW_FIELDS, "rows": model.results(games, days)})
+    dump(out / "history_25_26.json", seed.history())
+    dump(out / "criteria_default.json", seed.default_criteria())
 
 
 def main():
@@ -67,7 +76,7 @@ def main():
         store.save(games)
 
     index, days = model.build_site(games)
-    write_site(index, days)
+    write_site(index, days, games)
     n = sum(len(v["games"]) for v in days.values())
     print(f"site: {len(days)} days, {n} games -> {config.SITE_DATA_DIR}")
 

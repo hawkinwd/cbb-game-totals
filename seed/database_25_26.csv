@@ -1,0 +1,2939 @@
+teams,game_line,diff,l10_over_count,l10_under_count,l10_over_pct,pick,game_total,result,win_loss
+Loyola  vs Rhode Island,147.5,-1.583333,7,3,0.6,u,118,U,1
+Tulane  vs East Carolina,144.5,-2.216667,2,7,0.5,u,149,O,-1
+Mercer  vs Furman,153.5,1.566667,4,5,0.5,o,146,U,-1
+Lamar  vs East Texas A&M,143.5,4.9,6,4,0.5,o,131,U,-1
+UTSA vs FAU,154.5,3.05,6,4,0.6,o,180,O,1
+Loyola Maryland vs American,156.5,1.383333,9,1,0.5,NP,153,U,0
+Boston vs Navy,138.5,-1.966667,3,7,0.5,u,159,O,-1
+Buffalo vs Northern Illinois,154.5,1.033333,5,4,0.6,o,148,U,-1
+Wofford  vs Western Carolina,153.5,1.116667,5,5,0.5,o,153,U,-1
+South Alabama vs Louisiana,127.5,2,5,5,0.6,o,121,U,-1
+Virginia vs Virginia Tech,154.5,-7.566667,6,4,0.3,u,180,O,-1
+St. Bonaventure vs VCU,156.5,-1.416667,7,3,0.5,u,171,O,-1
+George Mason  vs La Salle,136.5,10.233333,5,5,0.5,o,155,O,1
+Fordham  vs Dayton,137.5,4.4,4,6,0.5,o,119,U,-1
+Rice vs Tulsa,151.5,7.3,6,3,0.6,o,145,U,-1
+Bucknell vs Holy Cross,136.5,3.833333,5,5,0.5,o,123,U,-1
+Radford vs SC Upstate,159.5,-2.6,5,4,0.4,u,145,U,1
+High Point vs UNC Asheville,154.5,-1.933333,4,4,0.5,u,156,O,-1
+Charleston SO vs Gardner-Webb,163.5,-4.416667,3,6,0.4,u,168,O,-1
+Clemson vs Syracuse,142.5,-4.666667,3,7,0.2,u,125,U,1
+NJIT vs Pennsylvania,148.5,-2.466667,5,5,0.5,u,141,U,1
+Charleston vs Elon,156.5,-1.7,6,4,0.5,u,166,O,-1
+Campbell vs Monmouth,152.5,-5.533333,5,5,0.4,u,133,U,1
+Stony Brook  vs William & Mary,155.5,-8.383333,3,7,0.4,u,133,U,1
+Texas St vs Troy,143.5,1.133333,6,4,0.5,NP,180,O,0
+App State vs Old Dominion,137.5,1.9,3,7,0.5,NP,154,O,0
+Towson vs Hampton,135.5,7.3,4,6,0.6,o,125,U,-1
+Colgate vs Lafayette,146.5,4.533333,5,3,0.7,o,162,O,1
+Winthrop vs Longwood,161.5,-7.45,4,3,0.3,u,152,U,1
+Northeastern vs NC A&T,155.5,-1.1,5,5,0.5,u,159,O,-1
+Georgia Tech vs Duke,153.5,0.333333,6,3,0.6,o,164,O,1
+Saint Joseph's vs Saint Louis,159.5,-8.316667,6,4,0.4,u,181,O,-1
+George Wash vs Richmond,162.5,-14.433333,4,6,0.2,u,184,O,-1
+North Texas vs Memphis,135.5,4.766667,3,7,0.6,o,105,U,-1
+Wichita St vs UAB,150.5,-5.283333,4,6,0.4,u,145,U,1
+Kansas City vs Denver,158.5,12.35,7,3,0.7,o,161,O,1
+Georgia St vs Marshall,152.5,-0.316667,4,5,0.5,NP,164,O,0
+Stephen F. Austin vs Northwestern St,141.5,2.783333,5,5,0.6,o,138,U,-1
+New Orleans vs Texas A&M CC,143.5,3.066667,8,2,0.7,o,152,O,1
+UConn vs Xavier,143.5,2.733333,6,4,0.5,o,157,O,1
+South Dakota vs North Dakota St,162.5,1.333333,6,3,0.5,o,145,U,-1
+Nicholls vs UT Rio Grande,146.5,-0.133333,6,4,0.6,u,140,U,1
+DePaul  vs Villanova,135.5,0.7,2,8,0.6,NP,137,O,0
+Drexel vs UNC Wilmington,138.5,2,7,3,0.5,o,118,U,-1
+St. John's vs Georgetown,155.5,-10.3,3,7,0.2,u,178,O,-1
+Oakland vs Youngstown St,157.5,-8.183333,3,7,0.3,u,168,O,-1
+Samford vs VMI,150.5,-5.05,3,7,0.4,u,136,U,1
+GA Southern vs Costal Carolina,157.5,-4.716667,7,3,0.5,u,163,O,-1
+Stetson vs North Alabama,142.5,-0.883333,3,7,0.4,u,137,U,1
+Oral Roberts vs North Dakota,146.5,-11.233333,2,8,0.2,u,133,U,1
+IU Indy vs NKU,176.5,-13.366667,5,5,0.2,u,153,U,1
+Milwaukee vs Wright State,147.5,0.333333,5,5,0.5,NP,146,U,0
+Green Bay vs PFW,146.5,4.133333,5,5,0.5,o,126,U,-1
+Jacksonville vs Lipscomb,148.5,12.083333,7,3,0.9,o,133,U,-1
+FGCU vs Central Arkansas,156.5,-9.983333,5,5,0.3,u,168,O,-1
+Valparaiso vs Southern Illinois,147.5,-0.5,4,6,0.5,NP,145,U,0
+Evansville vs Illinois St,144.5,2.466667,6,4,0.5,o,120,U,-1
+Cal Baptist vs UT Arlington,134.5,7.016667,2,8,0.7,o,114,U,-1
+Chattanooga vs UNC Greensboro,147.5,2.966667,4,5,0.6,o,149,O,1
+Portland St vs Weber St,150.5,-3.016667,3,6,0.5,u,185,O,-1
+Western Illinois vs UT Martin,136.5,5.666667,5,4,0.7,o,127,U,-1
+Southern Indiana vs SIUE,136.5,2.266667,3,5,0.5,o,114,U,-1
+Morehead St vs Lindenwood,150.5,-0.716667,5,3,0.6,u,141,U,1
+CSU Northridge vs UC Davis,161.5,1.75,7,2,0.5,o,169,O,1
+UC Irvine vs CS Bakersfield,143.5,5.633333,4,5,0.6,o,158,O,1
+Southern Miss vs UL Monroe,153.5,-4.433333,5,5,0.3,u,160,O,-1
+Tenn Tech vs Little Rock,144.5,11.216667,7,3,0.8,o,135,U,-1
+Omaha vs SDSU,152.5,-0.183333,5,5,0.5,NP,153,O,0
+Northern Ari vs Montana,148.5,-1.266667,3,7,0.5,u,142,U,1
+Bradley vs Belmont,153.5,-7.1,5,5,0.2,u,166,O,-1
+EKU vs Queens,164.5,-2.383333,5,5,0.6,u,180,O,-1
+Bellarmine vs West Georgia,151.5,1.783333,6,4,0.5,o,172,O,1
+Indiana State vs Northern Iowa,134.5,-4.066667,3,7,0.5,u,141,O,-1
+Hawaii vs UC Riverside,150.5,1.183333,4,6,0.5,o,133,U,-1
+North Florida vs Austin Peay,161.5,-0.516667,6,4,0.6,u,185,O,-1
+Utah Valley vs Tarleton St,147.5,-0.933333,5,5,0.5,u,176,O,-1
+Utah Tech vs Abilene Christian,138.5,12.783333,7,2,0.8,o,143,O,1
+Eastern Illinois vs SE Missouri St,146.5,0.083333,6,3,0.5,NP,127,U,0
+Murray St vs UIC,159.5,-2.25,4,6,0.5,u,158,U,1
+Northern Colorado vs Montana St,151.5,4.583333,7,3,0.6,o,164,O,1
+Sac St vs idaho St,150.5,4.25,5,4,0.4,o,181,O,1
+UCSB vs Cal St Fullerton,159.5,-2.116667,6,4,0.5,u,179,O,-1
+UCSD vs Cal Poly,171.5,-9.35,6,3,0.3,u,132,U,1
+New Mexico St vs FIU,153.5,6.666667,8,0,0.5,o,163,O,1
+Mt St Mary's vs Merrimack,140.5,-9.3,3,7,0.3,u,140,U,1
+Sacred Heart vs Niagara,142.5,-3.35,4,6,0.4,u,125,U,1
+Fairfield vs Canisius,138.5,-3.433333,2,8,0.3,u,166,O,-1
+Sam Houston vs WKU,166.5,-6.516667,7,2,0.2,u,193,O,-1
+USC vs Michigan,172.5,-8.866667,6,3,0.3,u,162,U,1
+Robert Morris vs Detroit mercy,148.5,-0.133333,3,5,0.5,u,162,O,-1
+Siena vs Iona,146.5,-6.266667,3,7,0.4,u,147,O,-1
+Marist vs Saint Peter's,131.5,7.633333,4,5,0.6,o,128,U,-1
+Quinnipiac vs Manhattan,157.5,-14.65,3,7,0.2,u,159,O,-1
+Wagner vs Chicago St,146.5,-2.966667,7,3,0.5,u,151,O,-1
+New Haven vs Stonehill,127.5,9.116667,3,6,0.7,o,125,U,-1
+Central Conn vs Long Island U,144.5,11.233333,7,3,0.7,o,162,O,1
+Le Moyne vs St. francis,155.5,-2.05,5,4,0.4,u,142,U,1
+Lamar vs Mcneese,142.5,8.233333,7,3,0.7,o,152,O,1
+Kennesaw St vs Liberty,153.5,-0.416667,3,6,0.5,u,154,O,-1
+Jville State vs Delaware,126.5,5.583333,5,3,0.6,o,131,O,1
+Oregon vs Maryland,148.5,5.016667,6,4,0.6,o,110,U,-1
+FDU vs Mercyhurst,134.5,-4.45,4,5,0.3,u,141,O,-1
+La Tech vs Middle Tenn,134.5,-5.65,3,6,0.4,u,139,O,-1
+Stanford vs Louisville,157.5,-5.966667,4,6,0.5,u,156,U,1
+Ohio State vs Rutgers,150.5,-3.366667,5,5,0.4,u,153,O,-1
+UTEP vs MO State,131.5,4.466667,4,5,0.7,o,134,O,1
+West Virginia vs Iowa St,140.5,-0.616667,5,5,0.4,u,139,U,1
+Seattle  vs Gonzaga,154.5,-3.783333,5,4,0.4,u,152,U,1
+Michigan St vs Nebraska,143.5,5.15,4,6,0.6,o,114,U,-1
+Loyola Marymount vs Washington St,142.5,-2.85,4,6,0.4,u,154,O,-1
+San Diego vs San Francisco,150.5,-1,5,5,0.5,u,138,U,1
+Portland vs St. Marys,147.5,-1.4,5,5,0.5,u,135,U,1
+Pepperdine vs Santa Clara,150.5,0.3,6,4,0.6,NP,145,U,0
+Oregon St vs Pacific,138.5,10.85,6,4,0.7,o,137,U,-1
+Notre Dame vs California,138.5,5.75,4,6,0.8,o,143,O,1
+Virginia vs NC State,152.5,-11.433333,5,5,0.2,u,137,U,1
+Kentucky vs Alabama,173.5,-8.116667,4,6,0.3,u,163,U,1
+VCU vs Duquesne,164.5,-5,8,2,0.3,u,173,O,-1
+UTSA vs Temple,150.5,1.316667,4,5,0.6,o,133,U,-1
+Villanova vs Butler,146.5,-3.483333,4,6,0.4,u,152,O,-1
+Providence vs St. Johns,169.5,-13.816667,4,6,0.2,u,148,U,1
+Virginia Tech vs Wake Forest,151.5,-7.416667,5,5,0.3,u,159,O,-1
+Clemson vs Pittsburgh,135.5,2.8,3,7,0.4,o,141,O,1
+Northeastern vs Campbell,158.5,0.3,7,3,0.6,o,179,O,1
+Oklahoma St vs Texas Tech,168.5,-1.683333,7,3,0.5,u,182,O,-1
+Auburn vs Georgia,173.5,-5.6,5,5,0.3,u,204,O,-1
+Colgate vs Army,147.5,2.283333,6,3,0.6,o,145,U,-1
+American vs Boston,150.5,-0.266667,6,4,0.4,NP,126,U,0
+Northern Illinois vs Kent State,159.5,0.316667,5,5,0.6,NP,150,U,0
+Vermont vs New Hampshire,137.5,1.583333,4,5,0.5,o,141,O,1
+Chattanooga vs VMI,147.5,-0.183333,4,4,0.5,NP,150,O,0
+Woffard vs Citadel,142.5,0.566667,3,7,0.4,o,181,O,1
+Southern Miss vs louisiana,129.5,4.8,3,7,0.5,o,141,O,1
+Georgia St vs Coastal Carolina,143.5,3.95,6,4,0.6,o,160,O,1
+BYU vs Kansas St,170.5,-11.433333,5,5,0.3,u,156,U,1
+Houston  vs Cincy,133.5,12.05,4,5,0.7,o,127,U,-1
+Vanderbilt vs South Carolina,155.5,-8.366667,4,6,0.4,u,154,U,1
+Kansas vs UCF,152.5,-9.716667,4,6,0.2,u,156,O,-1
+La Salle vs George Washington,152.5,-1.083333,5,5,0.4,u,132,U,1
+Dayton vs Loyola Chicago,143.5,2.466667,6,4,0.6,o,138,U,-1
+Baylor vs TCU,156.5,-4.05,5,5,0.5,u,132,U,1
+SC Upstate vs Presbyterian,135.5,9.983333,3,7,0.8,o,163,O,1
+UNC Asheville vs Charleston So.,152.5,0.066667,4,4,0.5,NP,169,O,0
+Longwood vs High Point,159.5,-4.75,3,4,0.2,u,147,U,1
+Xavier vs Depaul,146.5,-2.983333,4,6,0.4,u,163,O,-1
+Boston College vs Georgia Tech,143.4,3.633333,5,3,0.6,o,118,U,-1
+Navy vs Holy Cross,137,-6.816667,3,7,0.4,u,123,U,1
+South Dakota St vs North Dakota,150.5,0.133333,5,4,0.6,NP,177,O,0
+Ohio vs Eastern Michigan,149.5,-5.266667,3,5,0.3,u,137,U,1
+Bowling Green vs Umass,149.5,5.716667,5,4,0.6,o,201,O,1
+Ball St vs Buffalo,141.5,1.033333,4,5,0.6,o,157,O,1
+NJIT vs Binghamton,141.5,6.2,7,3,0.7,o,138,U,-1
+Bryant vs Maine,127.5,12.733333,4,6,0.9,o,107,U,-1
+UAlbany vs Umass lowell,155.5,7.85,6,4,0.7,o,154,U,-1
+Hofstra vs Drexel,136.5,1.75,5,4,0.6,o,137,O,1
+Stetson vs Central Arkansas,146.5,4.25,6,4,0.6,o,166,O,1
+Eastern Kentucky vs West Georgia,156.5,-4.783333,5,5,0.4,u,164,O,-1
+UNC vs SMU,153.5,0.7,5,5,0.5,o,180,O,1
+Tennessee vs Arkansas,156.5,2.35,5,5,0.5,o,161,O,1
+Memphis vs Rice,142.5,0.183333,4,6,0.6,o,146,O,1
+Toledo vs Central Michigan,159.5,-4.216667,4,5,0.4,u,153,U,1
+JMU vs Arkansas St,160.5,-3.666667,5,5,0.4,u,152,U,1
+FGCU vs North Alabama,151.5,-7.183333,6,4,0.3,u,127,U,1
+Bellarmine vs Queens,168.5,1.933333,7,3,0.7,o,174,O,1
+Florida A&M vs Bethune-Cookman,146.5,6.15,5,5,0.5,o,169,O,1
+Akron vs Miami OH,177.5,-5.133333,8,2,0.3,u,149,U,1
+Texas St vs UL Monroe,150.5,8.883333,9,1,0.6,o,163,O,1
+GA Southern vs Old Dominion,159.5,-8.716667,6,4,0.2,u,179,O,-1
+Ole Miss vs Oklahoma,148.5,-2.45,4,6,0.5,u,156,O,-1
+Duke vs Florida State,161.5,-6.75,5,5,0.5,u,178,O,-1
+Arizona vs Utah,162.5,-1.166667,6,4,0.5,NP,175,O,0
+Howard vs South Carolina St,147.5,-1.133333,5,5,0.4,NP,117,U,0
+Alcorn St vs Jackson St,147.5,6.916667,7,3,0.6,o,175,O,1
+Rhode Island vs George Mason,142.4,0.8,5,5,0.5,o,131,U,-1
+San Jose State vs Utah State,147.5,1.666667,7,3,0.7,o,174,O,1
+Gardner-Webb vs Winthrop,164.5,-11.566667,2,5,0.3,u,165,O,-1
+UCSB vs Cal State Northridge,159.5,-1.883333,7,2,0.5,u,139,U,1
+Coppin State vs Deleware State,147.5,-4.216667,6,4,0.5,u,104,U,1
+Oral Roberts vs North Dakota State,145.5,-2.516667,3,7,0.4,u,156,O,-1
+North Carolina A&T vs Stony Brook,140.5,0.583333,3,7,0.4,NP,161,O,0
+Samford vs UNC Greensboro,147.5,3.55,5,4,0.6,o,171,O,1
+Western Carolina vs Furman,155.5,5.1,6,4,0.5,o,157,O,1
+Mercer vs ETSU,152.5,-6.283333,6,3,0.3,u,148,U,1
+East Texas A&M vs Nicholls,145.5,5.45,6,4,0.5,o,138,U,-1
+App State vs Marshall,139.5,0.583333,4,5,0.5,o,169,O,1
+LSU vs Texas A&M,166.5,0.316667,7,3,0.4,NP,147,U,0
+Jacksonville vs Austin Peay,140.5,18.133333,5,5,0.7,o,139,U,-1
+Tennessee State vs Little Rock,143.5,3.816667,6,4,0.5,o,163,O,1
+Utah Valley vs Abilene Christian,142.5,7.533333,7,2,0.8,o,153,O,1
+Norfolk State vs North Carolina Central,141.5,7.75,6,4,0.8,o,136,U,-1
+Morgan State vs Maryland Eastern,140.5,8.683333,6,3,0.8,o,115,U,-1
+Stephen F. Austin vs SE Louisiana,136.5,5.766667,5,5,0.7,o,136,U,-1
+New Orleans vs Northwestern State,149.5,1.716667,8,2,0.6,o,142,U,-1
+South Alabama vs Troy,142.5,-1.883333,5,5,0.3,u,108,U,1
+Morehead St vs SIUE,134.5,5.366667,4,4,0.6,o,145,O,1
+Southern Indiana vs Lindenwood,148.5,-7.616667,3,6,0.4,u,163,O,-1
+Eastern Illinois vs UT Martin,134.5,2.966667,4,5,0.5,o,126,U,-1
+Western Illinois vs SE Missouri,147.5,-6.766667,5,4,0.4,u,123,U,1
+Lehigh vs Bucknell,136.5,1.933333,5,5,0.5,o,137,O,1
+Colorado vs Arizona St,159.5,-2.866667,6,4,0.4,u,184,O,-1
+Prairie View A&M vs Grambling,157.5,8.983333,5,4,0.5,o,148,U,-1
+Minnesota vs Northwestern,137.5,2.3,2,8,0.6,o,162,O,1
+Air Force vs UNLV,144.4,-5.883333,2,7,0.4,u,106,U,1
+Houston Christian vs Incarnate Word,141.5,6.2,8,2,0.7,o,129,U,-1
+Lafayette vs Loyola marlyand,153.5,3.033333,7,2,0.6,o,143,U,-1
+Cal State Bakersfield vs UC Davis,153.5,2.183333,6,3,0.7,o,160,O,1
+Eastern Washington vs Idaho,156.5,2.65,5,4,0.5,o,165,O,1
+North Florida vs Lipscomb,171.5,-4.966667,7,2,0.5,u,156,U,1
+Cal Baptist vs Tarleton State,144.5,0.083333,1,7,0.4,NP,157,O,0
+Texas A&M CC vs UTRGV,137.5,7.433333,5,5,0.7,o,122,U,-1
+UCLA vs Iowa,140.5,10.766667,7,3,0.7,o,135,U,-1
+Davidson vs Saint Joes,138.5,1.233333,4,6,0.4,NP,118,U,0
+Wichita State vs Charlotte,138.5,1.3,6,4,0.7,o,204,O,1
+Alabama St vs Miss Valley St,144.5,5.183333,4,6,0.7,o,158,O,1
+Texas Southern vs Southern,154.5,-0.7,4,4,0.4,NP,157,O,0
+Monmouth vs Towson,136.5,2.183333,2,8,0.6,o,110,U,-1
+Northern Colorado vs Montana,163.5,-4.766667,7,3,0.4,u,167,O,-1
+Portland State vs idaho State,145.5,5.85,6,4,0.5,o,180,O,1
+Mississippi St vs Texas,156.5,-5.1,5,5,0.4,u,199,O,-1
+Alabama A&M vs Arkansas-Pine Bluff,147.5,8.333333,4,3,0.5,o,178,O,1
+Illinois vs Penn State,158.5,-5.7,6,4,0.4,u,138,U,1
+Nevada vs Fresno State,147.5,-0.383333,3,7,0.3,NP,131,U,0
+Hampton vs UNC Wilmington,139.5,-0.6,5,5,0.5,u,94,U,1
+UC Irvine vs Cal State Fullerton,160.5,6.75,8,2,0.5,o,150,U,-1
+Purdue vs Wisconsin,152.5,-7.616667,2,8,0.2,u,162,O,-1
+Wyoming vs New Mexico,152.5,1.15,7,3,0.6,NP,136,U,0
+Colorado State vs Grand Canyon,144.5,6.283333,5,5,0.6,o,130,U,-1
+Kansas City vs Omaha,150.5,8.35,6,4,0.8,o,139,U,-1
+Northern Arizona vs Montana State,141.5,6.933333,4,6,0.7,o,145,O,1
+Florida vs Missouri,154.5,-4.716667,5,5,0.3,u,150,U,1
+UT Arlington vs Southern Utah,136.5,3.35,2,8,0.4,o,163,O,1
+Cal Poly vs Long Beach State,162.5,-3.25,7,2,0.4,u,140,U,1
+Sac State vs Weber State,159.5,2.783333,6,3,0.6,o,177,O,1
+Boise St vs San Diego St,138.5,6.066667,4,6,0.7,o,217,O,1
+Hawai'i vs UC San Diego,143.5,-3.116667,2,7,0.5,u,156,O,-1
+Richmond vs Fordham,140.5,-2.216667,3,7,0.4,u,158,O,-1
+Creighton vs Seton Hall,141.5,8.016667,5,5,0.7,o,110,U,-1
+Sacred Heart vs Canisius,141.5,-3.316667,4,6,0.5,u,160,O,-1
+Manhattan vs Merrimack,146.5,-4.8,3,7,0.3,u,139,U,1
+FAU vs Tulane,158.5,-1.983333,6,3,0.6,u,139,U,1
+UAB vs USF,163.5,-6.85,4,6,0.3,u,166,O,-1
+Denver vs St. Thomas,162.5,3.55,5,3,0.6,o,180,O,1
+New Haven vs Central Conn,128.5,10.033333,6,3,0.8,o,133,O,1
+Marquette vs UConn,144.5,1.016667,4,6,0.6,o,130,U,-1
+Cleveland St vs Purdue Fort Wayne,159.5,-10.083333,3,6,0.2,u,145,U,1
+Wright St vs IU Indy,163.5,-1.95,4,6,0.3,u,158,U,1
+Siena vs Rider,134.5,2.4,3,6,0.6,o,139,O,1
+Mount St. Mary's vs Quinnipiac,150.5,-9.35,4,5,0.3,u,149,U,1
+Fairfield vs Niagara,136.5,7.85,4,6,0.7,o,158,O,1
+Iona vs Marist,148.5,-8,3,7,0.4,u,121,U,1
+Long Island University vs Chicago St,151.5,1.333333,6,4,0.5,NP,129,U,0
+Le Moyne vs Mercyhurst,142.5,-1.416667,4,5,0.3,u,134,U,1
+Kennesaw St. vs Delaware,149.5,-4.633333,4,5,0.5,u,119,U,1
+Jacksonville St vs Liberty,133.5,9.733333,4,5,0.6,o,147,O,1
+Sam Houston vs Mid Tenn,155.5,-3.883333,5,4,0.4,u,135,U,1
+UIC vs Valparaiso,144.5,4.583333,5,5,0.6,o,125,U,-1
+Indiana St vs Drake,148.5,-3.6,4,6,0.3,u,146,U,1
+Robert Morris vs Oakland,161.5,-8.666667,5,3,0.2,u,169,O,-1
+La Tech vs Western kentucky,142.5,-0.483333,6,3,0.4,NP,127,U,0
+New Mexico St vs Missouri St,133.5,7.283333,5,3,0.7,o,171,O,1
+Northern Iowa vs Evansville,129.5,1.966667,4,6,0.6,o,110,U,-1
+Tulsa vs North Texas,138.5,5.5,4,5,0.6,o,139,O,1
+Youngstown St vs NKU,146.5,5.2,3,5,0.7,o,173,O,1
+Stonehill vs Wagner,139.5,-1.9,6,4,0.5,u,129,U,1
+FDU vs St. Francis,144.5,-5.583333,3,6,0.4,u,167,O,-1
+UTEP vs FIU,150.5,3.633333,7,2,0.5,o,140,U,-1
+Bradley vs Murray St,161.5,-5.05,5,5,0.4,u,154,U,1
+Southern illinois vs Belmont,160.5,-8.833333,5,5,0.4,u,135,U,1
+San Diego vs Santa Clara,161.5,-9.433333,5,5,0.4,u,168,O,-1
+Portland vs San Francisco,145.5,-0.8,4,6,0.4,u,141,U,1
+Pepperdine vs Pacific,137.5,8.616667,5,5,0.7,o,143,O,1
+Oregon St vs Washington St,142.5,3.233333,5,5,0.5,o,148,O,1
+Seattle U vs St. Marys,140.5,-6.816667,2,7,0.2,u,169,O,-1
+Washington vs Indiana,153.5,-4.416667,4,5,0.4,u,170,O,-1
+Loyola marymount vs Gonzaga,154.5,1.983333,7,3,0.3,o,129,U,-1
+Columbia vs Cornell,170.5,-3.483333,7,3,0.5,u,203,O,-1
+Nebraska  vs Ohio State,155.5,-10.45,4,6,0.2,u,141,U,1
+Alabama St vs Arkansas Pine Bluff,161.5,7.5,5,4,0.5,o,169,O,1
+Prairie View A&M vs Southern,164.5,3.266667,5,3,0.5,o,174,O,1
+Oregon vs Rutgers,142.5,5.583333,6,4,0.5,o,173,O,1
+Yale vs Brown,145.5,7.916667,5,5,0.7,o,123,U,-1
+Milwaulkee vs Green Bay,144.5,2.6,3,7,0.5,o,155,O,1
+Dartmouth vs Harvard,146.5,1.666667,5,5,0.7,o,144,U,-1
+UPenn vs Princeton,144.5,-8.1,4,6,0.3,u,154,O,-1
+William & Mary vs Charleston,162.5,-4.216667,6,4,0.3,u,167,O,-1
+Lamar vs SE Louisiana,135.5,7.383333,6,4,0.8,o,112,U,-1
+Texas Southern vs Grambling,145.5,4.016667,3,4,0.7,o,151,O,1
+Incarnate Word vs UT Rio Grande Valley,145.5,1.8,5,5,0.6,o,147,O,1
+Northwestern St vs Nicholls,143.5,1.783333,5,4,0.4,NP,146,O,0
+Stephen F. Austin vs McNeese,143.5,2.066667,5,5,0.5,o,130,U,-1
+Alabama A&M vs Mississippi Valley St,138.5,10.15,5,3,0.8,o,122,U,-1
+Texas A&M CC vs Houston Christian,132.5,18.483333,6,4,0.9,o,146,O,1
+East Texas A&M vs New Orleans,151.5,-4.15,6,3,0.5,u,156,O,-1
+USC vs Michigan St,150.5,7.883333,5,3,0.6,o,131,U,-1
+Umass vs Ohio,155.5,-7.383333,5,5,0.3,u,169,O,-1
+Michigan vs Penn State,164.5,-6.916667,5,5,0.3,u,146,U,1
+Duke vs Louisville,162.5,-3.316667,5,5,0.5,u,157,U,1
+Georgia vs Florida,171.5,-6.95,5,5,0.3,u,169,U,1
+Cincinnati vs West Virginia,128.5,12.166667,3,7,1,o,122,U,-1
+St John's  vs Butler,162.5,-14.283333,4,5,0.2,u,154,U,1
+Syracuse vs Georgia Tech,145.5,1.883333,5,4,0.5,o,154,O,1
+Western Michigan vs Miami (OH),161.5,0.533333,8,2,0.4,NP,163,O,0
+Eastern Michigan vs Ball State,134.5,8.883333,4,6,0.6,o,126,U,-1
+Central Michigan vs Akron,164.5,-4.916667,3,7,0.3,u,151,U,1
+Bowling Green vs Kent State,158.5,0.166667,5,4,0.6,NP,189,O,0
+South Carolina vs LSU,147.5,5.366667,4,6,0.6,o,146,U,-1
+Iowa vs Minnesota,131.5,5.35,3,7,0.7,o,137,O,1
+George Washington vs Dayton,152.5,-12.383333,3,7,0.2,u,151,U,1
+UCF vs Oklahoma State,175.5,-8.666667,5,3,0.4,u,163,U,1
+Georgetown vs DePaul,145.5,0.3,5,5,0.5,o,106,U,-1
+Toledo vs Northern Illinois,156.5,0.45,4,6,0.5,NP,136,U,0
+Lindenwood vs SIU Edwardsville,141.5,1.966667,4,4,0.5,o,128,U,-1
+Texas Tech vs Houston,140.5,15.9,5,4,0.7,o,134,U,-1
+TCU vs Kansas,137.5,1.6,3,5,0.4,NP,204,O,0
+Texas vs Tennessee,152.5,1.3,5,5,0.5,o,156,O,1
+New Mexico vs Colorado State,144.5,-3.2,4,6,0.4,u,150,O,-1
+UCLA vs Wisconsin,152.5,0.633333,5,5,0.5,o,152,U,-1
+NC State vs Boston College,140.5,-4.383333,3,7,0.2,u,150,O,-1
+Utah State vs Air Force,137.5,1.55,5,5,0.5,o,161,O,1
+Texas A&M vs Auburn,167.5,3.533333,7,3,0.5,o,178,O,1
+UNLV vs Wyoming,157.5,-14.95,3,7,0.2,u,164,O,-1
+Fresno St vs San Jose St,145.5,6.8,6,4,0.7,o,125,U,-1
+San Diego St vs Nevada,145.5,-0.383333,6,4,0.5,u,141,U,1
+Furman vs Chattanooga,145.5,3.35,6,4,0.6,o,145,U,-1
+Holy Cross vs Lehigh,137.5,-0.533333,5,5,0.4,NP,124,U,0
+Loyola Maryland vs Army,150.5,-1.283333,5,5,0.6,u,146,U,1
+UNC Greensboro vs Wofford,151.5,3.75,6,4,0.6,o,182,O,1
+Indiana vs Maryland,148.5,-0.616667,4,5,0.4,NP,150,O,0
+Longwood vs UNC Asheville,148.5,-0.75,1,6,0.4,u,133,U,1
+Charleston Southern vs Winthrop,165.5,-3.533333,5,3,0.4,u,158,U,1
+UCONN vs Providence,150.5,-3.566667,4,5,0.4,u,178,O,-1
+Belmont vs UNI,136.5,-0.016667,4,6,0.6,NP,143,O,0
+American vs Colgate,149.5,1.016667,5,5,0.5,NP,126,U,0
+Saint Louis vs VCU,169.5,-0.6,9,1,0.6,NP,133,U,0
+Richmond vs St. Bonaventure,150.5,5.016667,7,3,0.5,o,169,O,1
+La Salle vs Rhode Island,133.5,0.65,3,6,0.4,NP,151,O,0
+George Mason vs Fordham,132.5,6,4,6,0.6,o,125,U,-1
+Duquesne vs Saint Joseph,154.5,-8.933333,5,5,0.3,u,166,O,-1
+East Carolina vs Temple,145.5,-6.616667,5,4,0.4,u,142,U,1
+Boston U vs Lafayette,142.5,5.816667,4,5,0.7,o,150,O,1
+Presbyterian vs Radford,147.5,13.55,6,3,0.7,o,141,U,-1
+Gardner-Webb vs High Point,163.5,-6.583333,2,5,0.4,u,163,U,1
+Xavier vs Marquette,158.5,-9.516667,5,5,0.1,u,131,U,1
+Miami vs Wake Forest,156.5,4.25,7,3,0.6,o,158,O,1
+Stanford vs VT,145.5,-2.083333,5,5,0.4,NP,137,U,0
+Bucknell vs Navy,137,-9.533333,1,9,0.3,u,131,U,1
+Western Carolina vs Samford,153.5,2.816667,5,4,0.5,o,159,O,1
+The Citadel vs Mercer,147.5,0.516667,3,7,0.5,NP,164,O,0
+VMI vs East Tennessee St,149.5,-3.15,5,5,0.5,u,148,U,1
+Marshall vs James Madison,154.5,-0.466667,4,3,0.4,u,130,U,1
+Missouri vs Kentucky,151.5,0.55,3,6,0.4,NP,141,U,0
+Oklahoma vs Miss St,159.5,-0.95,7,3,0.5,u,125,U,1
+Missouri St vs Kennesaw St,148.5,-5.316667,3,6,0.4,u,170,O,-1
+FIU vs Jville St,149.5,2.9,7,2,0.5,o,135,U,-1
+Purdue Fort Wayne vs Youngstown State,144.5,0.716667,4,6,0.4,NP,140,U,0
+Rice vs Witchita St,141.5,5.016667,5,5,0.8,o,130,U,-1
+FAU vs UAB,158.5,4.3,7,3,0.7,o,137,U,-1
+Creighton vs Villinova,141.5,0.566667,5,5,0.5,NP,148,O,0
+Iowa St vs Baylor,155.5,-1.566667,5,4,0.4,u,130,U,1
+Illinois St vs Valpo,137.5,3.116667,3,7,0.6,o,148,O,1
+Southern Illinois vs UIC,148.5,-5.5,2,8,0.3,u,127,U,1
+Murray St vs Evansville,155.5,-10.1,3,7,0.4,u,148,U,1
+South Florida vs North Texas,145.5,1.25,4,6,0.6,NP,144,U,0
+Charlotte vs UTSA,142.5,7.8,7,1,0.6,o,132,U,-1
+Troy vs Arkansas St,158.5,-3.016667,6,3,0.5,u,160,O,-1
+Washington  vs Purdue,151.5,-0.733333,4,6,0.4,u,154,O,-1
+Kansas St vs Arizona,170.5,-5.983333,6,4,0.4,u,177,O,-1
+Arizona St vs BYU,164.5,-6.65,7,3,0.3,u,180,O,-1
+Alabama  vs Vanderbilt,179.5,-16.116667,4,5,0.2,u,186,O,-1
+Arkansas  vs Ole Miss,152.5,1.616667,7,3,0.6,NP,181,O,0
+California vs Virginia,147.5,-4.433333,4,6,0.3,u,144,U,1
+Drake  vs Bradley,144.5,3.533333,4,6,0.6,o,159,O,1
+Davidson vs Loyola Chicago,136.5,3.866667,5,4,0.6,o,143,O,1
+Utah vs Colorado,163.5,-0.133333,7,3,0.5,NP,158,U,0
+SMU vs Clemson,149.5,2.416667,6,4,0.5,o,144,U,-1
+South Dakota vs St. Thomas-Minnesota,163.5,-4.416667,5,3,0.5,u,185,O,-1
+Grand Caynon vs Boise St,136.5,10.633333,5,5,0.7,o,133,U,-1
+Hofstra vs Towson,134.5,1.233333,3,7,0.6,o,145,O,1
+Chicago St vs Fairleigh Dickenson,145.5,-9.6,4,6,0.3,u,133,U,1
+Umass Lowell vs Bryant,146.5,1.866667,5,5,0.6,o,140,U,-1
+Maine vs USBC,133.5,4.566667,5,5,0.5,o,131,U,-1
+Northwestern vs Michigan St,142.5,5.533333,5,5,0.6,o,142,U,-1
+Stonehill vs Central Connecticut,134.5,2.883333,5,5,0.4,o,145,O,1
+Saint Francis  vs Wagner,146.5,3.633333,7,3,0.6,o,140,U,-1
+Mercyhurst vs Long Island University,142.5,6.35,6,4,0.5,o,118,U,-1
+New Haven  vs Le Moyne,138.5,-1.033333,3,7,0.4,NP,120,U,0
+New Hampshire vs NJIT,136.5,6.333333,5,5,0.8,o,156,O,1
+Binghamton vs Vermont,143.5,2.533333,8,2,0.5,o,119,U,-1
+UNC Wilmington vs Northeastern,146.5,7.033333,7,3,0.7,o,165,O,1
+Elon vs North Carolina A&T,160.5,-3.266667,8,2,0.4,u,133,U,1
+Hampton vs Campbell,146.5,-2.433333,5,5,0.5,u,158,O,-1
+William & Mary vs Monmouth,157.5,-6.9,3,7,0.4,u,151,U,1
+Stony Brook vs Drexel,132.5,-1.133333,4,6,0.5,u,93,U,1
+App State vs Georgia State,140.5,9.5,6,4,0.7,o,102,U,-1
+Old Dominion vs Coastal Carolina,149.5,-4.066667,6,4,0.5,u,136,U,1
+West Georgia vs North Florida,167.5,4.05,8,2,0.7,o,158,U,-1
+Queens vs Jacksonville,157.5,4.983333,5,5,0.6,o,128,U,-1
+North Alabama vs Eastern Kentucky,148.5,-6.366667,3,7,0.2,u,168,O,-1
+Lipscomb vs Stetson,150.5,5.966667,4,6,0.7,o,174,O,1
+Central Arkansas vs Bellarmine,156.5,8.483333,7,3,0.6,o,162,O,1
+Austin Peay vs FGCU,152.5,-3.75,6,4,0.4,u,153,O,-1
+Liberty vs Louisiana Tech,134.5,5.266667,4,6,0.6,o,128,U,-1
+UT Martin vs Morehead St,137.5,4.216667,6,4,0.7,o,144,O,1
+Delaware vs Sam Houston,143.5,1.933333,5,5,0.5,o,132,U,-1
+Denver vs South Dakota St,163.5,6.316667,10,0,0.6,o,166,O,1
+North Dakota St vs Kansas City,145.5,6.716667,6,4,0.6,o,170,O,1
+North Dakota vs Omaha,146.5,1.25,5,5,0.5,NP,169,O,0
+Texas St vs Southern Miss,145.5,10.716667,7,3,0.7,o,150,O,1
+Weber St vs N Arizona,150.5,5.45,8,2,0.7,o,143,U,-1
+Idaho St vs N Colorado,154.5,9.4,10,0,0.8,o,157,O,1
+Southern Utah vs Utah Valley,154.5,0.583333,6,4,0.5,NP,161,O,0
+Abilene Christian vs Tarleton St,138.5,6.95,7,3,0.7,o,164,O,1
+Rutgers vs Illinois,145.5,0.266667,4,6,0.4,NP,136,U,0
+UL Monroe vs Louisiana,139.5,1.333333,7,3,0.5,o,164,O,1
+Tennessee St vs Western Illinois,147.5,-4.566667,5,5,0.5,u,158,O,-1
+SEMO vs Southern Indiana,146.5,-8.183333,4,6,0.4,u,160,O,-1
+Little Rock vs SIU Edwardsville,132.5,6.3,5,5,0.6,o,143,O,1
+Tennessee Tech vs Eastern Illinois,140.5,3.35,4,6,0.5,o,132,U,-1
+UC Davis vs UC Santa Barbara,148.5,3.016667,7,3,0.6,o,179,O,1
+Montana vs Idaho,151.5,-0.383333,4,6,0.4,u,152,O,-1
+Montana St vs Eastern Washington,154.5,5.65,7,3,0.6,o,132,U,-1
+Middle Tenn vs UTEP,134.5,2.35,4,6,0.7,o,163,O,1
+Western Kentucky vs New Mexico St,155.5,2.566667,8,2,0.6,o,144,U,-1
+Pepperdine vs San Diego,147.5,-0.85,4,6,0.3,u,146,U,1
+UC Riverside vs Cal State Bakerfield,152.5,1.15,5,5,0.7,NP,133,U,0
+Seattle vs Oregon St,138.5,2.116667,5,5,0.5,o,123,U,-1
+Pacific vs Portland St,144.5,-1.416667,4,6,0.3,NP,179,O,0
+Cal Poly vs Cal State Northridge,173.5,-16.4,5,5,0.2,u,185,O,-1
+Long Beach St vs UC Irvine,142.5,11.033333,7,3,0.8,o,138,U,-1
+Cal State Fullerton vs UC San Diego,168.5,-7.816667,7,3,0.4,u,159,U,1
+Utah Tech vs Cal Baptist,142.5,-0.35,5,5,0.4,NP,156,O,0
+Ohio St vs Oregon,153.5,-6.366667,5,5,0.2,u,134,U,1
+San Fran vs Loyola Marymount,140.5,1.45,7,3,0.5,o,166,O,1
+Santa Clara vs Gonzaga,164.5,-6.083333,6,4,0.5,u,166,O,-1
+Miami (OH) vs Toledo,163.5,0.433333,6,4,0.3,NP,160,U,0
+Rider vs Fairfield,144.5,2.516667,5,5,0.6,o,130,U,-1
+Cleveland St vs Oakland,172.5,-11.3,5,5,0.2,u,171,U,1
+Wright St vs Detroit Mercy,147.5,3.583333,5,5,0.6,o,166,O,1
+IUI vs Green Bay,161.5,-0.816667,3,7,0.4,NP,134,U,0
+Merrimack vs Siena,135.5,2.55,3,7,0.7,o,122,U,-1
+Saint Peter's vs Mount St Mary's,137.5,-4.833333,3,7,0.4,u,135,U,1
+Niagra vs Iona,141.5,1.683333,3,7,0.6,o,124,U,-1
+Marist  vs Sacred Heart,141.5,-7.216667,3,7,0.4,u,148,O,-1
+Canisius vs Manhattan,145.5,1.1,5,5,0.5,o,134,U,-1
+N Kentucky vs Milwaulkee,154.5,-2.25,4,6,0.5,u,152,U,1
+Akron  vs Bowling Green,164.5,7.15,6,4,0.7,o,144,U,-1
+USC  vs Minnesota,145.5,-2.116667,4,6,0.4,u,139,U,1
+UNLV vs Colorado St,151.5,-8.933333,3,7,0.4,u,132,U,1
+Nebraska vs Indiana,150.5,-9.283333,3,6,0.2,u,160,O,-1
+Boston College vs Louisville,149.5,-3.016667,2,8,0.5,u,137,U,1
+Tennessee vs Florida,150.5,6.083333,5,5,0.6,o,158,O,1
+Kansas vs WVU,137.5,4.266667,6,3,0.5,o,161,O,1
+VCU vs George Mason,147.5,11.016667,7,3,0.7,o,166,O,1
+Fordham vs St. Bonaventure,141.5,5.95,6,4,0.5,o,158,O,1
+Georgia Tech vs Miami,155.5,6.4,7,3,0.6,o,172,O,1
+NC State vs Florida State,160.5,-10.866667,5,5,0.3,u,182,O,-1
+Depaul vs UConn,137.5,2.85,3,7,0.5,o,132,U,-1
+Wisconsin vs Michigan,168.5,-13.433333,3,7,0.2,u,179,O,-1
+Houston vs Baylor,142.5,9.45,5,4,0.5,o,132,U,-1
+LSU vs Vanderbilt,162.5,-8.416667,5,5,0.3,u,157,U,1
+Evansville vs Indiana St,144.5,-6.25,4,6,0.4,u,141,U,1
+Army vs Boston U,140.5,5.083333,6,4,0.7,o,191,O,1
+E Michigan vs W Michigan,145.5,3.766667,7,3,0.6,o,141,U,-1
+Mercyhurst vs Wagner,132.5,4.683333,6,3,0.7,o,139,O,1
+Central Connecticut vs Le Moyne,145.5,-1.016667,6,3,0.4,u,128,U,1
+FDU vs New Haven,130.5,0.716667,4,6,0.6,o,120,U,-1
+New Hamshire vs UMBC,144.5,1.983333,6,4,0.5,o,149,O,1
+W Carolina vs The Citadel,148.5,8.5,7,3,0.7,o,156,O,1
+Troy vs Louisiana,136.5,7.15,5,5,0.6,o,160,O,1
+App State vs Coastal Carolina,134.5,4.616667,4,5,0.6,o,129,U,-1
+Penn State vs Purdue,152.5,-4.016667,5,5,0.4,u,178,O,-1
+SMU vs Duke,157.5,10.966667,8,2,0.8,o,157,U,-1
+Georgia vs South Carolina,164.5,0.45,6,4,0.5,NP,145,U,0
+Dartmouth vs Cornell,174.5,-2.55,6,4,0.4,u,193,O,-1
+Lehigh vs Colgate,142,0.183333,4,6,0.5,o,165,O,1
+Rhode Island vs Davidson,133.5,-1,5,5,0.5,u,115,U,1
+Winthrop vs SC Upstate,157.5,-5.083333,4,6,0.4,u,121,U,1
+High Point vs Charleston Southern,163.5,-5.65,4,5,0.3,u,166,O,-1
+St Johns vs Creighton,155.5,-4.933333,4,5,0.3,u,163,O,-1
+Syracuse vs Pittsburgh,141.5,0.45,6,4,0.4,NP,155,O,0
+Lafayette vs Navy,144.5,-1.683333,4,5,0.5,u,126,U,1
+Denver vs South Dakota,170.5,-5.616667,8,1,0.4,u,154,U,1
+North Dakota St vs Omaha,147.5,-0.933333,6,4,0.4,u,154,O,-1
+Yale vs Princeton,141.5,0.966667,5,4,0.4,o,136,U,-1
+Buffalo vs Ohio,156.5,-6.65,5,5,0.4,u,171,O,-1
+Harvard vs Columbia,145.5,4.45,6,4,0.5,o,133,U,-1
+Brown vs UPenn,145.5,0.35,6,4,0.6,NP,154,O,0
+Chicago St vs Stonehill,135.5,-4.533333,2,8,0.3,u,167,O,-1
+Umass Lowell vs Binghamton,148.5,1.3,7,3,0.6,o,141,U,-1
+Maine vs NJIT,131.5,6.783333,3,7,0.6,o,144,O,1
+Bryant vs UAlbany,136.5,13.35,7,3,0.8,o,117,U,-1
+William & Mary vs Drexel,151.5,-10.4,4,6,0.3,u,122,U,1
+Towson vs Northeastern,143.5,6.683333,6,4,0.7,o,165,O,1
+Monmouth vs Hofstra,139.5,1.55,4,5,0.5,o,131,U,-1
+Wofford vs Mercer,157.5,3.216667,4,5,0.5,o,206,O,1
+VMI  vs Furman,149.5,-0.45,6,4,0.4,NP,117,U,0
+Georgia Southern vs South Alabama,148.5,-2.116667,4,5,0.4,u,158,O,-1
+Queens vs North Florida,173.5,-3.716667,5,4,0.4,u,171,U,1
+North Alabama vs Bellarmine,146.5,4.816667,5,4,0.5,o,155,O,1
+Austin Peay vs Stetson,151.6,9.616667,6,4,0.7,o,150,U,-1
+Stanford vs Virginia,144.5,-3.316667,2,8,0.5,u,125,U,1
+UNC Ashville vs Radford,151.5,-1.333333,3,4,0.4,u,163,O,-1
+Villanova vs Marquette,145.5,-7.533333,3,6,0.5,u,149,O,-1
+Loyala Chicago vs George Washington,154.5,-8.233333,4,4,0.3,u,167,O,-1
+South Florida vs Tulsa,164.5,-4.95,6,3,0.3,u,171,O,-1
+Kansas St vs Arizona St,169.5,0.65,8,2,0.5,o,171,O,1
+Presbyterian vs Longwood,139.5,8.566667,3,6,0.8,o,147,O,1
+New Mexico  vs Air Force,136.5,-3.083333,4,6,0.4,u,140,O,-1
+Kent State vs Central Michigan,155.5,-1.6,3,7,0.3,u,172,O,-1
+UL Monroe vs Southern Miss,159.5,-2.866667,9,1,0.6,u,130,U,1
+Texas St  vs Arkansas St,155.5,2.283333,7,3,0.7,o,165,O,1
+West Georgia vs Jacksonville,141.5,7.6,3,6,0.5,o,118,U,-1
+Abilene Christian vs UT Arlington,131.5,9.966667,5,4,0.8,o,154,O,1
+Delaware vs Louisana Tech,124.5,2.6,3,6,0.7,o,158,O,1
+Ball State vs Umass,148.5,-3.2,6,4,0.5,u,150,O,-1
+Oklahoma vs Texas A&M,165.5,3.416667,8,2,0.4,o,159,U,-1
+SEMO vs Morehead State,145.5,0.6,5,4,0.4,o,140,U,-1
+Liberty  vs Sam Houston,154.5,-3.4,4,5,0.4,u,156,O,-1
+Arizona vs TCU,154.5,3.783333,6,3,0.6,o,159,O,1
+Oklahoma St vs Iowa St,164.5,-6.216667,5,4,0.4,u,154,U,1
+Valpo vs Murray St,152.5,-4.416667,3,7,0.4,u,171,O,-1
+Norfolk St vs Delaware St,131.5,2.016667,5,5,0.6,o,130,U,-1
+South Carolina St vs Morgan St,149.5,-6.65,6,4,0.4,u,139,U,1
+St Louis  vs La Salle,152.5,3.2,7,3,0.5,o,156,O,1
+Jackson St vs Alabama St,152.5,6.216667,7,3,0.7,o,139,U,-1
+Holy Cross vs American,137.5,-0.533333,2,8,0.4,NP,157,O,0
+Providence vs Xavier,165.5,-6.95,7,2,0.2,u,181,O,-1
+Cal vs VT,147.5,-6.216667,4,6,0.2,u,153,O,-1
+Saint Francis vs LIU,149.5,1.066667,4,5,0.5,o,130,U,-1
+UNC Greensboro vs East Tennessee St,149.5,4.85,5,4,0.4,o,146,U,-1
+Old Dominion vs JMU,148.5,1.95,4,4,0.6,o,139,U,-1
+Marshall vs Georgia St,150.5,-0.283333,5,5,0.6,NP,154,O,0
+Lipscomb vs FGCU,157.5,-2.383333,4,5,0.4,u,161,O,-1
+Central Arkansas vs Eastern Kentucky,156.5,2.7,6,3,0.6,o,154,U,-1
+Utah Tech vs Utah Valley,148.5,7.033333,8,2,0.7,o,168,O,1
+W Kentucky vs UTEP,148.5,-1.383333,6,4,0.3,NP,124,U,0
+Howard vs Maryland Eastern Shore,129.5,7.783333,7,3,0.7,o,128,U,-1
+North Carolina Central vs Coppin St,142.5,6.283333,5,5,0.7,o,165,O,1
+Samford vs Chattanooga,146.5,4.2,5,3,0.5,o,167,O,1
+T A&M CC vs Northwestern St,135.5,5.566667,5,5,0.8,o,157,O,1
+Tennessee Tech vs Western Illinois,143.5,-0.283333,5,5,0.5,NP,113,U,0
+Little Rock vs Lindenwood,147.5,-3.25,5,5,0.3,u,156,O,-1
+Tennesse St vs Eastern Ilinois,144.5,1.966667,6,3,0.6,o,144,U,-1
+UIC vs Illinois State,142.5,-4.433333,2,8,0.5,u,123,U,1
+Washington St vs Saint Mary's,142.5,-2.166667,5,5,0.5,u,170,O,-1
+Tulane vs UTSA,146.5,-4.266667,3,6,0.4,u,137,U,1
+Alcorn St vs Alabama A&M,142.5,8.333333,6,3,0.5,o,126,U,-1
+Arkansas Pine-Bluff vs Texas Southern,164.5,-0.216667,5,1,0.4,NP,140,U,0
+Loyola Maryland vs Bucknell,144.5,-3.933333,3,7,0.4,u,137,U,1
+Hampton vs Charleston,143.5,2.066667,6,4,0.6,o,144,O,1
+UC Davis  vs Cal Poly,167.5,-1.95,7,3,0.5,u,162,U,1
+SE Louisiana vs McNeese,138.5,8.066667,6,4,0.7,o,134,U,-1
+Sac St vs Portland St,158.5,7.716667,7,3,0.6,o,145,U,-1
+Montana St vs Idaho,144.5,4.5,4,5,0.7,o,181,O,1
+Montana  vs E Washington,163.5,-6.883333,4,6,0.4,u,131,U,1
+FIU vs Missouri St,151.5,-151.5,5,5,0,u,150,U,1
+Jville St vs Kennesaw St,149.5,-2.416667,5,5,0.4,u,170,O,-1
+Grambling vs Bethune-Cookman,148.5,11.183333,5,4,0.7,o,139,U,-1
+Mississipi Valley St vs Prairie View A&M,153.5,9.666667,6,4,0.6,o,139,U,-1
+Arkansas  vs Auburn,170.5,5.35,8,2,0.7,o,168,U,-1
+Wake Forest vs North Carolina,152.5,-3.216667,5,5,0.4,u,171,O,-1
+Northern Iowa vs Bradley,131.5,6.616667,5,5,0.7,o,144,O,1
+Belmont vs Drake,151.5,-5.25,4,6,0.4,u,154,O,-1
+Southern vs Florida A&M,153.5,-2,3,5,0.5,u,126,U,1
+Seton Hall vs Georgetown,139.5,3.4,5,5,0.6,o,143,O,1
+Clemson vs Notre Dame,135.5,-0.183333,3,7,0.6,NP,137,O,0
+UNC Wilmington vs Stony Brook,134.5,-3.383333,3,7,0.3,u,146,O,-1
+Houston Christian vs Stephen F. Austin,137.5,0.166667,4,6,0.5,NP,152,O,0
+Nicholla  vs New Orleans,151.5,-20.383333,3,7,0.3,u,167,O,-1
+UT Rio Grande Valley vs East Texas A&M,145.5,-0.283333,5,4,0.5,NP,146,O,0
+Missouri vs Ole Miss,142.5,4.1,4,6,0.5,o,145,O,1
+Texas Tech vs Colorado,161.5,0.666667,5,4,0.5,o,144,U,-1
+San Diego vs Pacific,146.5,1.783333,5,5,0.4,o,147,O,1
+Cal State Bakersfield vs Long Beach St,147.5,-0.9,4,4,0.5,NP,156,O,0
+Cal St Northridge vs Cal St Fullerton,175.5,-4.766667,7,3,0.4,u,165,U,1
+Incarnate Word vs Lamar,140.5,1.033333,5,5,0.5,o,114,U,-1
+Campbell vs Elon,160.5,0.483333,7,3,0.5,o,165,O,1
+Texas  vs Alabama,177.5,-8.45,5,5,0.4,u,180,O,-1
+San Fran vs Pepperdine,138.5,2.216667,2,8,0.6,o,140,O,1
+Oregon St vs Portland,144.5,1.35,4,6,0.4,o,158,O,1
+Maryland  vs UCLA,145.5,7.966667,5,5,0.7,o,123,U,-1
+San Jose St vs Grand Caynon,140.5,9.133333,6,4,0.7,o,134,U,-1
+St. Thomas-Minnesota vs Oral Roberts,149.5,-0.983333,4,6,0.5,u,153,O,-1
+North Dakota vs Kansas City,149.5,5.85,6,4,0.6,o,160,O,1
+UC San Diego vs UC Riverside,149.5,-0.716667,4,6,0.6,u,135,U,1
+Weber St vs N Colorado,163.5,2.7,9,1,0.7,o,147,U,-1
+Idaho St vs N Arizona,140.5,15.283333,7,3,0.9,o,160,O,1
+Southern Utah vs Cal Baptist,147.5,1.65,5,5,0.5,NP,113,U,0
+Middle Tennessee vs New Mexico St,142.5,4.566667,5,5,0.5,o,114,U,-1
+Miss St vs Kentucky,152.5,0.166667,3,7,0.4,NP,160,O,0
+UT Martin vs Southern Indiana,135.5,4.366667,5,5,0.6,o,129,U,-1
+Utah St vs Boise St,147.5,3.883333,6,4,0.5,o,161,O,1
+BYU  vs Utah,165.5,-2.383333,7,3,0.4,u,173,O,-1
+Wyoming vs Nevada,144.5,0.366667,6,4,0.5,NP,175,O,0
+Loyola Marymount vs Santa Clara,150.5,7.816667,8,2,0.8,o,175,O,1
+Fresno St vs San Diego St,144.5,0.516667,4,6,0.4,NP,123,U,0
+UC Irvine vs Hawai'i,138.5,5.166667,4,6,0.6,o,133,U,-1
+Illinois vs Iowa,142.5,-1.833333,4,6,0.3,u,144,O,-1
+Saint Joseph's vs Richmond,150.5,3.65,5,5,0.6,o,132,U,-1
+Memphis  vs FAU,152.5,-6.15,5,5,0.4,u,167,O,-1
+Cleveland St vs Detroit Mercy,161.5,-0.05,6,4,0.5,NP,178,O,0
+Canisius  vs Iona,142.5,-1.15,4,6,0.5,u,122,U,1
+Charlotte vs Rice,138.5,6.033333,6,4,0.8,o,147,O,1
+UAB vs East Carolina,150.5,-2.866667,4,6,0.2,u,172,O,-1
+Merrimack vs Saint Peter's,131.5,3.566667,3,7,0.6,o,139,O,1
+Quinnipiac vs Sacred Heart,154.5,-13.583333,5,5,0.2,u,130,U,1
+Northern KY vs Green Bay,144.5,5.5,5,5,0.7,o,158,O,1
+Purdue FW vs Robert Morris,146.5,-0.266667,4,6,0.4,NP,153,O,0
+Siena  vs Mouint St. Mary,139.5,-2.333333,2,8,0.5,u,127,U,1
+Marist vs Rider,131.5,1.666667,3,7,0.4,NP,120,U,0
+Niagra vs Manhattan,141.5,0.9,4,6,0.5,NP,149,O,0
+North Texas  vs Wichita St,133.5,8.233333,3,7,0.7,o,145,O,1
+Wright State vs Oakland,161.5,-2.1,5,5,0.4,u,178,O,-1
+IU Indy vs Milwaukee,165.5,-12.8,2,8,0.2,u,178,O,-1
+Cincinnati vs UCF,150.5,-2.816667,4,6,0.5,u,145,U,1
+Northwestern vs Rutgers,143.5,-0.716667,4,6,0.4,NP,152,O,0
+Ohio State vs Washington,154.5,-8.983333,3,7,0.1,u,155,O,-1
+NC Central vs Morgan St,145.5,1.333333,5,5,0.6,o,167,O,1
+Delaware St vs Howard,131.5,-5.25,2,8,0.4,u,142,O,-1
+Alcorn St vs Alabama St,153.5,2.4,6,4,0.6,o,147,U,-1
+Grambling vs Florida A&M,141.5,3.716667,3,7,0.6,o,175,O,1
+Arkansas P-B vs Prairie View A&M,166.5,6.366667,7,3,0.7,o,134,U,-1
+Southern vs Bethune Cookman,152.5,10.516667,7,3,0.7,o,150,U,-1
+Maryland Eastern vs Norfolk St,130.5,9.033333,4,6,0.6,o,144,O,1
+SC State vs Coppin St,141.5,3.15,6,4,0.6,o,146,O,1
+Houston Christian vs lamar,134.5,2.216667,5,5,0.6,o,120,U,-1
+Navy vs American,140.5,-6.416667,2,8,0.4,u,116,U,1
+Incarnate Word vs Stephen F Austin,140.5,-2.716667,4,6,0.4,u,102,U,1
+New Orleans vs SE Louisiana,142.5,2.666667,5,5,0.6,o,155,O,1
+UTRGV vs Northwestern St,145.5,-2.916667,5,5,0.5,u,127,U,1
+Nicholls vs McNeese,146.5,-0.266667,6,4,0.4,NP,162,O,0
+Texas A&M CC vs East Texas A&M,140.5,2.066667,6,4,0.6,o,111,U,-1
+Mississippi Valley St vs Texas Southern,142.5,2.083333,5,5,0.5,o,135,U,-1
+Jackson St vs Alabama A&M,140.5,10.8,6,3,0.6,o,191,O,1
+Villanova  vs Providence,159.5,-4.783333,6,4,0.3,u,170,O,-1
+Marquette  vs St. John's,155.5,-6.366667,4,6,0.2,u,160,O,-1
+Northern Illinois vs Eastern Michigan,138.5,5.1,2,8,0.6,o,136,U,-1
+Kent State vs Buffalo,163.5,-4.5,7,3,0.3,u,168,O,-1
+Indiana vs Michigan St,141.5,6.45,4,5,0.6,o,141,U,-1
+Virgina  vs Louisville,154.5,-11.25,1,9,0.3,u,149,U,1
+Boston College vs Clemson,132.5,3.183333,3,7,0.8,o,124,U,-1
+Texas A&M vs Tennessee,158.5,7.683333,7,3,0.6,o,169,O,1
+UIC vs Northern Iowa,124.5,8.6,4,6,0.7,o,130,O,1
+George Mason vs Loyola Chicago,141.5,4.066667,6,4,0.6,o,156,O,1
+Dayton  vs Duquesne,152.5,-4.033333,6,4,0.4,u,136,U,1
+Wisconsin vs Minnesota,144.5,-1.433333,4,6,0.5,u,153,O,-1
+Miami vs Notre Dame,144.5,5.866667,7,3,0.5,o,150,O,1
+Massachusetts vs Western Michigan,161.5,-5.016667,8,2,0.4,u,167,O,-1
+Ohio vs Toledo,157.5,-0.383333,5,5,0.6,NP,186,O,0
+Central Michigan vs Miami Ohio,155.5,5.483333,4,6,0.5,o,161,O,1
+Ball State vs Akron,154.5,-5.65,5,5,0.4,u,164,O,-1
+Valparaiso vs Belmont,148.5,-5.333333,6,4,0.3,u,152,O,-1
+UCONN vs Seton Hall,130.5,7.266667,4,6,0.6,o,133,O,1
+Bradley vs Evansville,141.5,1.566667,5,5,0.7,o,184,O,1
+West Virginia vs Houston,128.5,8.55,3,7,0.8,o,125,U,-1
+Western Illinois vs Eastern Illinois,128.5,3.65,2,8,0.4,o,112,U,-1
+Iowa State vs Kansas,146.5,3.566667,5,5,0.7,o,147,O,1
+Oregon  vs Nebraska,146.5,-6.516667,3,7,0.3,u,145,U,1
+Alabama vs Mississippi St,171.5,-8.533333,5,5,0.5,u,179,O,-1
+Florida vs Oklahoma,154.5,2.466667,5,5,0.7,o,175,O,1
+Colorado St vs Fresno St,136.5,-0.15,2,8,0.4,NP,148,O,0
+Baylor  vs Oklahoma St,168.5,-6.966667,5,5,0.5,u,173,O,-1
+Grand Canyon vs New Mexico,140.5,1.85,4,6,0.5,o,151,O,1
+Georgetown vs Creighton,148.5,4.7,8,2,0.6,o,169,O,1
+Florida State vs Syracuse,158.5,-6.266667,5,5,0.3,u,180,O,-1
+Air Force vs San Jose,133.5,6.666667,6,4,0.7,o,132,U,-1
+Maryland vs USC,148.5,-5.55,3,7,0.5,u,159,O,-1
+Saint Mary's vs San Fran,141.5,2.1,5,5,0.3,o,150,O,1
+Boise State vs UNLV,147.5,-5.266667,4,6,0.4,u,174,O,-1
+VCU vs Rhode Island,148.5,-0.05,6,4,0.6,NP,159,O,0
+Army vs Holy Cross,143.5,-2.483333,5,5,0.5,NP,157,O,0
+Lehigh  vs Boston,145.5,2.166667,6,4,0.5,o,184,O,1
+Chattanooga vs Wofford,154.5,6.2,6,3,0.4,o,143,U,-1
+East Tennessee vs W Carolina,147.5,2.116667,6,4,0.6,o,140,U,-1
+Iowa vs Purdue,142.5,7.116667,7,3,0.7,o,151,O,1
+Hgh Point vs Winthrop,164.5,-11.5,3,7,0.2,u,167,O,-1
+Butler  vs Xavier,159.5,-4.45,7,3,0.3,u,164,O,-1
+Ole Miss vs Georgia,159.5,-1.35,5,5,0.5,u,192,O,-1
+Illinois State vs Indiana State,146.5,-9.216667,3,7,0.3,u,183,O,-1
+St. Bonaventure vs Saint Joseph's,150.5,6.5,7,3,0.7,o,132,U,-1
+La Salle vs Richmond,146.5,8.233333,6,4,0.8,o,127,U,-1
+Davidson vs George Wash,146.5,-3.533333,5,5,0.4,u,163,O,-1
+East Carolina vs South Florida,156.5,-2.366667,7,3,0.5,u,153,U,1
+Tulsa  vs Charlotte,149.5,3.066667,8,2,0.4,o,160,O,1
+Colorado  vs Cincinnati,149.5,-2.783333,2,7,0.4,u,145,U,1
+S Carolina Up vs Charleston SO,155.5,-2.333333,5,5,0.5,u,167,O,-1
+UNC Asheville vs Presbyterian,135.5,16.616667,4,4,0.8,o,141,O,1
+Radford vs Gardner-Webb,166.5,-10.133333,4,6,0.3,u,169,O,-1
+Iona vs Rider,144.5,-11.483333,2,8,0.3,u,140,U,1
+Pittsburgh vs Georgia Tech,149.5,1.333333,7,3,0.6,NP,155,O,0
+Saint Peter's vs Quinnipiac,143.5,-4.216667,3,7,0.3,u,144,O,-1
+Colgate vs Loyola Maryland,150.5,-2.666667,5,5,0.4,u,166,O,-1
+Sacred Heart vs Siena,143.5,-5.116667,4,6,0.4,u,166,O,-1
+Niagara vs Canisius,129.5,14.866667,5,5,0.7,o,113,U,-1
+Manhattan vs Fairfield,156.5,-7.333333,5,5,0.4,u,160,O,-1
+Furman vs Samford,147.5,-0.666667,5,5,0.4,u,150,O,-1
+Southern Miss vs Troy,147.5,-1.7,5,5,0.5,u,156,O,-1
+Coastal Carolina vs Marshall,148.5,-1.5,6,4,0.5,u,168,O,-1
+Auburn vs Missouri,154.5,2.55,3,7,0.4,o,158,O,1
+Kentucky vs LSU,153.5,3.216667,4,6,0.5,o,149,U,-1
+FIU vs Kennesaw St,170.5,-14.683333,4,6,0.1,u,175,O,-1
+Sam Houston vs Jacksonville St,149.5,0.733333,7,3,0.4,NP,139,U,0
+Lafayette vs Bucknell,138.5,3.733333,3,7,0.4,o,145,O,1
+UAB vs Tulane,150.5,-10.3,3,7,0.2,u,151,O,-1
+Missouri State vs Western KY,148.5,-2.9,5,5,0.4,u,159,O,-1
+Middle Tenn. vs Louisiana Tech,132.5,-0.116667,5,5,0.5,NP,117,U,0
+San Diego St vs Wyoming,148.5,1.6,5,5,0.6,o,131,U,-1
+Drake vs Southern Illinois,147.5,-4.766667,2,8,0.3,u,149,O,-1
+Fordham vs Saint Louis,149.5,-3.366667,6,4,0.5,u,134,U,1
+Rice  vs UTSA,145.5,-3.65,4,6,0.4,u,162,O,-1
+Temple vs Memphis,144.5,-4.616667,5,5,0.4,u,108,U,1
+UCF vs Kansas State,171.5,-3.45,6,4,0.4,u,155,U,1
+South Dakota St vs North Dakota St,149.5,5.566667,8,2,0.7,o,141,U,-1
+Louisiana vs Texas State,131.5,15.65,7,3,0.7,o,113,U,-1
+Illinois vs Northwestern,151.5,-11.8,3,7,0.1,u,147,U,1
+UCLA vs Penn State,149.5,0.216667,4,6,0.5,NP,131,U,0
+Vanderbilt vs Texas,165.5,-3.3,7,3,0.3,u,144,U,1
+North Carolina vs Stanford,143.5,3.166667,4,6,0.6,o,185,O,1
+Utah  vs Texas Tech,158.5,0.75,5,5,0.5,o,162,O,1
+South Carolina vs Arkansas,157.5,6.7,7,3,0.7,o,182,O,1
+Portland  vs Pepperdine,146.5,-1.616667,5,5,0.2,u,130,U,1
+Virginia Tech  vs SMU,157.5,-1.933333,8,2,0.4,u,153,U,1
+Oral Roberts  vs Denver,155.5,-7.316667,5,5,0.4,u,185,O,-1
+Nevada vs Utah State,152.5,-1.083333,6,4,0.5,u,133,U,1
+Pacific vs Santa Clara,152.5,3.733333,7,3,0.4,o,154,O,1
+Loyola Marymount vs Oregon State,140.5,2.883333,6,4,0.5,o,146,O,1
+Arizona State vs Arizona,166.5,5.866667,10,0,0.8,o,171,O,1
+Michigan  vs Washington,163.5,-5.733333,4,6,0.3,u,154,U,1
+Duke  vs California,151.5,2.95,6,4,0.7,o,127,U,-1
+TCU vs BYU,155.5,7.55,7,3,0.7,o,146,U,-1
+NJIT vs UMass Lowell,148.5,-0.333333,5,4,0.5,u,137,U,1
+UMBC vs Bryant,135.5,2.383333,4,6,0.6,o,153,O,1
+Mercer vs VMI,155.5,-0.433333,6,4,0.4,NP,144,U,0
+New Mexico St vs Liberty,142.5,6.483333,4,4,0.7,o,144,O,1
+Robert Morris vs IU Indy,158.5,1.35,6,4,0.4,o,189,O,1
+Binghampton vs UAlbany,139.5,4.316667,4,6,0.6,o,122,U,-1
+JMU vs App State,135.5,9,5,5,0.6,o,145,O,1
+Youngstown St vs Wright st,142.5,16.55,5,5,0.8,o,176,O,1
+Oakland vs Milwaukee,165.5,-4.516667,6,4,0.5,u,133,U,1
+Detriot Mercy vs N Kentucky,158.5,-0.166667,7,3,0.4,NP,167,O,0
+Green Bay vs Cleveland St,147.5,10.75,5,5,0.7,o,161,O,1
+Maine  vs Vermont,130.5,7.216667,6,4,0.6,o,129,U,-1
+Elon  vs Northeastern,161.5,5.833333,9,1,0.7,o,163,O,1
+NC A&T vs William & Mary,162.5,-12.083333,4,6,0.2,u,186,O,-1
+Drexel vs Monmouth,131.5,-4.816667,1,9,0.5,u,124,U,1
+Hofstra vs Stony Brook,135.5,0.7,6,4,0.6,NP,147,O,0
+The Citadel vs UNC Greensboro,146.5,11.066667,6,4,0.6,o,135,U,-1
+Old Dominion vs Georgia Southern,163.5,-11.316667,6,4,0.2,u,171,O,-1
+West Georgia vs Stetson,151.5,8.266667,6,3,0.7,o,181,O,1
+Queens vs FGCU,167.5,-9.75,4,5,0.5,u,159,U,1
+N Florida vs N Alabama,159.5,-2.233333,5,5,0.4,u,196,O,-1
+UTEP vs Delaware,126.5,3.866667,5,5,0.6,o,139,O,1
+Jacksonville vs Central Arkansas,134.5,11.65,4,6,0.7,o,122,U,-1
+Kansas City vs South Dakota,158.5,3.05,6,4,0.6,o,182,O,1
+St. Thomas MN vs North Dakota,153.5,8.633333,6,4,0.7,o,171,O,1
+Charleston vs Towson,142.5,5.416667,5,5,0.7,o,113,U,-1
+Arkansas St vs S Alabama,153.5,-5.65,5,5,0.5,u,178,O,-1
+E Kentucky vs Austin Peay,155.5,3.133333,6,4,0.5,o,146,U,-1
+Bellarmine vs Lipscomb,157.5,2.016667,7,2,0.5,o,152,U,-1
+E Illinois vs Little Rock,135.5,6.083333,8,2,0.5,o,137,O,1
+Cal Baptist vs Abilene Christian,136.5,3.1,6,4,0.7,o,132,U,-1
+S Indiana vs Tennessee Tech,142.5,-5.933333,4,6,0.4,u,125,U,1
+SIUe vs UT Martin,131.5,1.55,4,6,0.4,o,124,U,-1
+Morehead St vs Tennessee St,149.5,4.35,7,3,0.5,o,205,O,1
+Tarleton St vs Southern Utah,151.5,-8.233333,5,5,0.4,u,211,O,-1
+Wichita St vs FAU,154.5,-2.383333,5,5,0.4,u,152,U,1
+Cal St Fullerton vs UC Davis,168.5,-3.366667,6,4,0.4,u,143,U,1
+Idaho vs Idaho St,148.5,11.216667,7,3,0.8,o,144,U,-1
+E Washington vs Weber St,159.5,-1.983333,6,4,0.5,u,171,O,-1
+Lindenwood vs SEMO,155.5,-11.616667,4,6,0.4,u,164,O,-1
+UT Arlington vs Utah Tech,141.5,4.566667,6,4,0.7,o,108,U,-1
+UC Santa Barbra vs Cal St Bakersfield,148.5,2.016667,5,5,0.5,o,144,U,-1
+Gonzaga  vs Washington St,155.5,-7.55,5,5,0.3,u,151,U,1
+San Diego vs Seattle,148.5,-5.266667,3,7,0.3,u,139,U,1
+UC Riverside vs Long Beach St,144.5,3.433333,5,5,0.5,o,161,O,1
+Hawaii vs Cal Poly,155.5,-11.1,2,8,0.3,u,152,U,1
+Cal St Northridge vs UC San Diego,160.5,-4.416667,5,5,0.4,u,163,O,-1
+N Colorado vs Portland St,153.5,3.716667,8,2,0.7,o,149,U,-1
+N Arizona vs Sac St,154.5,7.116667,7,3,0.6,o,152,U,-1
+Creighton  vs Providence,162.5,-4.433333,7,3,0.5,u,181,O,-1
+Toldeo vs Kent State,171.5,-8.183333,6,4,0.3,u,171,U,1
+Baylor vs Kansas,155.5,-3.033333,6,4,0.5,u,142,U,1
+Loyla Chicago vs Dayton,142.5,-3.283333,5,5,0.4,u,129,U,1
+Marquette vs DePaul,142.5,-4.283333,4,6,0.4,u,155,O,-1
+Ohio  vs Ball State,147.5,5.166667,7,3,0.6,o,147,U,-1
+Colorado St vs Boise St,141.5,0.966667,5,5,0.5,o,152,O,1
+Michigan St vs Washington,141.5,7.133333,3,7,0.6,o,143,O,1
+UConn vs Georgetown,141.5,5.566667,6,4,0.6,o,126,U,-1
+Minnesota vs Illinois,142.5,-2.7,4,6,0.5,u,144,O,-1
+Virginia vs SMU,153.5,-5.816667,4,6,0.3,u,140,U,1
+Kentucky  vs Tennessee,146.5,10.9,7,3,0.8,o,158,O,1
+Butler vs Seton Hall,144.5,0.5,6,4,0.6,NP,143,U,0
+Notre Dame vs Virginia Tech,141.5,-1,6,4,0.5,NP,165,O,0
+Georgia Tech vs NC State,156.5,-6.816667,6,4,0.3,u,152,U,1
+Mount St. Marys vs Canisius,134.5,1.55,2,8,0.5,o,146,O,1
+Elon vs Hofstra,149.5,2.483333,8,2,0.5,o,174,O,1
+Duquesne vs Fordham,143.5,4.333333,6,4,0.6,o,137,U,-1
+Alabama vs Oklahoma,175.5,-7.583333,7,3,0.4,u,164,U,1
+UCLA vs Ohio State,148.5,-4.65,2,8,0.5,u,160,O,-1
+Holy Cross vs Lafayette,137.5,3.166667,5,5,0.6,o,129,U,-1
+Boston vs Loyola Maryland,152.5,-1.633333,6,4,0.4,u,131,U,1
+Eastern Michigan vs Bowling Green,142.5,14.783333,5,5,0.6,o,164,O,1
+Buffalo vs Miami (OH),159.5,1.233333,6,3,0.6,o,207,O,1
+Wagner vs New Haven,130.5,2.016667,5,5,0.6,o,154,O,1
+Chattanooga vs Western Carolina,149.5,-2.35,6,4,0.4,u,172,O,-1
+Old Dominion vs App State,140.5,1.216667,6,4,0.4,o,148,O,1
+Iowa State vs Cincinnati,141.5,0.083333,1,8,0.6,NP,149,O,0
+Florida vs Vanderbilt,163.5,-3.683333,5,5,0.4,u,102,U,1
+Bradley vs Illinois State,148.5,-3.283333,6,4,0.5,u,150,O,-1
+Bucknell vs Colgate,140.5,3.1,4,6,0.5,o,171,O,1
+TCU vs Utah,155.5,5.35,6,4,0.7,o,161,O,1
+Rutgers vs Wisconsin,149.5,-1.616667,6,4,0.6,u,183,O,-1
+Iowa vs Indiana,143.5,4.133333,7,3,0.6,o,131,U,-1
+Winthrop vs UNC Asheville,152.5,1.666667,3,4,0.6,NP,136,U,0
+Presbyterian vs Gardner-Webb,147.5,7.316667,7,3,0.6,o,147,U,-1
+Rider vs Saint Peter's,135.5,0.55,3,7,0.6,o,127,U,-1
+Syracuse vs Boston College,138.5,0.95,4,6,0.4,NP,154,O,0
+Navy vs Lehigh,130.5,4,4,6,0.6,o,161,O,1
+Columbia vs Brown,140.5,12.816667,5,5,0.7,o,166,O,1
+St. Thomas vs North Dakota St,150.5,7.8,7,3,0.7,o,131,U,-1
+South Dakota vs North Dakota,161.5,-4.033333,7,3,0.3,u,176,O,-1
+Cornell vs Yale,175.5,-1.666667,6,4,0.5,u,170,U,1
+Youngstown St vs Cleveland St,156.5,10.6,6,4,0.8,o,158,O,1
+Detriot Mercy vs IUI,169.5,-8.883333,6,4,0.2,u,157,U,1
+W Michigan vs Akron,167.5,-10.483333,6,4,0.1,u,193,O,-1
+Fairfield vs Marist,142.5,-4.566667,4,6,0.4,u,149,O,-1
+Siena vs Manhattan,146.5,-3.65,5,5,0.5,u,133,U,1
+Princeton vs Harvard,132.5,2.95,3,7,0.7,o,167,O,1
+Stonehill vs Mercyhurst,128.5,6.05,5,4,0.7,o,119,U,-1
+C Connecticut vs Saint Francis,144.5,-0.083333,6,4,0.5,NP,188,O,0
+Le Moyne vs Chicago St,148.5,-13.533333,2,8,0.1,u,129,U,1
+ETSU vs Samford,148.5,1.733333,6,4,0.4,o,141,U,-1
+West Georgia vs FGCU,161.5,-7.133333,5,5,0.4,u,162,O,-1
+Queens vs Stetson,164.5,-0.666667,6,4,0.6,NP,168,O,0
+N Florida vs C Arksansas,164.5,-1.233333,5,5,0.6,u,167,O,-1
+Sam Houston vs FIU,168.5,-19.016667,3,7,0.2,u,139,U,1
+New Mexico St vs Delaware,135.5,2.066667,5,5,0.5,o,165,O,1
+Miami vs Clemson,143.5,3.483333,7,3,0.6,o,128,U,-1
+Utah St vs Grand Caynon,148.5,-1.533333,4,6,0.5,u,158,O,-1
+St Bonnies vs La Salle,144.5,9.7,7,3,0.7,o,152,O,1
+Longwood vs Radford,158.5,-11.383333,2,8,0.2,u,168,O,-1
+UNI vs Valpo,130.5,11.533333,7,3,0.7,o,98,U,-1
+Drake  vs UIC,140.5,-4.3,4,6,0.4,u,141,O,-1
+Quinnipiac vs Merrimack,142.5,-2.616667,2,8,0.4,u,154,O,-1
+UMass vs N Illinois,156.5,-3.3,5,5,0.3,u,138,U,1
+Penn  vs Dartmouth,163.5,-9.866667,6,4,0.2,u,158,U,1
+Coastal Carolina vs Georgia Southern,156.5,-1.633333,8,2,0.6,u,154,U,1
+Jacksonville vs N Alabama,134.5,9.716667,2,7,0.6,o,158,O,1
+Kennesaw St vs W Kentucky,163.5,-9.75,4,6,0.4,u,146,U,1
+UTEP vs Liberty,137.5,4.6,5,5,0.7,o,149,O,1
+Georgia St vs UL Monroe,154.5,3.816667,7,3,0.7,o,134,U,-1
+Missouri vs LSU,151.5,-3.633333,3,7,0.3,u,148,U,1
+Arizona vs UCF,165.5,-1.2,6,4,0.4,u,161,U,1
+Michigan vs Oregon,157.5,-6.083333,3,7,0.3,u,152,U,1
+Nebraska vs Northwestern,148.5,-4.4,3,7,0.3,u,135,U,1
+UNC vs Cal,151.5,4.683333,6,4,0.5,o,162,O,1
+Arkansas vs Georgia,182.5,-11.3,6,4,0.1,u,166,U,1
+Indiana St vs Murray St,165.5,-16.15,4,6,0.2,u,166,O,-1
+Texas Southern vs Alcorn St,147.5,-2.183333,3,4,0.4,u,143,U,1
+Richmond vs St Louis,162.5,-11.783333,6,4,0.3,u,151,U,1
+Prarie View vs Jackson St,164.5,-2.45,6,4,0.5,u,160,U,1
+Nevada vs Air Force,132.5,3.75,4,6,0.6,o,147,O,1
+Charleston vs Stony Brook,141.5,5.633333,5,5,0.7,o,218,O,1
+Mercer vs UNC Greensboro,157.5,-1.5,5,5,0.4,NP,194,O,0
+UC San Diego vs Bakersfield,149.5,-2.6,5,5,0.5,u,145,U,1
+Lamar vs Nicholls,139.5,-2.65,4,6,0.5,u,170,O,-1
+Louisiana vs S Alabama,128.5,6.916667,5,5,0.6,o,115,U,-1
+JMU vs Marshall,151.5,1.733333,7,3,0.6,o,149,U,-1
+Morehead St vs Tenn Tech,142.5,0.016667,4,6,0.5,NP,146,O,0
+W Illinois vs Little Rock,135.5,3.85,5,5,0.5,o,165,O,1
+UT Arlington vs Utah Valley,144.5,4.3,6,4,0.6,o,160,O,1
+Howard vs NC Central,140.5,3.1,4,6,0.5,o,152,O,1
+Norfolk St vs SCST,141.5,0.166667,5,5,0.5,NP,171,O,0
+Morgan St vs Delaware St,138.5,-4.9,2,7,0.5,u,159,O,-1
+Coppin St vs MD Eastern,136.5,7.483333,7,3,0.7,o,137,O,1
+SE Louisana vs T A&M CC,128.5,10.116667,5,5,0.7,o,124,U,-1
+E Texas A&M vs Houston Christian,141.5,-2.55,5,5,0.5,u,151,O,-1
+Arkansas St vs Troy,164.5,-4.083333,6,3,0.4,u,173,O,-1
+Southern Miss vs Texas St,139.5,3.366667,8,2,0.6,o,141,O,1
+Southern Indiana vs Tenn St,150.5,-2.6,6,4,0.6,u,140,U,1
+Lindenwood vs UT Martin,147.5,-8.316667,4,6,0.3,u,124,U,1
+SIUe vs SEMO,140.5,-2.75,4,6,0.4,u,123,U,1
+UNLV vs San Jose St,149.5,-9.716667,5,5,0.3,u,138,U,1
+Southern vs Grambling,152.5,-1.933333,4,6,0.3,u,124,U,1
+Wofford  vs Furman,152.5,3.233333,5,5,0.4,o,144,U,-1
+UC Irvine vs UC Davis,146.5,9.983333,5,5,0.8,o,147,O,1
+Northwestern St vs Incarnate Word,141.5,-5.95,4,6,0.5,u,150,O,-1
+N Arizona vs Portland St,141.5,10.383333,5,5,0.9,o,115,U,-1
+LA Tech vs Jax St,127.5,7.283333,5,5,0.7,o,124,U,-1
+Kansas City vs sdst,151.5,9.166667,8,2,0.8,o,152,O,1
+Mcneese vs UTRG,141.5,2.4,5,5,0.5,o,154,O,1
+Purdue vs USC,155.5,-0.633333,7,3,0.6,u,133,U,1
+Duke vs Stanford,146.5,1.816667,4,6,0.6,o,130,U,-1
+Pacific vs Oregon St,139.5,4.433333,6,4,0.7,o,145,O,1
+Colorado vs West Virginia,144.5,2.183333,3,7,0.5,o,133,U,-1
+Bethune vs Miss Valley St,144.5,9.65,5,5,0.6,o,142,U,-1
+Wake Forest vs Florida St,167.5,-4.25,7,3,0.4,u,137,U,1
+SF Austin vs New Orleans,144.5,-0.75,5,5,0.5,u,163,O,-1
+E Washington vs Idaho St,153.5,8.466667,7,3,0.8,o,150,U,-1
+Texas A&M vs Texas,165.5,-2.283333,7,3,0.4,u,144,U,1
+South Carolina  vs Auburn,152.5,11.616667,6,4,0.8,o,138,U,-1
+Missouri St vs MTSU,139.5,4.75,6,4,0.5,o,177,O,1
+Florida A&M vs AR Pine Bluff,147.5,11.066667,6,4,0.6,o,138,U,-1
+Belmont vs S Illinois,153.5,-8.783333,5,5,0.3,u,141,U,1
+Saint Marys vs Santa Clara,156.5,-0.55,7,3,0.5,NP,116,U,0
+Wyoming vs Fresno St,145.5,-7.4,3,7,0.3,u,123,U,1
+SC Upstate vs High Point,149.5,-1.066667,4,6,0.5,u,158,O,-1
+Robert Morris vs N Kentucky,152.5,7.583333,8,2,0.9,o,181,O,1
+Long Island vs FDU,148.5,-12.283333,3,7,0.3,u,125,U,1
+Campbell vs UNC Wilmington,150.5,-0.616667,7,3,0.6,NP,153,O,0
+The Citadel vs VMI,141.5,1.45,5,5,0.6,o,150,O,1
+Bellermine vs E Kentucky,155.5,3.8,7,3,0.5,o,158,O,1
+Austin Peay vs Lipscomb,153.5,0.316667,4,6,0.4,NP,160,O,0
+Louisville vs Pitt,152.5,-3.2,3,7,0.5,u,159,O,-1
+New Mexico vs San Diego St,145.5,-5.216667,5,5,0.4,u,162,O,-1
+Long Beach St vs CSU Northridge,157.5,1.083333,6,4,0.5,o,167,O,1
+Fullerton vs UC Riverside,158.5,-3.3,3,7,0.6,u,153,U,1
+St Johns vs Villinova,149.5,5.616667,7,3,0.6,o,165,O,1
+Omaha vs Oral Roberts,146.5,-1.85,5,5,0.5,u,135,U,1
+Ole Miss vs Miss St,147.5,11.6,7,3,0.7,o,135,U,-1
+Abilene Christan vs Southern Utah,148.5,-2.7,7,3,0.5,u,126,U,1
+Portland vs LMU,147.5,-4.033333,6,4,0.3,u,129,U,1
+Hawaii vs Santa Barbra,143.5,1.883333,3,7,0.4,o,139,U,-1
+Montana  vs Montana St,150.5,-0.216667,5,5,0.4,NP,143,U,0
+Idaho vs Weber St,156.5,-1.233333,5,5,0.4,u,142,U,1
+Tarleton St vs Utah Tech,153.5,-3.95,7,3,0.5,u,146,U,1
+Gonzaga vs Seattle U,151.5,-10.45,3,7,0.4,u,121,U,1
+Kansas St vs Oklahoma St,176.5,-7.133333,6,4,0.4,u,167,U,1
+N Colorado vs Sac St,166.5,0.45,7,3,0.5,NP,182,O,0
+FAU vs Temple,153.5,-9.3,3,5,0.2,u,152,U,1
+Penn State vs Maryland,147.5,-5.666667,4,6,0.4,u,169,O,-1
+American vs Army,145.5,-1.766667,5,5,0.5,u,145,U,1
+Witchita St vs South Florida,156.5,-3.316667,5,5,0.4,u,171,O,-1
+Charlotte vs East Carolina,141.5,9.166667,8,2,0.9,o,143,O,1
+Oakland  vs Green Bay,155.5,1.733333,6,4,0.6,NP,151,U,0
+Milwaukee vs Purdue FW,149.5,-4,3,7,0.4,u,182,O,-1
+Tulsa vs UAB,157.5,-1.983333,6,4,0.5,u,176,O,-1
+North Texas vs Tulane,135.5,4.95,3,7,0.7,o,134,U,-1
+UTSA vs Memphis,147.5,-6.166667,5,5,0.4,u,164,O,-1
+Arizona St vs Houston,144.5,6.633333,5,5,0.5,o,176,O,1
+Washington St vs San Fran,144.5,0.666667,6,4,0.5,o,165,O,1
+Northeastern vs Monmouth,146.5,-0.55,5,5,0.6,NP,149,O,0
+Stonehill vs St. Francis,141.5,-0.183333,4,6,0.5,NP,124,U,0
+Vermont vs UAlbany,144.5,-5.833333,5,5,0.4,u,143,U,1
+Drexel vs Towson,125.5,-0.55,3,7,0.3,u,117,U,1
+Iona  vs St. Peter's,145.5,-13.483333,2,8,0.1,u,140,U,1
+Sacred Heart vs Rider,141.5,-2.75,4,6,0.3,u,190,O,-1
+Cornell vs Brown,163.5,9.15,6,4,0.6,o,156,U,-1
+Columbia vs Yale,154.5,4.65,5,5,0.6,o,165,O,1
+Fairfield vs Siena,143.5,0.25,5,5,0.5,NP,162,O,0
+Mount St. Mary's vs Niagara,132.5,3.55,3,7,0.6,o,126,U,-1
+Merrimack vs Marist,135.5,0.416667,3,7,0.6,o,123,U,-1
+Manhattan vs Quinnipiac,154.5,-9.533333,4,6,0.2,u,190,O,-1
+Central Conn vs Mercyhurst,134.5,4.65,6,4,0.5,o,140,O,1
+Penn vs Harvard,148.5,0.383333,5,5,0.4,NP,127,U,0
+Wagner vs FDU,139.5,-0.466667,5,5,0.5,NP,129,U,0
+New Hampshire vs Maine,129.5,13.333333,6,4,0.8,o,113,U,-1
+UMBC vs Binghamton,141.5,-1.383333,5,4,0.4,u,138,U,1
+Bryant vs NJIT,132.5,3.733333,2,7,0.8,o,134,O,1
+St. Joseph's vs VCU,153.5,0.216667,6,4,0.6,NP,151,U,0
+Prarie View A&M vs Alcorn St,153.5,-8.183333,3,7,0.3,u,151,U,1
+Long Island  vs Le Moyne,147.5,-17.066667,1,9,0.1,u,160,O,-1
+McNeese vs Texas A&M CC,141.5,-2.433333,5,5,0.5,u,124,U,1
+George Washington vs George Mason,154.5,-2.583333,6,4,0.6,u,133,U,1
+Alabama A&M vs Alabama St,147.5,4.483333,4,5,0.6,o,142,U,-1
+Princeton vs Dartmouth,145.5,4.016667,5,5,0.6,o,140,U,-1
+Providence vs Marquette,166.5,-7.016667,7,3,0.4,u,209,O,-1
+East Texas A&M vs Incarnate Word,142.5,-6.55,5,5,0.5,u,138,U,1
+Bethune Cookman vs Arkansas Pine Bluff,155.5,-2.75,4,6,0.4,u,169,O,-1
+New Haven vs Chicago St,130.5,1.466667,4,6,0.5,NP,118,U,0
+Loyola Maryland vs Lehigh,147.5,-7.666667,5,5,0.3,u,169,O,-1
+SE Lousiana vs UT Rio Grande,135.5,0.233333,4,6,0.5,o,133,U,-1
+Stephen F Austin vs Nicholls,144.5,3.216667,6,4,0.6,o,141,U,-1
+Florida A&M vs Miss Valley St,140.5,5.616667,4,6,0.5,o,110,U,-1
+Texas Southern vs Jackson St,156.5,1,5,5,0.5,o,183,O,1
+Northwestern St vs Houston Christian,139.5,3.5,6,4,0.7,o,162,O,1
+Lamar vs New Orleans,146.5,-2.283333,6,4,0.6,u,165,O,-1
+Montana St vs Northern Colorado,155.5,-1.216667,6,4,0.5,u,141,U,1
+Montana vs N Arizona,144.5,1.083333,3,7,0.5,o,170,O,1
+North Carolina A&T vs Hampton,142.5,2.716667,5,5,0.6,o,143,O,1
+Toledo vs UMass,163.5,-2.566667,6,4,0.5,u,166,O,-1
+Minnesota vs Ohio State,143.5,3.333333,6,4,0.6,o,156,O,1
+Akron vs Buffalo,169.5,-8.45,6,4,0.3,u,145,U,1
+Indiana vs Michigan,162.5,-8.666667,4,6,0.2,u,158,U,1
+UCF vs Iowa St,155.5,-4.966667,2,8,0.3,u,144,U,1
+LSU vs Florida,159.5,-1.116667,4,6,0.3,u,140,U,1
+NC State vs Clemson,143.5,-1.983333,4,6,0.4,u,156,O,-1
+St. Louis vs Duquesne,164.5,-15.75,5,5,0.3,u,158,U,1
+Miami (OH) vs Kent State,172.5,-6.633333,7,3,0.2,u,208,O,-1
+Loyola Chicago vs St. Bonaventure,148.5,3.583333,7,2,0.6,o,154,O,1
+Seton Hall vs St. John's,143.5,4.716667,5,5,0.6,o,125,U,-1
+Florida St vs Miami,166.5,-8.083333,6,4,0.4,u,128,U,1
+Northern Illinois vs Ohio,151.5,-0.216667,3,7,0.3,u,157,O,-1
+Bowling Green vs Western Michigan,153.5,13.85,8,2,0.8,o,126,U,-1
+Ball State vs Central Michigan,141.5,11.333333,5,5,0.9,o,135,U,-1
+Oklahoma vs South Carolina,149.5,4.7,4,6,0.6,o,161,O,1
+Depaul vs Butler,150.5,-1.866667,5,5,0.6,u,167,O,-1
+Evansville vs UIC,135.5,-4.483333,3,7,0.4,u,125,U,1
+Oklahoma State vs TCU,163.5,-2.2,5,5,0.4,u,133,U,1
+Rutgers vs Iowa,138.5,8.383333,7,3,0.5,o,130,U,-1
+Boise St vs Wyoming,147.5,1.166667,6,4,0.6,o,146,U,-1
+UT Martin vs SEMO,139.5,-4.816667,3,7,0.4,u,116,U,1
+Michigtan State vs Oregon,140.5,-1.483333,1,9,0.6,NP,120,U,0
+Texas Tech vs Baylor,155.5,-8.95,3,7,0.3,u,165,O,-1
+Vanderbilt vs Arkansas,174.5,-5.616667,5,5,0.4,u,161,U,1
+Georgia vs Missouri,165.5,-7.166667,4,6,0.4,u,146,U,1
+Utah vs Kansas State,170.5,-5.25,6,4,0.4,u,159,U,1
+SMU vs Wake Forest,158.5,-6.533333,5,5,0.3,u,170,O,-1
+Air Force vs Colorado St,133.5,7.15,7,3,0.6,o,133,U,-1
+Auburn vs Ole Miss,150.5,11.933333,7,3,0.7,o,144,U,-1
+Purdue vs UCLA,146.5,1.15,5,5,0.6,o,136,U,-1
+San Jose St vs Nevada,142.5,-2.25,4,6,0.3,NP,141,U,0
+Kansas vs Colorado,155.5,-2.383333,3,7,0.5,u,144,U,1
+UNLV vs Utah St,156.5,-7.383333,6,4,0.5,u,162,O,-1
+UNC Ashville vs SC Upstate,142.5,5.066667,6,4,0.6,o,152,O,1
+Samford vs Wofford,156.5,8.2,8,2,0.6,o,166,O,1
+UNC Greensboro vs VMI,150.5,4.216667,6,4,0.3,o,163,O,1
+Dayton vs La Salle,136.5,2.883333,3,7,0.5,o,131,U,-1
+Radford vs Winthrop,164.5,-9.933333,4,6,0.4,u,151,U,1
+Maryland vs Illinois,149.5,-6.733333,5,5,0.3,u,159,O,-1
+Notre Dame vs UNC,148.5,6.333333,8,2,0.6,o,160,O,1
+Murray St vs Drake,158.5,-5.633333,5,5,0.3,u,191,O,-1
+Indiana St vs Bradley,153.5,-0.416667,6,4,0.4,NP,143,U,0
+Colgate vs American,148.5,-4.933333,4,5,0.4,u,136,U,1
+Rhode Island vs Richmond,142.5,-4.2,4,6,0.5,u,137,U,1
+Fordham vs Davidson,130.5,7.95,5,5,0.7,o,131,O,1
+Tulane vs FAU,154.5,-8.883333,3,7,0.1,u,153,U,1
+Army vs Bucknell,145.5,2,5,5,0.4,NP,171,O,0
+Lafayette vs Boston U,145.5,-3.05,5,5,0.4,u,150,O,-1
+Gardner-Webb vs Longwood,155.5,-0.383333,5,5,0.4,u,147,U,1
+Charleston Southern vs Presbyterian,148.5,4.083333,8,2,0.5,o,170,O,1
+Georgetown vs Villanova,143.5,4.866667,8,2,0.7,o,117,U,-1
+Xavier vs Creighton,155.5,0.916667,8,2,0.6,NP,187,O,0
+Pittsburgh vs Boston College,136.5,4.433333,6,4,0.7,o,127,U,-1
+Holy Cross vs Navy,131.5,-1.55,3,7,0.2,u,153,O,-1
+Cleveland St vs Wright St,159.5,4.85,5,5,0.6,o,164,O,1
+Purdue FW vs Detriot Mercy,155.5,1.05,6,4,0.6,NP,159,O,0
+IUI vs Oakland,178.5,-18.283333,4,6,0,u,188,O,-1
+Furman vs The Citadel,139.5,5.766667,6,3,0.7,o,152,O,1
+W Carolina vs Mercer,160.5,-1.633333,7,3,0.4,u,164,O,-1
+East Tennessee St vs Chattanooga,145.5,5.333333,5,5,0.7,o,133,U,-1
+Troy vs Old Dominion,152.5,1.833333,6,4,0.6,o,160,O,1
+Texas vs Kentucky,154.5,2.1,6,4,0.6,o,165,O,1
+N Alabama vs Queens,162.5,-0.716667,6,4,0.5,NP,149,U,0
+E Carolina vs Wichita St,144.5,4.466667,7,3,0.7,o,137,U,-1
+Liberty vs W Kentucky,148.5,-5.883333,3,7,0.3,u,145,U,1
+Kennesaw St vs Sam Houston,166.5,-17.533333,3,7,0.3,u,180,O,-1
+Southern Illinois vs Valparaiso,142.5,-4.116667,4,6,0.4,u,132,U,1
+UTSA vs North Texas,137.5,3,4,6,0.5,o,143,O,1
+Temple  vs Rice,144.5,-1.966667,5,5,0.6,u,134,U,1
+Memphis vs Tulsa,153.5,-4.95,7,3,0.5,u,149,U,1
+South Dakota vs Omaha,160.5,-1.066667,6,4,0.4,u,132,U,1
+Tarleton St vs UT Arlington,147.5,3.516667,7,3,0.6,o,135,U,-1
+Utah Valley vs Southern Utah,157.5,-1,8,2,0.7,o,154,U,-1
+Cincinnati vs Arizona,153.5,0.05,4,6,0.5,NP,128,U,0
+Washington vs Nebraska,150.5,-3.283333,3,7,0.5,u,142,U,1
+Pepperdine vs Gonzaga,146.5,-6.616667,3,7,0.2,u,144,U,1
+Nothern Iowa vs Illinois St,131.5,1.65,6,4,0.5,o,113,U,-1
+Fresno St vs New Mexico,146.5,-8.716667,5,5,0.4,u,157,O,-1
+West Virginia vs Arizona St,148.5,6.6,6,4,0.6,o,138,U,-1
+Virginia Tech vs Syracuse,150.5,0.4,7,3,0.7,o,150,U,-1
+Miss St vs Texas A&M,159.5,-6.033333,5,5,0.4,u,156,U,1
+Washington St vs San Diego,154.5,1.483333,5,5,0.4,o,188,O,1
+Loyla Marymount vs Seattle U,136.5,0,4,6,0.4,NP,129,U,0
+Utah Tech vs Cal Baptist,141.5,-5.05,5,5,0.5,u,137,U,1
+Oregon St vs Saint Marys,142.5,4.916667,7,3,0.7,o,132,U,-1
+Northwestern vs USC,153.5,-11.366667,3,7,0.3,u,142,U,1
+San Diego St vs Grand Canyon,143.5,-1.783333,3,7,0.4,u,139,U,1
+Stetson vs Lipscomb,157.5,6.683333,8,2,0.7,o,153,U,-1
+FGCU vs Austin Peay,125.5,26.833333,4,6,1,o,145,O,1
+UL Monroe vs Marshall,160.5,-7.116667,6,4,0.4,u,175,O,-1
+Louisiana vs App State,125.5,13.633333,6,4,0.7,o,130,O,1
+Vermont vs Umass Lowell,144.5,-6.316667,5,5,0.2,u,145,O,-1
+NJIT vs UMBC,142.5,0.75,6,4,0.5,o,161,O,1
+Binghampton vs New Hampshire,136.5,0.483333,3,7,0.7,NP,170,O,0
+U Albany vs Maine,129.5,2.65,4,6,0.5,o,101,U,-1
+Green Bay vs Youngstown St,141.5,16.383333,8,2,0.8,o,169,O,1
+South Florida vs UAB,166.5,-8.2,6,4,0.2,u,130,U,1
+Wisconsin vs Penn State,159.5,-1.033333,6,4,0.5,u,169,O,-1
+Merrimack vs Iona,144.5,-12.716667,1,8,0.1,u,121,U,1
+Milwaukee vs Robert Morris,149.5,11.816667,8,2,0.9,o,164,O,1
+Quinnipiac vs Mount St Mary's,148.5,-6.833333,3,7,0.4,u,139,U,1
+Niagra vs Fairfield,139.5,4.116667,6,4,0.6,o,123,U,-1
+Canisius vs Sacred Heart,143.5,2.95,6,4,0.6,o,135,U,-1
+Marist vs Siena,134.5,0.966667,4,6,0.4,o,119,U,-1
+UNC Wilmington vs William & Mary,157.5,-13.416667,5,5,0.3,u,147,U,1
+Campbell vs Charleston,161.5,-4.966667,7,3,0.5,u,170,O,-1
+Towson vs Elon,145.5,-0.533333,6,4,0.5,u,131,U,1
+Monmouth vs Hampton,134.5,-1.516667,2,8,0.5,u,128,U,1
+Hofstra vs North Carolina A&T,149.5,0.083333,7,3,0.4,NP,157,O,0
+Stony Brook vs Northeastern,147.5,8.116667,9,1,0.7,o,175,O,1
+South Alabama vs James Madison,138.5,-0.633333,4,6,0.6,u,173,O,-1
+Southern Miss vs Georgia st,144.5,-2.233333,7,3,0.4,u,131,U,1
+Arkansas St vs Georgia Southern,176.5,-16.3,7,3,0.1,u,153,U,1
+Texas State vs Coastal Carolina,140.5,4.25,6,4,0.5,o,142,O,1
+Eastern Kentucky vs North Florida,167.5,-6.066667,4,5,0.3,u,172,O,-1
+Central Arkansas vs West Georgia,153.5,-0.1,6,4,0.6,NP,151,U,0
+Bellarmine vs Jacksonville,139.5,3.966667,4,6,0.6,o,147,O,1
+Western Illinois vs Morehead St,139.5,1.95,6,4,0.7,o,137,U,-1
+North Dakota vs Oral Roberts,146.5,7.95,7,3,0.7,o,141,U,-1
+Little Rock vs SEMO,147.5,-0.4,7,3,0.5,u,135,U,1
+Tennessee Tech vs Lindenwood,150.5,-11.283333,4,6,0.3,u,157,O,-1
+Eastern Illinois vs Southern Indiana,134.5,5.866667,3,7,0.6,o,110,U,-1
+South Dakota St vs St. Thomas MN,155.5,4.683333,7,3,0.5,o,143,U,-1
+North Dakota ST vs Denver,156.5,-0.683333,7,3,0.5,u,159,O,-1
+Cal Poly vs UC Santa Barbra,159.5,-5.616667,3,7,0.4,u,174,O,-1
+UC San Diego vs UC Davis,153.5,1.366667,4,6,0.6,o,154,O,1
+Weber St vs Montana,157.5,-3.433333,4,6,0.4,u,146,U,1
+Idaho St vs Montana St,144.5,8.316667,5,5,0.7,o,136,U,-1
+Sacramento St vs Idaho,160.5,41.683333,6,4,0.6,o,162,O,1
+Portland St vs Eastern Washington,149.5,0.133333,5,5,0.6,NP,126,U,0
+Tennessee St vs SIU Edwardsville,144.5,-0.833333,5,5,0.4,u,140,U,1
+Missouri St vs New Mexico St,143.5,10.366667,6,4,0.8,o,159,O,1
+FIU vs UTEP,148.5,-5.483333,3,7,0.3,u,160,O,-1
+Long Beach St vs Cal State Fullerton,160.5,-7.316667,3,7,0.3,u,132,U,1
+UC Irvine vs UC Riverside,141.5,1.883333,2,8,0.5,o,146,O,1
+Cal State Bakersfield vs Hawaii,146.5,1.466667,3,7,0.4,o,169,O,1
+UL Monroe vs App State,144.5,-1.416667,6,4,0.5,u,102,U,1
+Mercyhurst vs New Haven,121.5,3.666667,5,5,0.5,o,118,U,-1
+Stetson vs Austin Peay,149.5,7.066667,6,4,0.7,o,138,U,-1
+FGCU vs Lipscomb,157.5,-0.516667,5,5,0.6,NP,157,U,0
+Kennesaw St vs LA Tech,143.5,3.983333,4,6,0.5,o,158,O,1
+Furman vs UNC Greensboro,150.5,0.083333,5,5,0.3,NP,155,O,0
+St Louis vs St Bonnies,158.5,-8.233333,5,5,0.1,u,159,O,-1
+Indiana vs Rutgers,147.5,-1.166667,5,5,0.5,u,141,U,1
+SC Upstate vs Gardner-Webb,152.5,0.033333,7,3,0.5,NP,132,U,0
+UMass vs Buffalo,159.5,2.433333,8,2,0.6,o,135,U,-1
+Chicago St vs Saint Francis,144.5,-5.5,3,7,0.2,u,141,U,1
+LIU vs Stonehill,138.5,-7.983333,3,7,0.3,u,129,U,1
+Wagner vs Le Moyne,146.5,-11.816667,3,7,0.2,u,136,U,1
+FDU vs Central Connecticut,143.5,-6.016667,5,5,0.3,u,142,U,1
+The Citadel vs ETSU,140.5,2.766667,6,4,0.6,o,139,U,-1
+Tulane vs Charlotte,143.5,1.85,4,6,0.5,o,143,U,-1
+Ohio St vs Michigan,162.5,-12.35,3,7,0.1,u,136,U,1
+Marquette vs Butler,160.5,-4.516667,7,3,0.3,u,163,O,-1
+Akron vs Ohio,168.5,-7.4,6,4,0.4,u,151,U,1
+Utah St vs Colorado St,148.5,1.916667,7,3,0.6,o,126,U,-1
+ECU vs North Texas,134.5,9.4,5,5,0.9,o,122,U,-1
+High Point vs Radford,167.5,-10.3,6,4,0.2,u,176,O,-1
+Charleston So vs Longwood,156.5,-3.083333,5,5,0.4,u,160,O,-1
+Middle Tenn vs Jax State,133.5,2.066667,4,6,0.7,o,133,U,-1
+Western illinois vs Southern Indiana,136.5,1.483333,4,6,0.5,o,160,O,1
+Mercer vs Wofford,157.5,12.65,7,3,0.7,o,157,U,-1
+Ole Miss vs Kentucky,144.5,10.7,6,4,0.7,o,135,U,-1
+Bellarmine vs North Florida,164.5,-3.266667,6,3,0.4,u,231,O,-1
+Wake Forest vs Duke,150.5,4.283333,6,4,0.7,o,159,O,1
+Nebraska vs Minnesota,139.5,1.6,5,5,0.6,o,133,U,-1
+Maryland vs Michigan St,139.5,5.8,4,6,0.7,o,139,U,-1
+North Carolina vs Virginia,150.5,2.4,5,5,0.5,NP,165,O,0
+Vanderbilt vs Miss St,160.5,-1.166667,4,6,0.4,u,144,U,1
+Clemson vs Georgia Tech,142.5,0.6,5,5,0.5,NP,140,U,0
+American vs Holy Cross,139.5,1,4,6,0.5,o,143,O,1
+NC State vs Pitt,145.5,3.55,7,3,0.6,o,153,O,1
+Brown vs Princeton,133.5,10.45,5,4,0.8,o,116,U,-1
+Niagara vs Sacred Heart,139.5,-0.8,4,6,0.4,NP,141,O,0
+Elon  vs Charleston,159.5,-5.033333,6,4,0.6,u,150,U,1
+Towson vs NC A&T,139.5,4.216667,5,5,0.6,o,153,O,1
+Monmouth vs Campbell,148.5,0.85,6,4,0.7,o,161,O,1
+Hofstra vs William & Mary,158.5,-6.533333,6,4,0.3,u,171,O,-1
+Villanova vs UConn,136.5,7.316667,5,5,0.5,o,142,O,1
+Georgetown vs Providence,161.5,-7.233333,7,3,0.5,u,159,U,1
+E Illinois vs Morehead St,135.5,2.383333,4,6,0.8,o,141,O,1
+Georgia vs Texas,166.5,-8.216667,4,6,0.3,u,154,U,1
+Drake vs Indiana St,151.5,2.15,6,4,0.5,NP,138,U,0
+Illinois St vs Belmont,150.5,-8.866667,5,5,0.3,u,149,U,1
+Temple  vs UTSA,145.5,-4.233333,5,5,0.3,u,134,U,1
+N Kentucky vs Wright St,153.5,11.95,8,2,0.9,o,168,O,1
+Milwaukee vs Youngstown St,153.5,8.95,7,3,0.7,o,129,U,-1
+Quinnipiac vs Marist,140.5,-1.966667,4,6,0.5,u,135,U,1
+Vermont vs Bryant,134.5,-2.55,4,6,0.4,u,114,U,1
+Umass Lowell vs UMBC,148.5,-6.416667,4,6,0.3,u,135,U,1
+Texas St vs James Madison,144.5,-2.65,6,3,0.4,u,139,U,1
+Southern Miss vs Coastal Carolina,142.5,-4.016667,5,5,0.2,u,152,O,-1
+South Carolina vs Texas A&M,156.5,-3.033333,5,5,0.4,u,161,O,-1
+Delaware vs Liberty,138.5,1.233333,5,5,0.6,o,118,U,-1
+St John's vs Xavier,163.5,-1.766667,7,3,0.4,NP,171,O,0
+Coppin St vs Norfolk St,144.5,-1.066667,6,4,0.5,u,179,O,-1
+Army  vs Navy,142.5,-0.516667,6,4,0.6,NP,140,U,0
+VMI vs W Carolina,150.5,0.033333,7,3,0.4,NP,146,U,0
+West Virginia vs Arizona,144.5,3.166667,4,6,0.5,o,141,U,-1
+Houston vs Texas Tech,140.5,3.366667,3,7,0.5,o,176,O,1
+Morgan St vs Howard,144.5,0.983333,4,5,0.5,NP,155,O,0
+George Mason vs Rhode Island,136.5,0.283333,4,4,0.5,NP,139,O,0
+Duquesne vs Loyal Chicago,152.5,-0.383333,6,4,0.6,u,130,U,1
+Dayton vs Saint Joseph's,138.5,-0.966667,2,8,0.3,u,155,O,-1
+Boston U vs Colgate,148.5,0.433333,7,3,0.5,NP,159,O,0
+Winthrop vs Presbyterian,145.5,1.783333,5,5,0.6,o,154,O,1
+Miami vs Syracuse,150.5,-0.766667,6,4,0.5,u,161,O,-1
+Bucknell vs Loyla MD,147.5,1.4,6,4,0.4,o,129,U,-1
+Columbia vs Dartmouth,156.5,-0.65,6,4,0.5,NP,148,U,0
+St. Thomas MN vs South Dakota,163.5,-1.216667,5,5,0.5,u,168,O,-1
+Green Bay vs Robert Morris,143.5,15.483333,8,2,0.9,o,18,U,-1
+N Illinois vs Ball State,142.5,0.783333,3,7,0.5,o,111,U,-1
+Cornell vs Harvard,163.5,-0.916667,5,5,0.4,NP,165,O,0
+Yale  vs Penn,158.5,-6.433333,4,6,0.3,u,137,U,1
+Binghampton vs Maine,124.5,0.766667,2,8,0.5,o,142,O,1
+U Albany vs New Hampshire,133.5,-2.6,6,4,0.5,u,152,O,-1
+Northeastern vs Drexel,143.5,-1.533333,6,4,0.5,u,161,O,-1
+Chattanooga vs Samford,152.5,2.733333,6,4,0.5,o,139,U,-1
+Arkansas St vs Georgia St,157.5,-7.3,5,5,0.5,u,163,O,-1
+Oklahoma vs Missouri,152.5,0.516667,5,5,0.5,NP,175,O,0
+FIU vs New Mexico St,157.5,-8.583333,3,7,0.4,u,159,O,-1
+Western KY vs Sam Houston,161.5,-15.883333,3,7,0.1,u,131,U,1
+Virginia Tech vs Louisville,159.5,-7.2,3,7,0.1,u,156,U,1
+UNC Wilmington vs Hampton,137.5,2.85,4,6,0.7,NP,142,O,0
+Nicholls vs SE Louisiana,141.5,2.866667,5,5,0.5,o,128,U,-1
+Queens  vs W Georgia,163.5,-4.666667,3,7,0.4,u,140,U,1
+Tennessee Tech vs SIU Edwardsville,135.5,-2.7,2,8,0.4,u,120,U,1
+Illinois vs Purdue,154.5,-11.416667,6,4,0.2,u,170,O,-1
+Iowa State vs Oklahoma St,162.5,-9.8,3,7,0.3,u,155,U,1
+Richmond vs G Washington,159.5,-14.15,3,7,0.3,u,154,U,1
+UCF  vs Colorado,158.5,-9.4,0,10,0.2,u,181,O,-1
+Saint Peters vs Merrimack,135.5,-1.8,4,6,0.5,u,126,U,1
+Oakland vs Detroit Mercy,168.5,-2.933333,6,4,0.4,u,182,O,-1
+Troy vs GA Southern,159.5,-0.766667,7,3,0.5,NP,161,O,0
+E Kentucky vs Jacksonville,139.5,5.666667,5,5,0.6,o,157,O,1
+Albama A&M vs Texas Southern,146.5,2.383333,4,6,0.4,o,163,O,1
+Kent State vs E Michigan,155.5,2.05,6,4,0.6,o,151,U,-1
+New Orleans vs McNeese,156.5,-5.8,7,3,0.4,u,145,U,1
+Tennessee St vs Lindenwood,161.5,-13.766667,5,5,0.2,u,182,O,-1
+Auburn vs Florida,163.5,-1.5,5,5,0.5,u,143,U,1
+Murray St vs Northern Iowa,145.5,-0.983333,5,5,0.5,u,157,O,-1
+San Jose St vs Wyoming,142.5,-1.633333,5,5,0.3,u,128,U,1
+Memphis vs Witchita St,145.5,1.516667,5,5,0.6,NP,133,U,0
+Jackson St vs Bethune Cookman,157.5,0.933333,5,5,0.5,o,133,U,-1
+San Diego St vs UNLV,149.5,-5.383333,4,6,0.4,u,153,O,-1
+Florida St vs SMU,166.5,-8.966667,5,5,0.4,u,163,U,1
+Air Force vs Boise St,134.5,10.85,8,2,0.7,o,150,O,1
+North Dakota vs Denver,162.5,4.3,7,3,0.6,o,179,O,1
+Rider vs Moust St Mary's,139.5,-4.583333,3,7,0.3,u,132,U,1
+SF Austin vs Lamar,132.5,4.45,4,6,0.5,o,169,O,1
+Missouri St vs UTEP,139.5,10.266667,8,2,0.7,o,118,U,-1
+Tulsa  vs Rice,154.5,-3.216667,7,3,0.4,u,168,O,-1
+UT Rio Grande vs Houston Christ,141.5,3.366667,7,3,0.7,o,119,U,-1
+LSU vs Arkansas,163.5,-3.766667,3,7,0.4,u,166,O,-1
+VCU vs Davidson,148.5,-3.566667,5,4,0.5,u,144,U,1
+Seton Hall vs DePaul,133.5,6.266667,4,6,0.5,o,127,U,-1
+Texas A&M CC vs Incarnate Word,135.5,-4.033333,4,6,0.5,u,150,O,-1
+Bowling Green vs Toledo,158.5,3.616667,6,4,0.7,o,145,U,-1
+UC Riverside vs UC Davis,150.5,-0.1,4,6,0.5,NP,140,U,0
+Portland St vs Idaho,144.5,4.183333,3,7,0.6,o,135,U,-1
+Sac St vs E Washington,164.5,-12.666667,4,6,0.3,u,142,U,1
+Utah  vs BYU,167.5,-5.85,5,5,0.3,u,169,O,-1
+Alabama St vs Prairie View,156.5,-6.1,3,7,0.4,u,175,O,-1
+Alcorn St vs Florida A&M,144.5,1.466667,4,6,0.5,o,124,U,-1
+Pepperdine vs Washington St,146.5,5.833333,6,4,0.5,o,174,O,1
+TCU vs Baylor,148.5,2.666667,4,5,0.5,o,187,O,1
+AR Pine Bluff vs Southern,153.5,-17.483333,4,6,0.3,u,149,U,1
+Northwestern vs UCLA,143.5,-3.616667,2,8,0.3,u,135,U,1
+Boston College vs Notre Dame,135.5,5.966667,7,3,0.7,o,132,U,-1
+C Michigan vs W Michigan,150.5,5.6,5,5,0.7,o,142,U,-1
+Idaho St vs Montana,152.5,-3.716667,3,7,0.3,u,129,U,1
+Lafayette vs Lehigh,142.5,-3.816667,7,3,0.5,u,123,U,1
+Seattle U vs Pacific,137.5,1.983333,5,5,0.7,o,110,U,-1
+Santa Barbra vs Long Beach St,144.5,7.95,5,5,0.5,o,145,O,1
+Canisius vs Fairfaild,141.5,-3.633333,4,6,0.4,u,116,U,1
+Manhattan vs Iona,152.5,-14.266667,3,7,0.2,u,123,U,1
+Fullerton vs Cal Poly,172.5,-15.666667,2,8,0.2,u,171,U,1
+Grand Canyon vs Fresno St,141.5,-3.616667,4,6,0.4,u,125,U,1
+San Fran vs Gonzaga,152.5,-9.2,6,4,0.2,u,134,U,1
+Kansas vs Kansas St,160.5,-1.566667,4,6,0.5,u,148,U,1
+UIC vs Bradley,143.5,-5.05,6,4,0.4,u,155,O,-1
+Nevada vs New Mexico,149.5,-0.733333,8,2,0.5,NP,153,O,0
+Saint Mary's vs Portland,145.5,-1.383333,5,5,0.4,u,144,U,1
+Cal  vs Stanford,143.5,1.516667,4,6,0.5,o,144,O,1
+Omaha vs Kansas City,149.5,2.933333,6,4,0.6,o,137,U,-1
+N Dakota St vs Oral Roberts,140.5,7.333333,4,6,0.7,o,144,O,1
+N Colorado  vs N Arizona,147.5,3.066667,4,6,0.6,o,158,O,1
+Weber St vs Montana St,148.5,-3.066667,3,7,0.2,u,179,O,-1
+Utah Valley vs CA Baptist,148.5,-2.733333,6,4,0.6,u,149,O,-1
+Tennessee  vs Alabama,167.5,-2.233333,7,3,0.3,u,152,U,1
+Southern Utah vs Utah Tech,149.5,-3.516667,4,6,0.5,u,193,O,-1
+Santa Clara vs San Diego,164.5,-5.466667,6,4,0.5,u,158,U,1
+Cincinnati vs Arizona St,148.5,5.75,5,5,0.5,o,150,O,1
+UC Irvine vs UC San Diego,144.5,3.083333,3,7,0.7,o,120,U,-1
+FAU vs South Florida,166.5,-13.05,4,6,0.2,u,164,U,1
+Chicago St vs Mercyhurst,130.5,-1.266667,3,7,0.5,u,120,U,1
+Oregon  vs Washington,143.5,2.55,2,8,0.6,o,129,U,-1
+USC vs Wisconsin,158.5,-6.566667,5,5,0.4,u,144,U,1
+Le Moyne vs FDU,141.5,-10.4,2,8,0.2,u,161,O,-1
+Lousville vs Duke,157.5,-7.6,3,7,0.2,u,135,U,1
+Morgan St vs Norfolk St,153.5,3.683333,6,4,0.6,o,157,O,1
+Jackson St vs Florida A&M,149.5,-3.05,3,7,0.4,u,131,U,1
+Alcorn St vs Bethune Cookman,147.5,-8.266667,2,8,0.2,u,155,O,-1
+Penn State vs Ohio State,153.5,-2.15,5,5,0.5,u,162,O,-1
+C Connecticut vs Stonehill,135.5,2.65,6,4,0.6,o,120,U,-1
+Delaware St vs SC State,136.5,-4.566667,5,5,0.5,u,134,U,1
+UT Rio Grande vs Texas A&M CC,135.5,-1.466667,4,6,0.4,u,119,U,1
+Arizona  vs BYU,165.5,-6.516667,4,5,0.4,u,169,O,-1
+Alabama A&M vs Prairie View,152.5,-3.933333,0,0,0.4,u,140,U,1
+Alabama St vs Texas Southern,157.5,-5.366667,4,6,0.4,u,160,O,-1
+Northwestern St vs Stephen F Austin,143.5,5.7,7,3,0.7,o,136,U,-1
+New Orleans vs Nicholls,158.5,-0.933333,7,3,0.6,NP,142,U,0
+Wake Forest vs Pittsburgh,148.5,7.866667,7,3,0.8,o,156,O,1
+Michigan St vs Rutgers,136.5,3.366667,2,8,0.6,o,167,O,1
+Nebraska vs Michigan,155.5,-6.966667,2,8,0.3,u,147,U,1
+Virginia vs Notre Dame,141.5,5.183333,5,5,0.6,o,197,O,1
+Arkansas vs Oklahoma,166.5,-1.05,4,6,0.3,u,162,U,1
+Richmond vs VCU,155.5,-9.966667,3,7,0.2,u,146,U,1
+Rhode Island vs Dayton,137.5,3.066667,5,5,0.5,o,157,O,1
+Arizona St vs UCF,162.5,-3.483333,5,5,0.4,u,155,U,1
+Syracuse vs NC State,151.5,2.7,8,2,0.6,o,156,O,1
+Toledo vs Akron,169.5,-8.5,5,5,0.3,u,172,O,-1
+Ohio vs Kent State,162.5,1.15,6,4,0.6,NP,129,U,0
+E Michigan vs C Michigan,138.5,5.116667,3,7,0.6,o,165,O,1
+Buffalo vs Bowling Green,149.5,6.733333,5,5,0.5,o,167,O,1
+McNeese vs SE Louisiana,136.5,2.183333,3,7,0.4,o,142,O,1
+Providence vs Uconn,155.5,-0.083333,6,4,0.6,NP,168,O,0
+Missouri vs Alabama,164.5,-2.25,6,4,0.3,u,154,U,1
+George Washington vs Saint Louis,167.5,-13.45,3,7,0,u,155,U,1
+Indiana St vs UIC,147.5,-5.8,4,6,0.3,u,150,O,-1
+Georgia Tech vs Virginia Tech,155.5,-1.083333,5,5,0.3,u,136,U,1
+Incarnate Word vs Houston Christian,139.5,-2.85,5,5,0.5,u,156,O,-1
+W Michigan vs N Illinois,145.5,-1.483333,3,7,0.3,u,150,O,-1
+Kansas St vs West Virginia,146.5,2.816667,2,8,0.6,o,113,U,-1
+Purdue  vs Indiana,152.5,-2.8,4,6,0.4,u,139,U,1
+Kentucky vs Vanderbilt,159.5,-3.833333,4,6,0.4,u,135,U,1
+Umass vs Miami Ohio,164.5,-5,7,3,0.4,u,170,O,-1
+Saint Josephs vs Loyola Chicago,143.5,3.266667,6,4,0.6,o,149,O,1
+Creighton vs Marquette,154.5,8.966667,10,0,0.7,o,148,U,-1
+Boise St vs San Jose St,138.5,4.7,7,3,0.6,o,147,O,1
+Grand Canyon vs Nevada,141.5,3.383333,6,4,0.5,o,126,U,-1
+New Mexico vs UNLV,156.5,-6.166667,8,2,0.3,u,150,U,1
+Miss Valley St vs Southern,140.5,-3.533333,1,9,0.4,u,149,O,-1
+Arkansas Pine Bluff vs Grambling,147.5,-4.533333,3,7,0.4,o,149,O,1
+Lehigh vs Army,146.5,2.8,8,2,0.6,o,149,O,1
+Baylor vs Cincinnati,147.5,4.883333,5,5,0.5,u,149,O,-1
+Tennessee vs Georgia,160.5,-5.283333,5,5,0.2,o,149,U,-1
+Northern Iowa vs Southern Illinois,130.5,0.716667,4,6,0.6,NP,149,O,0
+Bucknell vs Lafayette,138.5,-0.1,5,5,0.4,o,149,O,1
+La Salle vs Fordham,132.5,7.266667,4,6,0.6,u,149,O,-1
+St Bonnies vs Duquense,153.5,-4.816667,4,6,0.5,o,149,U,-1
+Davidson vs George Mason,135.5,5.75,5,5,0.6,o,149,O,1
+Rice vs East Carolina,141.5,4.2,6,4,0.6,NP,149,O,0
+Charlotte vs Temple,139.5,0.5,4,6,0.6,u,149,O,-1
+USC vs Iowa,141.5,-2.4,4,6,0.5,o,149,O,1
+Holy Cross vs Colgate,144.5,6.283333,8,2,0.6,u,149,O,-1
+Butler vs St Johns,161.5,-2.05,7,3,0.6,u,149,U,1
+California vs Florida St,155.5,-2.75,4,6,0.4,u,149,U,1
+American  vs Loyola Maryland,148.5,-5.55,5,5,0.3,u,149,O,-1
+Navy vs Boston,139.5,-4.1,6,4,0.4,u,149,O,-1
+Oakland vs Purdue FW,164.5,-3.283333,6,4,0.4,NP,149,U,0
+IUI vs Robert Morris,160.5,0.566667,7,3,0.6,o,149,U,-1
+Miss St vs LSU,151.5,1.366667,3,7,0.5,u,149,U,1
+Texas vs Auburn,156.5,-3.933333,3,7,0.4,NP,149,U,0
+W Georgia vs Bellarmine,154.5,0.4,6,4,0.5,u,149,U,1
+C Arkansas vs Queens,156.5,-5.566667,3,7,0.4,u,149,U,1
+Austin Peay vs E Kentucky,151.5,-3.466667,5,5,0.3,u,149,U,1
+Jacksonville St vs FIU,149.5,-2.3,3,7,0.5,u,149,U,1
+W Kentucky vs Kennesaw St,160.5,-6.716667,4,6,0.3,o,149,U,-1
+Evansville vs Drake,140.5,2.083333,5,5,0.6,o,149,O,1
+Xavier vs Seton Hall,144.5,7.333333,5,5,0.4,NP,149,O,0
+Belmont vs Valpariso,144.5,0.5,6,4,0.6,o,149,O,1
+North Texas vs Tulsa,142.5,9.766667,6,4,0.8,u,149,O,-1
+UAB vs UTSA,154.5,-3.183333,5,5,0.4,o,149,U,-1
+Denver vs Kansas City,161.5,2.866667,7,3,0.5,NP,149,U,0
+South Dakota St vs Omaha,148.5,-0.9,5,5,0.5,NP,149,O,0
+Marshall vs Texas State,148.5,-0.283333,6,4,0.5,u,149,O,-1
+Old Dominion vs Arkansas St,160.5,-7.516667,7,3,0.5,u,149,U,1
+Sam Houston vs Missouri St,148.5,-1.85,5,5,0.5,u,149,O,-1
+DePaul vs Georgetown,140.5,-1.716667,4,6,0.5,o,149,O,1
+Houston  vs TCU,137.5,14.616667,5,5,0.6,o,149,O,1
+Florida vs South Carolina,152.5,5.833333,6,4,0.6,u,149,U,1
+Wyoming vs Utah St,150.5,-6.933333,5,5,0.4,u,149,U,1
+Illinois St vs Murray St,159.5,-7.5,6,4,0.4,o,149,U,-1
+San Diego vs Pepperdine,150.5,3.05,3,7,0.4,u,149,U,1
+South Florida vs Tulane,158.5,-7.516667,2,8,0.2,o,149,U,-1
+Minnesota vs Wisconsin,147.5,5.6,7,3,0.6,u,149,O,-1
+Stanford vs Miami,147.5,-3.666667,4,6,0.4,o,149,O,1
+Delaware vs New Mexico St,137.5,5.133333,6,4,0.6,o,149,O,1
+LA Tech vs UTEP,129.5,3.533333,5,5,0.4,o,149,O,1
+Seattle U vs Washington St,143.5,3.366667,4,6,0.5,u,149,O,-1
+Portland  vs Pacific,142.5,-0.95,5,5,0.7,NP,149,O,0
+Oregon St vs Loyola Marymount,139.5,0.633333,6,4,0.5,o,149,O,1
+Colorado St vs San Diego St,138.5,1.116667,4,6,0.5,u,149,O,-1
+San Fran vs Santa Clara,152.5,-2.733333,7,3,0.5,u,149,U,1
+UCLA vs Oregon,138.5,-2.8,1,9,0.3,u,149,O,-1
+Samford vs Furman,148.5,-0.266667,7,3,0.6,NP,151,O,0
+Umass Lowell vs New Hampshire,142.5,-3.983333,4,6,0.4,u,127,U,1
+Bryant vs Binghampton,130.5,-0.2,4,6,0.6,NP,123,U,0
+Gardner-Webb vs UNC Ashville,150.5,-3.85,5,5,0.4,u,119,U,1
+NJIT vs UAlbany,140.5,-3.9,6,4,0.5,u,145,O,-1
+Colorado vs Iowa St,153.5,-5.116667,2,8,0.3,u,164,O,-1
+Radford vs Charleston So,162.5,-3.75,8,2,0.5,u,159,U,1
+Longwood vs SC Upstate,144.5,-0.3,5,5,0.6,u,125,U,1
+New Haven vs Mercyhurst,122.5,1.6,3,7,0.3,NP,121,U,0
+Le Moyne vs LIU,147.5,-11.283333,3,7,0.3,u,144,U,1
+FDU vs Stonehill,131.5,-2.316667,3,7,0.3,u,115,U,1
+UMBC vs Vermont,140.5,-4.4,4,6,0.4,u,119,U,1
+Stoney Brook vs Campbell,152.5,2.783333,9,1,0.7,o,150,U,-1
+William & Mary vs Elon,167.5,-10.583333,5,5,0.3,u,155,U,1
+Hampton vs Drexel,129.5,3.1,3,7,0.5,o,109,U,-1
+NC A&T vs Monmouth,143.5,0.366667,5,5,0.5,NP,164,O,0
+Charleston vs Hofstra,149.5,4.016667,6,4,0.6,o,130,U,-1
+VMI vs The Citadel,144.5,-2.8,5,5,0.4,u,136,U,1
+UNC Greensboro vs Mercer,160.5,3.433333,6,4,0.5,o,172,O,1
+W Carolina vs ETSU,147.5,-0.766667,4,6,0.3,u,178,O,-1
+Wofford vs Chattanooga,149.5,5.333333,4,6,0.5,o,136,U,-1
+James Madison vs Troy,149.5,2.483333,7,3,0.5,o,137,U,-1
+Stetson vs North Florida,165.5,1.566667,7,3,0.7,o,161,U,-1
+N Alabama vs FGCU,149.5,10.833333,6,4,0.8,o,136,U,-1
+Lipscomb vs Jacksonville,142.5,2.683333,6,4,0.6,o,135,U,-1
+Liberty vs MTSU,137.5,-0.933333,4,6,0.5,u,146,O,-1
+C Connecticuit vs Wagner,141.5,-1.95,5,5,0.3,NP,117,U,0
+GA Southern vs UL Monroe,160.5,-11.1,5,5,0.4,u,155,U,1
+SIU Edwardsville vs Morehead St,134.5,2.633333,4,6,0.7,o,132,U,-1
+FAU vs Memphis,151.5,0.2,4,6,0.7,NP,157,O,0
+Penn State vs Northwestern,150.5,0.6,5,5,0.4,NP,167,O,0
+Oral Roberts vs South Dakota,153.5,3,4,6,0.5,o,146,U,-1
+North Dakota vs St Thomas MN,152.5,8.166667,6,4,0.7,o,161,O,1
+Georgia St vs Louisiana,132.5,4.466667,4,6,0.5,o,154,O,1
+Coastal Carolina vs South Alabama,139.5,5.266667,6,4,0.7,o,101,U,-1
+App State vs Southern Miss,134.5,2.7,5,5,0.5,o,133,U,-1
+E Washington vs N Arizona,145.5,2.666667,4,6,0.6,o,178,O,1
+Southern Utah vs UT Arlington,143.5,7.083333,5,5,0.6,o,141,U,-1
+Utah Valley vs Tarleton St,156.5,-3.333333,7,3,0.5,u,138,U,1
+Utah Tech vs Abilene Christian,142.5,5.716667,5,5,0.6,o,146,O,1
+Lindenwood vs SO Indiana,149.5,-5.066667,5,5,0.5,u,133,U,1
+UT Martin vs E Illinois,128.5,-0.533333,3,7,0.5,u,144,O,-1
+SEMO vs W Illinois,141.5,-5.916667,3,7,0.3,u,152,O,-1
+Little Rock vs TN St,153.5,-3.466667,6,4,0.4,u,133,U,1
+Washington  vs Illinois,153.5,-5.066667,4,6,0.4,u,141,U,1
+Presbyterian vs High Point,149.5,5.916667,9,1,0.7,o,165,O,1
+UNC Wilmington vs Towson,134.5,7.683333,6,4,0.7,o,155,O,1
+Idaho vs N Colorado,154.5,-3.183333,3,7,0.4,u,174,O,-1
+Cal Poly vs Bakersfield,162.5,-3.616667,4,6,0.4,u,183,O,-1
+Long Beach St vs UC Riverside,144.5,5.383333,6,4,0.7,o,132,U,-1
+UC Davis vs CSU Northridge,164.5,-7.1,5,5,0.3,u,172,O,-1
+UCSB vs UC San Diego,144.5,5.15,5,5,0.6,o,110,U,-1
+Montana St vs Sac St,154.5,2.166667,4,6,0.5,o,163,O,1
+Montana vs Portland St,144.5,-4.883333,2,8,0.4,u,124,U,1
+Hawaii vs UC Irvine,140.5,3.283333,3,7,0.5,o,163,O,1
+Princeton vs Cornell,161.5,-3.65,5,5,0.4,u,151,U,1
+Kent State vs Akron,170.5,-11.266667,6,4,0.4,u,121,U,1
+IUI vs Youngstown St,157.5,4.95,6,4,0.7,o,161,O,1
+Siena vs Niagara,128.5,5.95,4,6,0.5,o,161,O,1
+Rice  vs Charlotte,142.5,7.666667,8,2,0.8,o,150,O,1
+Fairfield vs Iona,149.5,-13.616667,3,7,0.2,u,141,U,1
+Providence vs Villanova,156.5,2.533333,8,2,0.7,o,160,O,1
+Sacred Heart vs Quinnipiac,156.5,-8.55,6,4,0.3,u,189,O,-1
+Dartmouth vs Yale,156.5,-6.8,2,8,0.4,u,151,U,1
+Cleveland St vs Green Bay,154.5,6.45,7,3,0.8,o,171,O,1
+N Kentucky vs Detroit Mercy,162.5,2.583333,8,2,0.5,o,167,O,1
+Marist vs Canisius,126.5,-0.016667,2,8,0.4,NP,172,O,0
+Rider vs Manhattan,144.5,-2.716667,4,6,0.4,u,185,O,-1
+Harvard vs Brown,131.5,8.966667,4,6,0.7,o,128,U,-1
+U Penn vs Columbia,152.5,-1.183333,5,5,0.5,u,139,U,1
+Michigan vs Michigan St,145.5,-0.7,1,9,0.5,NP,154,O,0
+Dayton vs St Louis,151.5,-8.033333,2,8,0.4,u,173,O,-1
+Wright St vs Milwaukee,150.5,13.483333,8,2,0.8,o,145,U,-1
+Mount St Mary's vs Saint Peter's,137.5,-3.783333,3,6,0.5,u,124,U,1
+Loyola Chicago vs VCU,151.5,-3.216667,6,4,0.4,u,164,O,-1
+Boise St vs Grand Canyon,140.5,2.8,7,3,0.7,o,155,O,1
+UNLV vs Nevada,148.5,-3.75,6,4,0.5,u,165,O,-1
+Stony Brook vs Elon,147.5,7.933333,6,4,0.7,o,140,U,-1
+NC State vs Wake Forest,154.5,-0.15,8,2,0.5,NP,174,O,0
+Duke vs Virginia Tech,148.5,-1.683333,3,7,0.6,u,130,U,1
+Cincinnati vs Houston,135.5,10.45,5,5,0.6,o,130,U,-1
+Texas Tech vs UCF,159.5,-0.183333,4,6,0.5,NP,168,O,0
+Pitt vs Clemson,135.5,4.4,6,4,0.6,o,115,U,-1
+Marquette vs Seton Hall,142.5,5.716667,5,5,0.7,o,133,U,-1
+Georgetown vs Butler,151.5,-2.466667,5,5,0.6,u,141,U,1
+Ball State vs Toledo,146.5,9.266667,6,4,0.7,o,128,U,-1
+Campbell vs William & Mary,167.5,-9.566667,6,4,0.3,u,200,O,-1
+Valparaiso vs Indiana St,145.5,3.733333,5,5,0.6,o,148,O,1
+Holy Cross vs Army,144.5,3.15,6,4,0.6,o,137,U,-1
+San Diego St vs Utah State,145.5,-0.85,5,5,0.5,u,137,U,1
+DePaul vs Xavier,150.5,5.783333,7,3,0.7,o,134,U,-1
+Robert Morris vs Purdue FW,147.5,5.216667,6,4,0.6,o,154,O,1
+Stonehill vs Le Moyne,134.5,-1.516667,2,8,0.4,u,119,U,1
+FDU vs Wagner,136.5,-2.483333,4,5,0.4,u,147,O,-1
+UNC Greensboro vs The Citadel,145.5,3.7,6,4,0.5,o,137,U,-1
+LSU  vs South Carolina,148.5,3.866667,4,6,0.5,o,179,O,1
+Texas A&M vs Georgia,172.5,-17.75,4,6,0.1,u,169,U,1
+Virginia vs Boston College,139.5,-2.35,3,7,0.4,u,139,U,1
+Arizona vs Arizona St,164.5,-7.583333,5,5,0.4,u,161,U,1
+North Carolina vs Georgia Tech,157.5,1.15,7,3,0.6,NP,166,O,0
+SMU vs Louisville,161.5,-9.3,4,6,0.2,u,162,O,-1
+Colgate vs Lehigh,145.5,-1.733333,7,3,0.5,u,153,O,-1
+Lafayette vs American,141.5,-4.166667,4,5,0.5,u,132,U,1
+Fordham vs George Washington,147.5,-1.966667,3,7,0.5,u,144,U,1
+Ohio St vs Wisconsin,156.5,-3.783333,6,4,0.4,u,174,O,-1
+Boston U vs Bucknell,141.5,0.733333,7,3,0.5,o,200,O,1
+UNC Ashville vs Winthrop,149.5,-5,5,5,0.5,u,155,O,-1
+Radford vs Presbyterian,151.5,7.75,8,2,0.7,o,177,O,1
+Mercyhurst vs Chicago St,128.5,-3.133333,2,8,0.4,u,152,O,-1
+Ohio  vs Buffalo,157.5,-1.533333,4,5,0.4,u,178,O,-1
+LIU vs C Connecticut,142.5,-5.666667,4,6,0.3,u,139,U,1
+Maine vs Umass Lowell,136.5,-5.383333,2,8,0.4,u,168,O,-1
+Charleston vs Northeastern,160.5,-5.483333,7,3,0.6,u,173,O,-1
+North Carolina A&T vs Drexel,138.5,0.383333,5,5,0.6,NP,121,U,0
+Hampton vs Towson,133.5,1.083333,3,7,0.5,NP,132,U,0
+Hofstra vs Monmouth,139.5,9.416667,7,3,0.7,o,130,U,-1
+VMI vs Mercer,154.5,1.75,5,5,0.5,o,176,O,1
+Old Dominion vs Texas St,143.5,-2.066667,5,5,0.3,u,145,O,-1
+Texas  vs Oklahoma,157.5,1.8,6,4,0.7,o,148,U,-1
+Queens  vs Bellarmine,165.5,-6.516667,6,4,0.3,u,153,U,1
+N Alabama vs Stetson,145.5,10.816667,4,5,0.7,o,134,U,-1
+Lipscomb vs North Florida,166.5,-2.833333,6,4,0.4,u,194,O,-1
+FGCU vs Jacksonville,140.5,5.6,5,5,0.6,o,117,U,-1
+Saint Josephs vs La Salle,142.5,-1.983333,5,5,0.5,u,125,U,1
+High Point vs Longwood,156.5,-3.05,7,3,0.5,u,130,U,1
+Fresno State vs Air Force,136.5,0.4,6,4,0.5,NP,141,O,0
+Oral Roberts vs SDST,147.5,0.783333,4,6,0.4,NP,167,O,0
+Marshall vs Arkansas St,165.5,-7.266667,5,4,0.3,u,131,U,1
+JMU vs So Miss,145.5,-1.116667,5,5,0.4,NP,138,U,0
+Idaho St vs Weber St,151.5,-1.8,3,7,0.3,u,160,O,-1
+Cal Baptist vs UT Arlington,131.5,5.883333,4,6,0.7,o,164,O,1
+Jax State vs Missouri St,135.5,9.1,6,3,0.7,o,141,O,1
+N Illinois vs Miami (OH),156.5,-1.766667,6,4,0.6,u,146,U,1
+Bethune- Cookman vs Alabama St,153.5,-6.2,4,5,0.3,u,123,U,1
+Mississippi St vs Missouri,149.5,2.4,3,7,0.5,o,163,O,1
+Lindenwood vs Morehead St,150.5,-2.933333,7,3,0.4,u,157,O,-1
+Evansville vs UNI,129.5,4.833333,4,6,0.6,o,126,U,-1
+Norfolk St vs Howard,144.5,7.833333,7,3,0.7,o,148,O,1
+Baylor vs WVU,138.5,6.55,3,7,0.5,o,116,U,-1
+AR Pine Bluff vs Miss Valley St,142.5,-4.466667,2,8,0.2,u,148,O,-1
+Grambling vs Jackson St,150.5,2.416667,4,6,0.5,o,135,U,-1
+Southern  vs Alcorn St,149.5,-6.65,2,7,0.4,u,151,O,-1
+Cal vs Miami,148.5,-6.283333,5,5,0.5,u,171,O,-1
+Loyola MD vs Navy,140.5,-2.416667,4,6,0.4,u,158,O,-1
+Omaha vs Denver,158.5,-6.45,4,6,0.3,u,166,O,-1
+New Hampshire vs Bryant,131.5,-3.983333,5,5,0.4,u,176,O,-1
+Hawaii vs Long Beach St,146.5,2.65,6,4,0.5,o,171,O,1
+Georgia Southern vs Louisiana,146.5,-1.766667,4,5,0.6,u,129,U,1
+Eastern Washington vs Northern Colorado,156.5,-1.016667,5,5,0.5,u,145,U,1
+Little Rock vs Tennessee Tech,142.5,-4.9,5,5,0.4,u,164,O,-1
+Southern Utah vs Abilene Christian,149.5,2.416667,5,5,0.5,o,155,O,1
+Western Kentucky vs Middle Tenn,140.5,-3.933333,3,7,0.5,u,125,U,1
+BYU vs Kansas,159.5,-4.133333,4,6,0.4,u,172,O,-1
+Davidson vs Richmond,140.5,-2.833333,1,9,0.5,u,133,U,1
+MD Eastern vs Delaware St,128.5,7.05,5,5,0.7,o,122,U,-1
+Morgan St vs Coppin St,155.5,-0.416667,8,2,0.6,u,169,O,-1
+Houston Christian vs Texas A&M CC,135.5,-2.8,4,6,0.4,u,144,O,-1
+NJIT vs Vermont,136.5,0.133333,5,5,0.6,NP,156,O,0
+App State vs Troy,138.5,3.983333,6,4,0.5,o,110,U,-1
+EKU vs Central Arkansas,152.5,2.633333,6,4,0.5,o,171,O,1
+Austin Peay vs West Georgia,149.5,4.05,4,6,0.6,o,159,O,1
+UT Martin vs Western Illinois,136.5,0.483333,4,6,0.5,NP,128,U,0
+SEMO vs Eastern Illinois,138.5,-0.866667,5,5,0.5,NP,136,U,0
+Florida A&M vs Alabama A&M,139.5,2.333333,3,7,0.5,o,137,U,-1
+Indiana vs UCLA,142.5,-3.816667,1,9,0.2,u,195,O,-1
+UC Davis vs Cal State Bakersfield,152.5,1.316667,5,5,0.5,NP,152,U,0
+UTRGV vs Incarnate Word,141.5,-5.966667,4,6,0.4,u,199,O,-1
+Montana St vs Portland St,140.5,-0.616667,2,8,0.5,NP,117,U,0
+Utah tech vs Tarleton St,148.5,-0.566667,4,6,0.3,NP,124,U,0
+New Mexico St vs Kennesaw St,158.5,-1.883333,5,5,0.5,u,129,U,1
+Texas Southern vs Prairie View A&M,159.5,-5.883333,4,6,0.5,u,163,O,-1
+Ole Miss vs Vanderbilt,149.5,-1.3,3,7,0.3,NP,139,U,0
+Bradley vs Drake,150.5,-0.8,8,2,0.4,NP,160,O,0
+Portland vs Washington St,152.5,-3.483333,4,6,0.4,u,178,O,-1
+Oregon St vs San Diego,150.5,3.016667,5,5,0.4,o,154,O,1
+Oklahoma St vs Utah,169.5,-8.533333,5,5,0.2,u,150,U,1
+Stanford vs Florida St,151.5,-7.333333,4,6,0.3,u,168,O,-1
+Notre Dame vs Syracuse,144.5,8.816667,8,2,0.8,o,158,O,1
+Dartmouth vs Brown,142.5,5.483333,3,6,0.7,o,147,O,1
+Princeton vs Columbia,140.5,1.216667,3,7,0.5,o,148,O,1
+North Dakota St vs South Dakota,154.5,-0.333333,4,6,0.4,NP,173,O,0
+Eastern Michigan vs UMass,149.5,1.4,5,5,0.5,o,137,U,-1
+Penn vs Cornell,174.5,-20.25,3,7,0.1,u,172,U,1
+SE Louisiana vs Stephen F Austin,134.5,5.4,5,5,0.6,o,143,O,1
+Northwestern St vs New Orleans,153.5,-2.9,6,4,0.5,u,139,U,1
+Nicholls vs E Texas A&M,145.5,-1.233333,5,5,0.4,u,140,U,1
+Kentucky vs Arkansas,161.5,-4.55,4,6,0.5,u,162,O,-1
+George Mason vs St. Bonaventure,142.5,5.366667,6,4,0.6,o,150,O,1
+UIC vs Southern illinois,142.5,-7.166667,5,5,0.2,u,134,U,1
+Rutgers vs USC,145.5,-1.65,5,5,0.3,NP,153,O,0
+Bowling Green vs Central Michigan,150.5,2.3,5,5,0.5,o,121,U,-1
+Harvard vs Yale,142.5,1.8,3,7,0.5,o,132,U,-1
+New Haven vs Saint Francis,131.5,0.366667,2,8,0.4,NP,150,O,0
+UMBC vs UAlbany,140.5,-4.916667,5,5,0.4,u,133,U,1
+McNeese vs Lamar,144.5,6.733333,7,3,0.6,o,127,U,-1
+UConn vs Creighton,143.5,6.016667,6,4,0.6,o,143,U,-1
+Murray St vs Belmont,166.5,-8.866667,6,3,0.2,u,189,O,-1
+UAB vs North Texas,139.5,8.616667,6,4,0.8,o,140,O,1
+Washington vs Northwestern,146.5,-3.916667,1,9,0.3,u,138,U,1
+Cal Poly vs UC Riverside,160.5,-2.966667,4,6,0.5,u,181,O,-1
+UC San Diego vs Cal State Northridge,158.5,-6.533333,5,5,0.5,u,145,U,1
+Georgia St vs South Alabama,136.5,8.833333,5,4,0.6,o,136,U,-1
+Idaho vs Northern Arizona,144.5,9.333333,4,6,0.6,o,141,U,-1
+Auburn  vs Tennessee,148.5,2.3,5,4,0.5,o,146,U,-1
+SIUE vs Southern Indiana,132.5,-2.9,2,8,0.4,u,104,U,1
+Santa Clara vs Loyola MD,152.5,-4.266667,5,5,0.5,u,177,O,-1
+Cal State Fullerton vs UCSB,153.5,-5.616667,2,8,0.3,u,152,U,1
+Delaware vs UTEP,127.5,9.666667,6,4,0.7,o,125,U,-1
+Colardo St vs Wyoming,139.5,-3.533333,4,6,0.4,u,125,U,1
+New Mexico vs San Jose St,148.5,-2.883333,7,3,0.5,u,170,O,-1
+Pacific vs San Francisco,138.5,5.383333,6,4,0.7,o,169,O,1
+Montana vs Sacramento st,156.5,-7.166667,3,7,0.4,u,165,O,-1
+La Tech vs Sam Houston,142.5,-5.6,4,6,0.3,u,150,O,-1
+Saint mary's vs Gonzaga,145.5,-2.85,3,7,0.4,u,138,U,1
+Rhode Island vs Duquesne,145.5,-5.666667,4,5,0.3,u,137,U,1
+Purdue vs Maryland,148.5,-1.066667,5,5,0.5,u,156,O,-1
+Alabama vs Florida,175.5,-14.566667,4,6,0.3,u,177,O,-1
+Sacred Heart vs Merrimack,145.5,2.366667,5,4,0.4,o,133,U,-1
+Siena vs Canisius,133.5,7.433333,5,5,0.6,o,141,O,1
+Samford  vs W Carolina,154.5,1.183333,7,3,0.4,o,162,O,1
+Chattanooga vs Furman,144.5,0.266667,5,5,0.4,NP,145,O,0
+Iowa St vs Kansas St,154.5,-3.366667,2,8,0.5,u,156,O,-1
+Kansas City vs St Thomas MN,152.5,1.1,6,4,0.5,o,163,O,1
+Witchita St vs Tulsa,151.5,0.516667,6,4,0.5,o,176,O,1
+East Carolina vs FAU,152.5,-3.266667,5,5,0.5,u,151,U,1
+TCU  vs Colorado,153.5,-0.6,5,5,0.4,NP,148,U,0
+Minnesota vs Penn State,142.5,7.85,7,3,0.6,o,152,O,1
+Saint Peters vs Rider,137.5,5.083333,3,7,0.5,o,159,O,1
+Quinnipiac vs Fairfield,151.5,-5.933333,5,5,0.4,u,137,U,1
+Wright St vs Green Bay,144.5,18.966667,8,2,0.9,o,158,O,1
+Marist vs Niagara,129.5,-6.083333,4,6,0.4,u,104,U,1
+Manhattan  vs Mount St Marys,147.5,-5.266667,5,5,0.3,u,137,U,1
+Coastal  vs UL Monroe,144.5,-3.466667,4,6,0.4,u,162,O,-1
+Tulane vs Memphis,149.5,-2.066667,3,7,0.5,u,154,O,-1
+Cleveland St vs Milwaukee,161.5,-4.083333,7,3,0.5,u,178,O,-1
+N Kentucky vs Oakland,166.5,-5.083333,7,3,0.5,u,141,U,1
+Illinois  vs Nebraska,151.5,-5.683333,3,7,0.2,u,147,U,1
+ETSU vs Wofford,148.5,-1.316667,3,6,0.4,NP,158,O,0
+Iowa vs Oregon,133.5,4.016667,3,7,0.5,o,150,O,1
+Howard vs Coppin St,146.5,7.75,9,1,0.7,o,125,U,-1
+Syracuse vs UNC,155.5,3.8,9,1,0.8,o,164,O,1
+Florida A&M vs Alabama St,144.5,-5.066667,2,8,0.3,u,145,O,-1
+Boston U vs Holy Cross,139.5,-3.433333,6,4,0.3,u,136,U,1
+SE Louisiana vs Lamar,133.5,12.033333,6,4,0.6,u,127,U,1
+Houston Christian vs UT Rio Grande,138.5,5.85,6,4,0.6,o,131,U,-1
+Nicholls vs N'Western St,146.5,-4.083333,3,7,0.3,u,119,U,1
+McNeese vs SF Austin,142.5,1.4,5,5,0.5,o,127,U,-1
+New Orleans vs ET A&M,149.5,-5.066667,4,6,0.3,u,179,O,-1
+Bethune vs Alabama A&M,141.5,3.2,4,6,0.5,o,142,O,1
+Grambling vs Alcorn St,143.5,1.4,4,6,0.5,o,124,U,-1
+Southern  vs Jackson St,152.5,-6.25,3,7,0.2,u,187,O,-1
+TN Tech vs TN St,151.5,-4.216667,5,5,0.4,u,175,O,-1
+Kansas  vs Texas Tech,154.5,2.283333,5,5,0.6,o,125,U,-1
+Incarnate Word vs Texas A&M CC,137.5,5.6,6,4,0.7,o,140,O,1
+Weber St vs Sac St,163.5,-3.3,6,4,0.4,u,194,O,-1
+Idaho St vs Portland St,138.5,-6.083333,1,9,0.3,u,153,O,-1
+Miami OH vs Buffalo,163.5,-6.1,7,3,0.5,u,144,U,1
+Akron vs E Michigan,152.5,-2.083333,4,6,0.4,u,130,U,1
+Canisius vs Niagara,126.5,8.116667,5,5,0.6,U,121,U,1
+Xavier vs Uconn,147.5,1.85,7,3,0.5,o,152,O,1
+Boston College vs Duke,139.5,-7.783333,2,8,0.1,U,116,U,1
+S Illinois vs Illinois St,142.5,-3.7,3,7,0.3,U,104,U,1
+VCU vs Fordham,147.5,-4.4,2,7,0.3,U,122,U,1
+St Bonnies vs Dayton,146.5,1.683333,7,3,0.7,o,142,U,-1
+W Michigan vs Ohio,156.5,-2,4,5,0.5,u,162,O,-1
+Kent St vs Toledo,162.5,-12.1,5,5,0.5,U,147,U,1
+C Michigan vs UMass,152.5,-5.75,4,6,0.4,u,184,O,-1
+Ball State vs Bowling Green,137.5,3.316667,3,7,0.5,o,129,U,-1
+Ole Miss vs Tennessee,139.5,6.15,3,6,0.7,o,150,O,1
+South Carolina vs Texas,150.5,3.75,5,4,0.6,o,159,O,1
+St Johns vs DePaul,146.5,3.933333,6,4,0.6,O,124,U,-1
+Indiana St vs Evansville,146.5,-8.966667,4,6,0.3,U,147,O,-1
+UIC  vs Murray St,160.5,-5.266667,5,4,0.3,u,155,U,1
+Valparaiso vs Bradley,142.5,2.5,6,3,0.7,o,137,U,-1
+La Salle vs Loyola Chicago,138.5,-1.35,4,6,0.4,u,132,U,1
+SIUe vs Lindenwood,141.5,-4.4,4,6,0.3,u,150,O,-1
+Little Rock vs UT Martin,136.5,-0.333333,4,6,0.4,NP,107,U,0
+Pitt  vs Virginia,140.5,1.333333,5,5,0.5,o,114,U,-1
+Saint Louis vs Davidson,147.5,-0.216667,2,8,0.6,NP,173,O,0
+Drake  vs Belmont,152.5,2.716667,8,2,0.5,o,193,O,1
+Nevada vs Boise St,145.5,1.766667,9,1,0.8,o,178,O,1
+NC State vs SMU,160.5,-4.2,6,4,0.4,u,167,O,-1
+Air Force vs Grand Canyon,135.5,3.8,5,5,0.6,o,138,O,1
+Rutgers vs UCLA,140.5,4.716667,5,5,0.6,o,164,O,1
+Indiana  vs USC,152.5,-8.683333,3,7,0.2,U,156,O,-1
+UNLV vs Fresno St,150.5,-4.15,5,5,0.4,u,194,O,-1
+Wyoming vs San Diego St,141.5,-2.9,4,6,0.4,u,135,U,1
+Wofford vs VMI,151.5,1.6,5,5,0.5,o,148,U,-1
+SC Upstate vs UNC Ashville,140.5,1.616667,6,4,0.6,o,143,O,1
+Seton Hall vs Villanova,134.5,7.133333,5,5,0.5,o,132,U,-1
+South Alabama vs App State,129.5,1.5,3,7,0.6,o,122,U,-1
+Michigan St vs Minnesota,132.5,9.566667,5,5,0.8,U,149,O,-1
+UCF  vs Houston,148.5,8,5,5,0.7,U,134,U,1
+Notre Dame vs Louisville,154.5,-1.066667,5,5,0.6,NP,141,U,0
+Texas A&M  vs Alabama,179.5,-19.933333,4,6,0,U,197,O,-1
+Bucknell vs American,139.5,6.416667,5,4,0.6,o,119,U,-1
+G Washington vs Saint Joseph's,154.5,-7.7,4,6,0.3,u,149,U,1
+Duquense vs George Mason,146.5,-4.433333,4,6,0.4,u,136,U,1
+UTSA vs South Florida,161.5,-5.25,7,3,0.4,u,197,O,-1
+Tulsa  vs FAU,163.5,-4.216667,6,4,0.4,u,154,U,1
+Army  vs Colgate,149.5,-6.866667,5,4,0.3,u,124,U,1
+Winthrop vs Radford,160.5,-3.983333,6,4,0.3,u,158,U,1
+Longwood vs Gardner-Webb,147.5,-6.85,4,6,0.2,u,152,O,-1
+Charleston So vs High Point,162.5,-6,8,2,0.4,u,135,U,1
+Butler vs Providence,170.5,-7.483333,7,3,0.2,u,184,O,-1
+Lehigh vs Loyola MD,148.5,-9.383333,5,5,0.3,U,173,O,-1
+Navy  vs Lafayette,136.5,-2.383333,5,5,0.4,u,115,U,1
+St Thomas MN vs S Dakota St,155.5,-3.316667,6,4,0.4,u,139,U,1
+Youngstown St vs Purdue FW,147.5,11,8,2,0.8,O,151,O,1
+Oakland vs Cleveland St,170.5,-8.016667,6,4,0.4,u,169,U,1
+Wright St vs Robert Morris,147.5,9.216667,7,3,0.7,O,138,U,-1
+Green Bay vs N Kentucky,151.5,9.266667,8,2,0.7,O,171,O,1
+W Carolina vs UNC Greensboro,156.5,7.133333,8,2,0.7,O,159,O,1
+Furman vs ETSU,143.5,4.9,6,4,0.7,o,146,O,1
+UL Monroe vs Old Dominion,152.5,-5.033333,6,4,0.4,u,125,U,1
+Southern Miss vs Marshall,148.5,-3.183333,4,6,0.4,u,158,O,-1
+Louisiana vs JMU,131.5,4.016667,2,7,0.6,o,125,U,-1
+Troy  vs Georgia St,145.5,-3.316667,5,5,0.4,u,137,U,1
+Texas St vs GA Southern,151.5,-6.666667,4,6,0.3,u,148,U,1
+Arkansas St vs Coastal,155.5,-7.683333,5,5,0.3,u,136,U,1
+Liberty vs Delaware,133.5,5.466667,4,6,0.7,o,144,O,1
+E Texas A&M vs N'Western St,143.5,-3.15,5,5,0.3,u,142,U,1
+Charlotte vs Witchita St,141.5,5.95,6,4,0.7,o,138,U,-1
+AR Pine Bluff vs Grambling,145.5,-1.683333,3,7,0.5,u,131,U,1
+Creighton vs Georgetown,146.5,1,4,6,0.5,NP,142,U,0
+North Alabama vs C Arkansas,147.5,8.866667,5,5,0.7,U,141,U,1
+FIU vs MTSU,150.5,-6.316667,3,6,0.4,U,172,O,-1
+UTEP vs Sam Houston,144.5,-2.733333,5,5,0.5,u,136,U,1
+New Mexico St vs Louisiana Tech,137.5,5.216667,5,5,0.5,o,135,U,-1
+North Texas vs Rice,133.5,13.633333,6,4,0.9,O,169,O,1
+Colorado vs Baylor,158.5,-9.383333,4,6,0.4,U,153,U,1
+MD Eastern vs SC State,135.5,-0.416667,4,6,0.5,u,117,U,1
+Georgia Tech vs California,152.5,-5.316667,4,6,0.4,u,175,O,-1
+South Dakota vs Kansas City,156.5,-3.633333,6,4,0.4,u,157,O,-1
+Detroit Mercy vs Milwaukee,158.5,4.666667,7,3,0.7,o,139,U,-1
+Libscomb vs Austin Peay,154.5,-0.283333,6,4,0.6,NP,163,O,0
+Northwestern vs Illinois,150.5,-4.516667,4,6,0.3,u,128,U,1
+BYU vs Oklahoma St,170.5,-10.633333,4,6,0.2,U,191,O,-1
+Arizona St vs Utah,160.5,-2.45,5,5,0.5,u,134,U,1
+Oklahoma  vs Kentucky,153.5,2.433333,6,4,0.7,o,172,O,1
+Gonzaga vs Portland,152.5,-14.55,1,9,0.1,U,167,O,-1
+Clemson vs Stanford,136.5,5.466667,4,6,0.6,o,130,U,-1
+Santa Clara vs Pacific,150.5,-2.3,6,4,0.6,u,127,U,1
+San Diego vs Saint Marys,148.5,0.466667,4,6,0.5,NP,167,O,0
+Pepperdine vs Seattle U,136.5,-0.716667,3,7,0.5,u,164,O,-1
+LMU  vs San Fran,144.5,4.833333,6,4,0.6,O,159,O,1
+Utah St vs New Mexico,157.5,-4.033333,7,3,0.4,u,152,U,1
+Washington St vs Oregon St,147.5,6.266667,7,3,0.4,O,138,U,-1
+Iowa  vs Washington,140.5,0.083333,3,7,0.6,NP,158,O,0
+Vermont vs Maine,129.5,2.916667,2,5,0.5,o,146,O,1
+Binghampton vs UMBC,139.5,-7.5,3,7,0.2,U,141,O,-1
+UAlbany vs Bryant,134.5,0.916667,6,4,0.4,o,128,U,-1
+Penn St vs Michigan,163.5,-5.95,6,4,0.3,u,179,O,-1
+West Virginia vs Cincinnati,127.5,4.766667,2,8,0.7,o,113,U,-1
+Fiarfield vs Sacred Heart,154.5,-8.983333,4,6,0.3,U,179,O,-1
+Iona  vs Siena,140.5,-1.616667,3,7,0.4,u,151,O,-1
+Merrimack vs Mount St Marys,135.5,-5,1,9,0.3,U,157,O,-1
+Canisius vs Quinnipiac,142.5,1.2,4,6,0.4,o,135,U,-1
+Rider vs Marist,135.5,6.583333,4,6,0.4,o,133,U,-1
+Saint Peters vs Manhattan,146.5,-8.416667,3,7,0.3,U,155,O,-1
+Chicago St vs C Connecticut,138.5,-6.85,3,7,0.5,U,145,O,-1
+Saint Francis vs Mercyhurst,135.5,0.533333,4,6,0.5,NP,187,O,0
+New Haven vs LIU,150.5,-15.85,3,7,0.2,U,115,U,1
+Le Moyne vs Wagner,141.5,-2.35,4,6,0.4,u,157,O,-1
+Stonehill vs FDU,128.5,-0.366667,3,7,0.5,NP,132,O,0
+Umass Lowell vs NJIT,148.5,-5,5,5,0.3,u,137,U,1
+Northeastern vs Hofstra,155.5,3.233333,8,2,0.7,O,143,U,-1
+Monmouth vs Stony Brook,134.5,13.833333,6,4,0.8,U,151,O,-1
+Drexel vs Campbell,143.5,0.166667,5,5,0.6,NP,141,U,0
+William & Mary vs UNC WIlmington,159.5,0.433333,7,3,0.3,o,163,O,1
+NC A&T vs Charleston,154.5,-1.983333,6,4,0.4,u,140,U,1
+Elon  vs Hampton,142.5,-1.716667,2,8,0.4,u,166,O,-1
+Mercer vs Chatanooga,155.5,1.566667,5,5,0.6,NP,154,U,0
+Stetson vs Bellarmine,150.5,1.75,4,6,0.6,NP,163,O,0
+North Florida vs West Georgia,168.5,-2.616667,6,4,0.3,u,154,U,1
+Jacksonville vs Queens,147.5,1.15,5,5,0.5,o,177,O,1
+FGCU vs E Kentucky,154.5,0.05,7,3,0.6,NP,150,U,0
+Denver vs N Dakota St,159.5,-4.216667,4,6,0.3,u,149,U,1
+Omaha vs North Dakota,149.5,5.533333,6,4,0.6,O,149,U,-1
+The Citadel vs Samford,143.5,1.65,6,4,0.5,o,142,U,-1
+Linednwood vs Little Rock,151.5,-3.566667,6,4,0.5,u,153,O,-1
+Abaliene Christian vs Utah Valley,147.5,-0.683333,6,4,0.5,u,123,U,1
+Ohio St vs Maryland,151.5,3.566667,8,2,0.7,O,144,U,-1
+W Illinois vs TN Tech,142.5,9.033333,7,3,0.7,O,169,O,1
+Southern IN vs UT Martin,132.5,-6.1,2,8,0.4,U,130,U,1
+Morehead St vs SEMO,145.5,-8.583333,5,5,0.3,U,152,O,-1
+E Illinois vs TN St,145.5,-0.25,5,5,0.3,NP,145,U,0
+Memphis  vs UAB,153.5,-0.45,5,5,0.5,u,170,O,-1
+Santa Barbra vs UC Davis,148.5,-0.166667,4,6,0.5,u,160,O,-1
+N Colorado vs Weber St,161.5,-2.016667,6,4,0.4,u,162,O,-1
+N Arizona vs Idaho St,142.5,7.666667,5,5,0.6,U,152,O,-1
+Idaho vs Montana St,147.5,0.75,3,7,0.4,NP,139,U,0
+E Washington vs Montana,151.5,-4.666667,3,7,0.3,U,156,O,-1
+UT Alrington vs Utah Tech,139.5,1.883333,4,6,0.5,o,171,O,1
+Jax St vs Western KY,139.5,-1.483333,2,8,0.5,u,137,U,1
+UC Riverside vs Fullerton,155.5,-6.433333,2,8,0.2,U,150,U,1
+CSU Northridge vs Cal Poly,176.5,-8.833333,7,3,0.2,U,193,O,-1
+Bakersfield vs UC Irvine,145.5,2.733333,4,6,0.5,o,140,U,-1
+Long Beach St vs UC San Diego,143.5,-1.283333,4,6,0.6,u,151,O,-1
+Tarleton St vs CA Baptist,141.5,-4.666667,3,7,0.2,U,111,U,1
+Loyola Chicago vs Davidson,138.5,2.85,4,6,0.5,o,148,O,1
+Dayton vs VCU,148.5,-3.283333,4,5,0.4,u,172,O,-1
+Brown  vs Yale,140.5,2.2,3,7,0.5,o,150,O,1
+Uconn vs St Johns,144.5,1.15,7,3,0.5,o,153,O,1
+Evansville vs Valparaiso,136.5,1.333333,5,5,0.5,o,133,U,-1
+Murray St vs S Illinois,157.5,-11.35,2,8,0.2,U,172,O,-1
+Drake vs Illinois St,144.5,5.816667,6,4,0.6,O,162,O,1
+Bradley vs Northern Iowa,131.5,3.033333,3,7,0.6,o,110,U,-1
+Belmont vs UIC,150.5,4.466667,6,4,0.5,O,130,U,-1
+Syracuse vs Virginia,147.5,2.15,6,4,0.6,o,131,U,-1
+Arkansas vs Miss St,162.5,-6.45,3,7,0.3,U,156,U,1
+Louisville vs Wake Forest,160.5,-7.416667,4,5,0.3,u,168,O,-1
+Temple vs East Carolina,139.5,2.883333,5,5,0.5,o,154,O,1
+Lafayette vs Army,143.5,-9.416667,3,7,0.2,U,123,U,1
+Wisconsin vs Indiana,155.5,-0.2,5,5,0.5,NP,155,U,0
+Villanova vs Georgetown,137.5,1.066667,3,7,0.5,o,153,O,1
+Virginia Tech vs NC State,152.5,0.783333,6,4,0.6,o,155,O,1
+Drexel vs Elon,139.5,-5.183333,2,8,0.5,u,159,O,-1
+Oregon vs Purdue,143.5,-2.75,3,7,0.4,u,132,U,1
+UMass vs Coastal,148.5,1,6,4,0.5,NP,185,O,0
+E Michigan vs App State,128.5,3.033333,2,8,0.6,o,125,U,-1
+Chicago St vs New Haven,127.5,0.983333,3,7,0.4,NP,120,U,0
+Loyola MD vs Boston U,144.5,-6.333333,6,4,0.3,u,147,O,-1
+Wagner vs C Connectciut,137.5,-4.3,5,5,0.4,u,151,O,-1
+Saint Francis vs Le Moyne,150.5,-2.766667,5,5,0.4,u,170,O,-1
+ETSU vs VMI,146.5,2.366667,5,4,0.5,o,157,O,1
+Missouri vs South Carolina,146.5,9.483333,6,4,0.8,U,137,U,1
+MTSU vs Delaware,130.5,6.866667,5,5,0.7,o,177,O,1
+Baylor vs Iowa St,151.5,-0.683333,4,5,0.6,u,141,U,1
+N Illinois vs Georgia St,143.5,-0.6,3,6,0.5,u,149,O,-1
+Richmond vs Rhode Island,138.5,3.133333,3,7,0.5,o,159,O,1
+George Washington vs Duquense,159.5,-13.233333,1,9,0.1,U,174,O,-1
+St Bonnies vs Fordham,139.5,2.933333,3,7,0.6,o,137,U,-1
+North Texas vs UTSA,139.5,7.35,7,3,0.7,O,139,U,-1
+Kansas St vs TCU,154.5,-1.7,3,6,0.5,u,166,O,-1
+Lehigh vs Holy Cross,138.5,2.016667,6,4,0.4,o,143,O,1
+Longwood vs Winthrop,150.5,-5.816667,4,6,0.5,u,153,O,-1
+Gardner Webb vs Presbyterian,146.5,2.4,7,3,0.8,o,130,U,-1
+Charleston SO vs SC Upstate,149.5,-4.816667,6,4,0.4,u,194,O,-1
+Butler vs Marquette,157.5,-1.116667,7,3,0.5,u,125,U,1
+SMU vs Pitt,147.5,-3.183333,5,5,0.5,u,153,O,-1
+Miami vs Boston College,141.5,-3.8,4,6,0.3,u,142,O,-1
+Cornell vs Columbia,172.5,-17.016667,4,6,0,U,155,U,1
+Denver vs North Dakota,161.5,-2.05,5,5,0.4,u,177,O,-1
+Omaha vs North Dakota St,144.5,1,3,7,0.5,o,176,O,1
+Cleveland st vs IUI,169.5,-5.5,6,3,0.3,u,156,U,1
+Detroit Mercy vs Green Bay,152.5,6.2,7,3,0.7,o,139,U,-1
+Siena  vs Saint Peters,138.5,6.233333,6,4,0.7,o,135,U,-1
+Niagara vs Quinnipiac,137.5,-8.333333,4,6,0.4,U,111,U,1
+Sacred Heart vs Manhattan,160.5,-8.066667,6,4,0.3,U,148,U,1
+Princeton vs U Penn,141.5,2.266667,2,8,0.5,o,121,U,-1
+New Hampshire vs Vermont,137.5,-2.483333,5,5,0.5,u,137,U,1
+Campbell vs NC A&T,159.5,-6.15,6,4,0.3,u,150,U,1
+The Citadel vs Chatanooga,138.5,-0.516667,1,9,0.5,u,149,O,-1
+Ole Miss vs Texas,146.5,3.116667,4,5,0.6,o,147,O,1
+Jacksonville vs West Georgia,137.5,8.683333,4,6,0.7,U,160,O,-1
+FGCU vs Bellarmine,154.5,-3.516667,4,6,0.3,u,146,U,1
+Missouri St vs Liberty,138.5,3.816667,7,3,0.7,o,155,O,1
+Utah  vs Kansas,149.5,1.033333,3,7,0.5,o,130,U,-1
+William & Mary vs Hampton,152.5,-5.666667,5,5,0.4,u,151,U,1
+La Salle vs St Louis,153.5,-6.333333,3,7,0.5,U,140,U,1
+W Michigan vs Texas St,146.5,1.266667,5,5,0.4,o,138,U,-1
+Kent State vs Southern Miss,150.5,-11.716667,3,7,0.3,U,131,U,1
+Ball St vs UL Monroe,140.5,2.65,3,7,0.5,o,141,O,1
+Bowling Green vs Arkansas St,154.5,-14.066667,2,8,0.2,U,145,U,1
+North Florida vs Queens,175.5,-6.966667,5,5,0.4,u,163,U,1
+FIU vs Western KY,157.5,-13.05,4,6,0.2,U,150,U,1
+Sam Houston vs Louisana Tech,141,1.983333,5,5,0.5,o,165,O,1
+Oklahoma  vs Vanderbilt,159.5,-3.283333,4,6,0.6,u,183,O,-1
+Mercyhurst vs FDU,130.5,3.633333,6,4,0.6,O,107,U,-1
+Oklahoma St vs Arizona,168.5,-12.783333,2,8,0.2,U,131,U,1
+Miami Oh vs Marshall,162.5,-5.6,5,5,0.4,u,164,O,-1
+Buffalo vs South Alabama,143.5,-3.616667,3,7,0.5,u,150,O,-1
+C Michigan vs Louisiana,133.5,5.333333,3,7,0.5,o,165,O,1
+Toledo vs JMU,151.5,-5.333333,3,7,0.3,U,144,U,1
+Saint Josephs vs George Mason,139.5,1.866667,5,5,0.5,o,112,U,-1
+UC Riverside vs CSU Northridge,160.5,-3.683333,5,5,0.4,u,162,O,-1
+MD Eastern vs Morgan St,142.5,3.616667,7,3,0.6,O,150,O,1
+DePaul vs Providence,155.5,-7.05,5,5,0.5,u,162,O,-1
+Florida St vs Notre Dame,153.5,-7.9,5,5,0.4,u,161,O,-1
+American vs Navy,134.5,1.2,3,7,0.6,o,155,O,1
+Stonehill vs Long Island,133.5,-3.4,2,8,0.3,U,115,U,1
+Maine vs Bryant,127.5,5.25,5,5,0.6,o,140,O,1
+Binghamton vs NJIT,140.5,0.966667,7,3,0.5,o,137,U,-1
+Towson vs Hofstra,138.5,2.95,4,6,0.5,o,120,U,-1
+Northeastern vs Stony Brook,152.5,5.816667,7,3,0.5,O,124,U,-1
+W Carolina vs Wofford,157.5,0.2,6,4,0.6,NP,143,U,0
+Texas A&M CC vs Nicholls,136.5,-1.333333,2,8,0.6,u,159,O,-1
+Alabama  vs Auburn,174.5,-17.916667,3,7,0.2,U,188,O,-1
+Morehead St vs UT Martin,135.5,-1.3,5,5,0.5,u,116,U,1
+SIUe vs Little Rock,131.5,3.15,4,6,0.7,o,132,O,1
+E Illinois vs TN Tech,140.5,7.966667,6,4,0.7,U,114,U,1
+UT Alrington vs Utah Valley,141.5,-0.2,5,5,0.4,NP,141,U,0
+SC State vs Howard,142.5,-2.116667,6,4,0.6,u,142,U,1
+NC Central vs Norfolk St,149.5,5.416667,8,2,0.6,O,143,U,-1
+Grand Canyon vs UNLV,149.5,-1.65,6,4,0.6,u,158,O,-1
+Delaware St vs Coppin St,134.5,9.15,6,4,0.6,O,112,U,-1
+Robert Morris vs Youngstown St,144.5,5.2,6,4,0.6,O,138,U,-1
+Hou Christian vs SE Louisiana,134.5,4.25,5,5,0.5,o,102,U,-1
+W Illinois vs TN St,151.5,0.3,5,5,0.5,NP,139,U,0
+So Indiana vs SEMO,140.5,-8.766667,3,7,0.3,U,155,O,-1
+Colgate vs Bucknell,141.5,-3.433333,6,4,0.3,u,137,U,1
+Alabama St vs Grambling,144.5,-3.05,4,6,0.4,u,104,U,1
+Milwaukee vs N Kentucky,156.5,-2.9,6,4,0.5,u,129,U,1
+Harvard vs Dartmouth,141.5,-0.1,3,6,0.5,NP,129,U,0
+Cal Poly vs UC Davis,170.5,-2.833333,7,3,0.6,u,125,U,1
+Incarnate Word vs McNeese,146.5,-4.033333,4,6,0.3,u,145,U,1
+Stetson vs E Kentucky,151.5,2.483333,5,5,0.5,o,188,O,1
+North Alabama vs Austin Peay,145.5,3.666667,4,6,0.5,o,153,O,1
+C Arkansas vs Lipscomb,154.5,4.5,6,4,0.6,O,164,O,1
+Prarie View vs Bethune,152.5,-4.583333,5,5,0.4,u,158,O,-1
+Gonzaga vs Oregon St,145.5,-7.583333,3,7,0.1,U,142,U,1
+Akron vs Troy,154.5,-15.9,3,7,0.2,U,148,U,1
+Texas Southern vs Florida A&M,145.5,0.616667,5,5,0.4,o,119,U,-1
+Santa Clara vs Washington St,160.5,-5.25,5,5,0.5,u,135,U,1
+Jackson St vs Miss Valley St,143.5,-0.05,4,6,0.4,u,178,O,-1
+Alabama A&M vs Southern,144.5,1.5,5,5,0.5,o,149,O,1
+Seton Hall vs Creighton,139.5,6.283333,4,6,0.6,o,137,U,-1
+South Dakota vs S Dakota St,157.5,-11.133333,6,4,0.2,U,135,U,1
+Mercer vs Samford,162.5,-4.35,6,4,0.4,u,118,U,1
+Lamar  vs SF Austin,138.5,5.1,5,5,0.6,o,158,O,1
+UT Rio Grande vs New Orleans,150.5,-7.366667,3,7,0.3,U,171,O,-1
+N'Western St vs E Texas A&M,142.5,-0.333333,3,7,0.3,NP,100,U,0
+N Colorado vs Idaho St,153.5,-2.5,5,5,0.4,u,130,U,1
+Idaho  vs Montana,152.5,-9.2,3,7,0.4,U,141,U,1
+Georgia vs LSU,162.5,-9.05,3,7,0.3,U,154,U,1
+Duke  vs UNC,151.5,-3.316667,6,4,0.6,u,139,U,1
+Alcorn St vs AR Pine Bluff,145.5,-4.216667,4,6,0.5,u,161,O,-1
+Ohio vs Old Dominion,154.5,-9.75,6,3,0.4,U,150,U,1
+Radford vs High Point,163.5,-8.433333,5,5,0.3,U,163,U,1
+Merrimack vs Rider,137.5,7.033333,4,6,0.4,o,120,U,-1
+Bakersfield vs Fullerton,156.5,-2.4,2,8,0.3,u,148,U,1
+Purdue FW vs Wright St,150.5,4.983333,5,5,0.7,o,141,U,-1
+Mount St Mary's vs Iona,140.5,-4.583333,3,7,0.3,U,159,O,-1
+Marist vs Fairfield,138.5,-6.183333,2,8,0.3,U,123,U,1
+Umass Lowell vs UAlbany,145.5,-8.366667,3,7,0.2,U,168,O,-1
+Illinois  vs Michigan st,144.5,1.566667,5,5,0.6,o,167,O,1
+Clemson vs California,135.5,8.6,4,6,0.6,U,132,U,1
+Utah St vs Wyoming,145.5,-3.183333,4,6,0.5,u,168,O,-1
+Seattle u vs Portland,141.5,-3.716667,3,7,0.4,u,107,U,1
+Pacific vs Pepperdine,139.5,3.65,5,5,0.6,o,151,O,1
+Georgia Tech vs Stanford,150.5,-2.583333,4,6,0.4,u,187,O,-1
+San Diego St vs Air Force,136.5,3.05,4,6,0.7,o,142,O,1
+Oral Roberts vs St Thomas MN,150.5,-0.316667,4,6,0.4,NP,167,O,0
+E Washington vs Montana St,147.5,-0.033333,4,6,0.4,NP,143,U,0
+Abilene Christian vs CA Baptist,135.5,-2.266667,4,6,0.4,u,128,U,1
+Kennesaw St vs Jax St,150.5,-7.116667,4,6,0.3,u,135,U,1
+Florida vs Texas A&M,168.5,-8.316667,4,6,0.4,U,153,U,1
+Tennessee  vs Kentucky,146.5,5.65,6,4,0.7,o,145,U,-1
+Tarleton St vs Southern Utah,149.5,-7.766667,2,8,0.3,U,121,U,1
+San Jose St vs Colorado St,135.5,1.15,4,6,0.5,NP,122,U,0
+San Diego vs LMU,150.5,-1.983333,5,5,0.4,u,146,U,1
+N Arizona  vs Weber St,152.5,11.25,7,3,0.7,O,125,U,-1
+New Mexico St vs UTEP,137.5,0.183333,3,7,0.3,NP,179,O,0
+Arizona St vs Colorado,157.5,-5.433333,3,7,0.3,U,148,U,1
+Fresno St vs Nevada,145.5,0.566667,6,4,0.5,o,127,U,-1
+Washington vs UCLA,145.5,-3.916667,3,7,0.3,U,150,O,-1
+Boise St vs New Mexico,152.5,2.033333,8,2,0.6,o,181,O,1
+UC Irvine vs Santa Barbra,137.5,8.316667,5,5,0.8,U,163,O,-1
+Portland St vs Sac St,151.5,-4.533333,4,6,0.5,u,147,U,1
+Houston  vs BYU,149.5,12.3,7,3,0.7,O,143,U,-1
+San Fran vs Saint Marys,142.5,5.666667,4,6,0.6,o,133,U,-1
+UC San Diego vs Hawaii,146.5,0.333333,6,4,0.5,NP,139,U,0
+Tulsa  vs South Florida,171.5,-8.3,6,4,0.3,U,154,U,1
+USC vs Penn State,155.5,1.283333,8,2,0.5,o,152,U,-1
+Michigan vs Ohio State,159.5,-8.216667,5,5,0.3,U,143,U,1
+Texas Tech vs West Virginia,136.5,5.25,3,7,0.6,o,133,U,-1
+UNC Greensboro vs Furman,150.5,-1.116667,8,2,0.6,NP,131,U,0
+Wichita St vs Tulane,146.5,1.85,4,6,0.5,NP,136,U,0
+Charlotte vs Memphis,144.5,2.816667,6,4,0.5,o,131,U,-1
+UCF vs Cincinnati,145.5,-3.4,3,7,0.4,u,164,O,-1
+Maryland vs Minnesota,139.5,6.666667,6,4,0.6,O,129,U,-1
+Rice vs UAB,152.5,1,7,3,0.5,o,136,U,-1
+Northwestern vs Iowa,140.5,0.783333,4,6,0.5,NP,146,O,0
+Saint Francis vs Chicago St,145.5,-3.2,5,5,0.4,u,155,O,-1
+Navy vs Bucknell,134.5,0.75,4,6,0.5,o,136,O,1
+Xavier vs St Johns,160.5,-7.433333,7,3,0.4,u,169,O,-1
+Jackson St vs AR Pine Bluff,156.5,-10.316667,5,5,0.3,U,147,U,1
+NC State vs Louisville,161.5,-5.066667,6,4,0.4,u,195,O,-1
+S Illinois vs Indiana St,147.5,-11.733333,4,6,0.2,U,145,U,1
+Texas Southern vs Bethune,149.5,1.783333,6,4,0.6,o,148,U,-1
+Prarie View vs Florida A&M,147.5,-3.35,4,6,0.4,u,196,O,-1
+Yale vs Howard,147.5,-1.983333,6,4,0.5,u,168,O,-1
+Incarnate Word vs SE Louisiana,138.5,3.766667,5,5,0.7,o,136,U,-1
+N'Western St vs Lamar,134.5,2,3,7,0.6,o,138,O,1
+C Arkansas vs North Alabama,146.5,6,4,6,0.6,o,137,U,-1
+Valparaiso  vs Drake,143.5,4.333333,6,4,0.5,O,157,O,1
+Alabama A&M vs Grambling,135.5,-0.55,3,7,0.5,u,124,U,1
+UT Rio Grande vs Nicholls,146.5,-5.9,3,7,0.3,U,164,O,-1
+Hou Christian vs McNeese,138.5,-4.266667,3,7,0.5,u,142,O,-1
+E Texas A&M vs SF Austin,143.5,0.183333,5,5,0.3,o,144,O,1
+Delaware St vs NC Central,136.5,6.2,5,5,0.6,o,135,U,-1
+Illinois St vs Evansville,137.5,-4.4,4,6,0.4,u,168,O,-1
+Belmont vs Bradley,154.5,-1.116667,5,4,0.5,NP,179,O,0
+Alcorn St vs Miss Valley St,142.5,2.016667,6,4,0.6,o,140,U,-1
+UNC Wilmington vs Charleston,148.5,3.9,6,4,0.6,O,140,U,-1
+Texas A&M CC vs New Orleans,148.5,0.233333,5,5,0.4,o,162,O,1
+Oregon  vs Indiana,142.5,-3.8,3,7,0.4,u,166,O,-1
+Arizona  vs Kansas,153.5,-5.133333,2,8,0.4,U,160,O,-1
+Alabama St vs Southern,151.5,-4.766667,7,3,0.3,u,137,U,1
+Northern Iowa vs Murray St,142.5,-4.233333,3,7,0.4,u,149,O,-1
+Milwaukee vs IU Indy,162.5,-12.883333,3,7,0.2,U,180,O,-1
+Purdue vs Nebraska,147.5,-2.75,3,7,0.3,u,157,O,-1
+UNC vs Miami,157.5,-1.833333,8,2,0.6,u,141,U,1
+Virginia vs Florida St,150.5,-6.216667,5,5,0.4,u,119,U,1
+Vanderbilt vs Auburn,161.5,-8.516667,3,7,0.3,U,160,U,1
+BYU  vs Baylor,160.5,-4.916667,5,5,0.5,u,193,O,-1
+Rhode Island vs G Washington,149.5,-3.116667,4,6,0.4,u,145,U,1
+George Mason vs Richmond,139.5,-1.933333,4,6,0.4,u,152,O,-1
+Fordham vs Saint Joes,131.5,3.55,2,8,0.5,o,132,O,1
+Notre Dame vs SMU,154.5,1.233333,7,3,0.6,o,170,O,1
+Marquette vs Villanova,145.5,-2.533333,5,5,0.5,u,151,O,-1
+Wisconsin vs Illinois,154.5,-6.133333,4,6,0.3,u,182,O,-1
+E Illinois vs W Illinois,133.5,10.566667,5,5,0.8,U,149,O,-1
+Houston vs Utah,144.5,1.616667,3,7,0.5,o,118,U,-1
+Duke vs Pitt,136.5,-2.2,4,6,0.4,u,124,U,1
+Iowa St vs TCU,148.5,5.15,5,5,0.6,o,117,U,-1
+Arkansas vs LSU,161.5,-4.633333,4,6,0.4,u,153,U,1
+Fresno St vs Utah St,149.5,-2.716667,4,6,0.5,u,169,O,-1
+Oklahoma St vs Arizona St,163.5,-13.85,2,8,0.1,U,161,U,1
+Colorado St vs Air Force,134.5,-1.6,3,7,0.4,u,165,O,-1
+Washington St vs Gonzaga,157.5,-4.783333,4,6,0.4,u,136,U,1
+San Jose St vs UNLV,153.5,-2.766667,7,3,0.4,u,157,O,-1
+Citadel vs Western Carolina,146.5,0.866667,4,6,0.4,o,136,U,-1
+Iowa  vs Maryland,141.5,4.633333,6,4,0.7,o,147,O,1
+Colgate vs Holy Cross,142.5,-3.8,6,4,0.4,u,144,O,-1
+Boston U vs Army,142.5,-10.733333,3,7,0.1,U,153,O,-1
+VCU vs La Salle,147.5,-7.433333,2,8,0.2,U,145,U,1
+USC vs Ohio State,151.5,-1.133333,5,5,0.5,u,171,O,-1
+Florida vs Georgia,166.5,-15.566667,2,8,0.2,U,152,U,1
+Virginia Tech vs Clemson,137.5,1.683333,2,8,0.5,o,142,O,1
+American  vs Lehigh,139.5,-2.766667,5,5,0.4,u,172,O,-1
+UTSA vs East Carolina,149.5,-1.516667,5,5,0.5,u,160,O,-1
+Cal vs Syracuse,148.5,4.133333,6,4,0.6,O,207,O,1
+Loyola MD vs Lafayette,145.5,-9.933333,4,6,0.3,U,122,U,1
+Toledo vs W Michigan,155.5,-10.633333,3,7,0.2,U,169,O,-1
+E Michigan  vs Kent State,144.5,-14.233333,1,9,0.2,U,186,O,-1
+Buffalo vs Ball State,141.5,0.483333,3,7,0.4,o,116,U,-1
+VMI vs UNCG,149.5,0.166667,5,5,0.5,NP,163,O,0
+Wofford vs Samford,150.5,-4.466667,3,7,0.4,u,177,O,-1
+Furman vs Mercer,151.5,-1.616667,5,5,0.5,NP,133,U,0
+Chattanooga vs ETSU,144.5,3.266667,5,5,0.6,o,134,U,-1
+Alabama vs Ole Miss,165.5,-7.266667,5,5,0.3,u,167,O,-1
+West Georgia vs North Alabama,144.5,3.516667,3,7,0.6,o,155,O,1
+North Florida vs FGCU,164.5,-6.233333,3,7,0.2,U,171,O,-1
+Austin Peay vs Queens,161.5,-0.433333,6,4,0.5,u,182,O,-1
+Jacksonville vs Stetson,132.5,17.366667,5,5,0.9,U,129,U,1
+UTEP vs Jax St,132.5,1.833333,3,7,0.7,o,133,O,1
+UConn vs Butler,144.5,3.5,8,2,0.6,O,150,O,1
+Temple vs Tulane,145.5,1.383333,5,5,0.5,o,143,U,-1
+USF vs Wichita State,159.5,-4.9,4,6,0.4,u,124,U,1
+Providence vs Seton Hall,149.5,-2.016667,5,5,0.5,u,167,O,-1
+Marshall vs Old Dominion,154.5,-4.2,6,4,0.4,u,160,O,-1
+Bellarmine vs Central Arkansas,152.5,8.616667,5,5,0.6,U,160,O,-1
+Colorado vs Texas Tech,156.5,-0.866667,5,5,0.5,u,122,U,1
+FAU vs Rice,151.5,0.483333,5,5,0.6,o,154,O,1
+UAB vs Tulsa,160.5,-5.933333,5,5,0.3,u,131,U,1
+North Dakota vs South Dakota,156.5,-3.566667,6,4,0.4,u,143,U,1
+Bowling Green vs Northern Illinois,142.5,0.5,4,6,0.7,NP,120,U,0
+Troy vs Texas State,140.5,0.15,2,8,0.4,NP,136,U,0
+UL Monroe vs Arkansas State,160.5,-14.5,3,7,0.3,U,173,O,-1
+App State vs Georgia Southern,143.5,-8.85,1,9,0.4,U,146,O,-1
+E Kentucky vs Lipscomb,161.5,1.416667,8,2,0.6,o,136,U,-1
+Michigan vs Northwestern,152.5,-6.933333,4,6,0.3,u,162,O,-1
+Cincinnati vs Kansas St,148.5,-5.1,3,6,0.5,u,153,O,-1
+Creighton vs Depaul,142.5,-1.733333,3,7,0.5,NP,143,O,0
+Wake Forest vs Georgia Tech,159.5,0.683333,7,2,0.6,NP,150,U,0
+Stanford vs Boston College,138.5,3.7,4,6,0.6,o,134,U,-1
+Tennessee vs Mississippi State,147.5,2.966667,3,7,0.6,o,137,U,-1
+Missouri vs Texas A&M,157.5,1.4,4,6,0.5,o,171,O,1
+Liberty vs New Mexico State,143.5,-1.983333,5,5,0.6,u,152,O,-1
+Portland vs San Diego,154.5,-9.15,4,6,0.3,U,129,U,1
+Seattle vs Santa Clara,145.5,-1.266667,4,6,0.5,u,156,O,-1
+Pepperdine vs Saint Mary's,141.5,5.683333,4,6,0.7,o,148,O,1
+Loyola Marymount vs Pacific,140.5,1.9,4,6,0.6,o,124,U,-1
+New Mexico vs Grand Canyon,149.5,-0.683333,6,4,0.7,u,134,U,1
+Penn State vs Washington,155.5,-3.266667,6,4,0.4,u,123,U,1
+UMBC vs Maine,135.5,3.55,6,4,0.6,O,140,O,1
+Bryant vs UMass Lowell,143.5,-3.45,4,6,0.3,u,157,O,-1
+Northern Kentucky vs IU Indy,162.5,-5.116667,6,4,0.4,u,165,O,-1
+Vermont vs Binghampton,138.5,-5.133333,5,5,0.4,u,138,U,1
+Middle Tenn vs Kennesaw St,148.5,-3.833333,5,5,0.4,u,177,O,-1
+Valparaiso vs Illinois St,137.5,5.75,5,5,0.5,o,150,O,1
+Murray St vs Indiana St,164.5,-13.4,6,4,0.2,U,146,U,1
+Marist vs Merrimack,130.5,-1.35,2,8,0.5,u,137,O,-1
+Winthrop vs Garnder-Webb,154.5,-9.366667,3,7,0.2,U,188,O,-1
+UNC Asheville vs Longwood,142.5,-1.966667,5,5,0.5,u,153,O,-1
+Presbyterian vs Charleston Southern,146.5,8.7,7,3,0.7,O,151,O,1
+High Point vs SC Upstate,153.5,-4.183333,6,4,0.4,u,165,O,-1
+Robert Morris vs Cleveland St,152.5,0.9,4,6,0.6,o,153,O,1
+Youngstown St vs Oakland,155.5,1.35,5,5,0.5,o,168,O,1
+Detroit Mercy vs Wright St,154.5,-1.95,5,5,0.5,u,151,U,1
+Purdue Fort Wayne vs Green Bay,142.5,6.116667,6,4,0.6,O,135,U,-1
+C Connecticut vs New Haven,128.5,-0.116667,3,7,0.4,NP,157,O,0
+Stonehill vs Chicago St,130.5,-1.6,4,6,0.4,u,123,U,1
+LIU vs Wagner,138.5,-4.916667,3,6,0.4,u,124,U,1
+Saint Francis vs FDU,145.5,-4.283333,7,3,0.5,u,125,U,1
+Stony Brook vs Towson,134.5,8.466667,4,6,0.6,U,126,U,1
+Hofstra vs Charleston,147.5,-6.733333,2,8,0.3,U,128,U,1
+Monmouth vs Drexel,131.5,9.25,5,5,0.6,U,166,O,-1
+William & Mary vs Northeastern,169.5,-8.2,6,4,0.4,u,161,U,1
+Elon vs UNC Wilmington,151.5,-3.466667,5,5,0.4,u,119,U,1
+Georgia St vs James Madison,145.5,-3.233333,3,7,0.3,U,160,O,-1
+Delaware vs FIU,148.5,-3.6,6,4,0.6,u,134,U,1
+UIC  vs Drake,147.5,7.05,7,3,0.8,O,150,O,1
+Tn Tech vs Morehead St,144.5,0.666667,7,3,0.5,NP,139,U,0
+Evansville vs Southern Illinois,140.5,-2.233333,4,6,0.5,u,146,O,-1
+Kansas City vs Oral Roberts,146.5,-1.25,5,5,0.4,u,129,U,1
+St Thomas MN vs Omaha,154.5,4.1,7,3,0.6,O,192,O,1
+Coastal Carolina vs Louisiana,130.5,7.683333,5,5,0.5,o,134,O,1
+Sac St vs Northern Colorado,164.5,-7.166667,5,5,0.3,u,174,O,-1
+Portland St vs Northern Arizona,134.5,8.416667,4,6,0.7,U,145,O,-1
+TN St vs Southern Indiana,150.5,-4.616667,4,6,0.4,u,144,U,1
+South Alabama vs Southern Miss,137.5,1.45,4,6,0.5,o,162,O,1
+SEMO vs SIUe,138.5,-1.433333,5,5,0.4,u,130,U,1
+Little Rock vs Western Illinois,142.5,0.3,5,5,0.5,o,135,U,-1
+UT Martin vs Lindenwood,146.5,-7,5,5,0.4,u,149,O,-1
+Cal Baptist vs Southern Utah,145.5,-4.866667,4,6,0.3,u,149,O,-1
+Louisiana Tech vs Mo St,134.5,12.716667,7,3,0.8,O,157,O,1
+Nothern Iowa vs Belmont,137.5,11.2,6,4,0.6,O,177,O,1
+Oregon St vs San Fran,140.5,3.033333,4,6,0.5,o,153,O,1
+Memphis vs North Texas,138.5,3.783333,5,5,0.6,o,145,O,1
+South Dakota St vs Denver,158.5,-4.616667,5,5,0.4,u,140,U,1
+Weber St vs Idaho,158.5,-4.166667,4,6,0.5,u,155,U,1
+Idaho St vs Eastern Washington,146.5,1.15,5,5,0.5,NP,163,O,0
+Utah Valley vs Utah Tech,150.5,-9.333333,4,6,0.2,U,158,O,-1
+UT Alrington vs Abilene Christian,136.5,0.416667,4,6,0.5,NP,130,U,0
+Hawaii vs Cal St Bakersfield,150.5,6.35,6,4,0.6,O,163,O,1
+UC Santa Barbra vs UC Riverside,144.5,6,5,5,0.7,o,144,U,-1
+Cal State Fulllerton vs Long Beach St,155.5,-8.133333,3,7,0.2,U,168,O,-1
+UC Irvine vs Cal Poly,155.5,3.216667,6,4,0.5,O,152,U,-1
+UC Davis vs UC San Diego,148.5,-6.466667,3,7,0.4,U,119,U,1
+Manhattan vs Niagara,137.5,-0.45,4,6,0.5,NP,145,O,0
+George Mason vs George Washington,148.5,-6.466667,3,7,0.5,U,125,U,1
+Cornell vs Princeton,156.5,-9,2,8,0.2,U,154,U,1
+Saint Peters vs Sacred Heart,147.5,0.616667,5,5,0.5,NP,149,O,0
+Yale vs Dartmouth,152.5,-11.416667,4,6,0,U,153,O,-1
+Quinnipiac vs Siena,143.5,-3.3,4,6,0.3,u,136,U,1
+Mount St Marys vs Rider,140.5,2.233333,4,6,0.4,o,120,U,-1
+Iona vs Canisius,138.5,-3.133333,4,6,0.5,u,132,U,1
+Brown vs Harvard,132.5,1.966667,3,7,0.3,o,109,U,-1
+Columbia vs UPenn,148.5,-4.783333,2,8,0.3,U,143,U,1
+Michigan St vs Wisconsin,145.5,2.616667,6,4,0.5,o,163,O,1
+Saint Louis vs Loyola Chicago,155.5,-3.016667,5,5,0.4,u,145,U,1
+Ohio  vs Miami (OH),163.5,-6.016667,5,5,0.4,u,164,O,-1
+Umass vs Akron,160.5,-14.116667,4,6,0.3,U,191,O,-1
+UNLV vs Boise St,156.5,2.833333,9,1,0.6,o,169,O,1
+Hampton vs North Carolina A&T,140.5,-2.333333,4,6,0.5,u,141,O,-1
+Clemson vs Duke,132.5,-1.433333,1,9,0.4,u,121,U,1
+Fordham vs Rhode Island,132.5,3.416667,3,7,0.6,o,136,O,1
+TCU  vs Oklahoma St,155.5,-0.333333,4,6,0.4,u,187,O,-1
+Georgia Tech vs Notre Dame,152.5,5,7,3,0.6,O,163,O,1
+California vs Boston College,140.5,2.55,4,6,0.4,o,161,O,1
+Navy  vs Colgate,139.5,-2.616667,6,4,0.4,u,164,O,-1
+Samford vs E Tenn State,147.5,2.783333,7,3,0.6,o,154,O,1
+UCLA vs Michigan,153.5,-5.366667,6,4,0.4,u,141,U,1
+Kansas  vs Iowa St,145.5,2.066667,3,6,0.6,o,130,U,-1
+Northwestern vs Nebraska,143.5,2.1,5,5,0.6,o,127,U,-1
+St Johns vs Providence,167.5,-9.05,9,1,0.2,U,148,U,1
+Texas A&M vs Vanderbilt,166.5,-7.233333,4,6,0.4,U,151,U,1
+Bucknell vs Boston U,140.5,-3.633333,6,4,0.3,u,151,O,-1
+LIU vs New Haven,131.5,-2.416667,2,8,0.4,u,107,U,1
+Chicago St vs Le Moyne,144.5,-4.5,5,5,0.5,u,144,U,1
+UMBC vs New Hampshire,142.5,-1.95,5,5,0.3,u,148,O,-1
+Furman vs VMI,146.5,-0.316667,5,5,0.5,u,162,O,-1
+Mercer vs The Citadel,147.5,-2.95,4,6,0.4,u,125,U,1
+Pittsburgh vs UNC,144.5,-3.766667,5,5,0.4,u,144,U,1
+East Carolina vs Rice,145.5,3.766667,7,3,0.7,o,160,O,1
+Army  vs American,144.5,-6.283333,3,7,0.4,U,138,U,1
+Presbyterian vs UNC Asheville,136.5,12.35,8,2,0.8,O,115,U,-1
+High Point vs Gardner-Webb,160.5,-13.466667,5,5,0.4,U,199,O,-1
+Florida St vs Virginia Tech,156.5,-10.383333,5,5,0.3,U,161,O,-1
+SMU vs Syracuse,156.5,2.666667,8,2,0.6,o,157,O,1
+North Dakota St vs North Dakota,149.5,8.333333,5,5,0.7,U,149,U,1
+Western Michigan vs Eastern Michigan,145.5,3.533333,5,5,0.5,o,138,U,-1
+Kent State vs Ball State,143.5,-11.55,1,9,0.2,U,143,U,1
+Wagner vs Stonehill,128.5,-0.583333,4,6,0.4,u,125,U,1
+Mercyhurst vs Saint Francis,136.5,4.966667,6,4,0.6,O,173,O,1
+C Connecticut vs FDU,137.5,-4.25,5,5,0.4,u,120,U,1
+Bryant vs Vermont,134.5,7,6,4,0.7,o,153,O,1
+Elon vs William & Mary,165.5,-13.783333,4,6,0.1,U,159,U,1
+West Georgia vs Central Arkansas,153.5,0.683333,6,4,0.6,o,141,U,-1
+Stetson vs FGCU,148.5,0.416667,3,7,0.5,NP,154,O,0
+Liberty vs UTEP,138.5,0.466667,5,5,0.5,NP,137,U,0
+Louisiana Tech vs FIU,144.5,1.2,6,4,0.6,o,141,U,-1
+Charleston So vs Radford,162.5,-7.066667,6,4,0.3,u,170,O,-1
+Villanova vs Creighton,145.5,-1.683333,6,4,0.4,u,149,O,-1
+Kentucky vs Florida,152.5,-2.483333,3,7,0.4,u,175,O,-1
+Penn State vs Oregon,147.5,0.083333,5,5,0.6,NP,155,O,0
+SC Upstate vs Longwood,145.5,0.416667,5,5,0.5,o,157,O,1
+Marquette vs Xavier,155.5,-6.65,6,4,0.3,u,184,O,-1
+NJIT vs Maine,136.5,7.683333,8,2,1,O,125,U,-1
+UL Monroe vs Texas St,149.5,0.85,3,6,0.4,o,179,O,1
+South Alabama vs Arkansas St,150.5,-10.816667,3,7,0.2,U,180,O,-1
+Southern Utah vs UT Arlington,144.5,-1.366667,5,5,0.3,u,151,O,-1
+Delaware vs Missouri St,133.5,6.75,6,4,0.8,o,143,O,1
+Florida A&M vs Jackson St,146.5,-0.233333,4,6,0.4,NP,140,U,0
+Georgia St vs Old Dominion,146.5,1.05,6,4,0.5,o,132,U,-1
+Georgia  vs Oklahoma,164.5,-4.633333,4,6,0.3,u,172,O,-1
+TN St vs Morehead St,151.5,-8.983333,4,6,0.3,U,180,O,-1
+Kansas St vs Houston,146.5,-4,3,6,0.5,u,140,U,1
+Colorado vs BYU,163.5,-1.6,5,5,0.5,u,176,O,-1
+Louisville vs Baylor,163.5,-13.016667,4,6,0.3,U,153,U,1
+Wyoming vs Colorado St,139.5,-4.766667,3,7,0.3,U,147,O,-1
+Duquesne vs St Bonnies,152.5,-3.483333,4,6,0.4,u,151,U,1
+AR Pine Bluff vs Alabama St,150.5,-9.5,4,6,0.2,U,140,U,1
+Bethune Cookman vs Alcorn St,144.5,-0.066667,6,4,0.5,NP,112,U,0
+Stanford vs Wake Forest,150.5,3.3,7,3,0.5,O,131,U,-1
+Miami vs NC State,155.5,4.133333,9,1,0.6,O,153,U,-1
+UAlbany vs Binghampton,137.5,3.35,6,4,0.6,O,151,O,1
+Hofstra vs UNC Wilmington,139.5,-2.25,3,7,0.5,u,136,U,1
+App State vs JMU,134.5,-2.25,2,8,0.5,u,127,U,1
+Portland St vs Northern Colorado,148.5,-0.2,4,6,0.4,NP,142,U,0
+North Florida vs Jacksonville,154.5,0.133333,5,5,0.6,NP,119,U,0
+Lipscomb vs Queens,165.5,-0.566667,6,4,0.4,NP,168,O,0
+Tarleton St vs Abeliene Christ,137.5,-6.616667,2,8,0.3,U,132,U,1
+Delaware St vs Norfolk St,137.5,4.55,6,4,0.6,O,133,U,-1
+MD Eastern vs Howard,131.5,5.05,6,4,0.6,O,131,U,-1
+Coppin St vs NC Central,143.5,0.6,6,4,0.4,NP,114,U,0
+Lamar  vs Texas A&M CC,136.5,1.783333,6,4,0.6,o,139,O,1
+W Carolina vs Chattanooga,151.5,-2.2,4,6,0.4,u,156,O,-1
+SE Louisiana vs N'Western St,129.5,1.65,3,7,0.6,NP,136,O,0
+New Orleans vs Houston Christ,151.5,-7.083333,6,4,0.3,u,121,U,1
+UT Martin vs SIUe,127.5,0.4,3,7,0.7,o,157,O,1
+SEMO vs Lindenwood,156.5,-8.816667,7,3,0.1,U,134,U,1
+Little Rock vs E Illinois,134.5,4.866667,4,6,0.7,o,150,O,1
+Purdue  vs Iowa,141.5,5.283333,8,2,0.7,O,135,U,-1
+Lehigh vs Lafayette,139.5,-5,5,5,0.3,u,147,O,-1
+LMU  vs Pepperdine,144.5,8.316667,6,4,0.8,U,179,O,-1
+Miss Valley St vs Alabama A&M,138.5,3.683333,5,5,0.7,o,137,U,-1
+Grand Canyon vs San Jose St,138.5,3.833333,6,4,0.5,O,173,O,1
+Air Force vs Fresno St,143.5,3.733333,6,4,0.4,O,156,O,1
+Toledo vs Bowling Green,150.5,-7.15,3,7,0.3,U,150,U,1
+N Illinois vs C Michigan,146.5,0.066667,5,5,0.5,NP,134,U,0
+Wofford vs UNC Greensboro,155.5,-4.983333,5,5,0.5,u,188,O,-1
+Long Beach St vs UC Davis,149.5,0.333333,6,4,0.6,NP,125,U,0
+Nicholls vs Incarnate Word,150.5,-2,4,6,0.4,u,174,O,-1
+Idaho St vs Idaho,147.5,3.066667,6,4,0.6,O,168,O,1
+Weber St vs E Washington,156.5,0.966667,6,4,0.5,o,150,U,-1
+TN Tech vs So Indiana,141.5,3.1,4,6,0.5,o,156,O,1
+Sam Houston vs Kennesaw St,164.5,-18.266667,5,5,0.2,U,162,U,1
+New Mexico St vs Jax St,138.5,0.333333,4,6,0.4,NP,149,O,0
+Southern  vs Prairie View,161.5,-3.45,8,2,0.4,u,169,O,-1
+SF Austin vs UT Rio Grande,145.5,3.183333,6,4,0.4,O,123,U,-1
+Bellarmine  vs Austin Peay,154.5,5.433333,7,3,0.6,O,160,O,1
+VCU vs Richmond,156.5,-6.266667,4,6,0.3,u,145,U,1
+West Virginia vs UCF,138.5,3.15,2,8,0.5,o,141,O,1
+Brown  vs Dartmouth,137.5,-2.316667,5,5,0.5,u,155,O,-1
+Columbia vs Princeton,137.5,5.233333,2,8,0.8,o,140,O,1
+Cornell vs U Penn,171.5,-21.633333,1,9,0.2,U,158,U,1
+McNeese vs E Texas A&M,140.5,-1.35,3,7,0.6,u,151,O,-1
+LSU vs Tennessee,145.5,4.716667,4,6,0.8,o,136,U,-1
+Texas Tech vs Arizona,157.5,-9.2,4,6,0.5,U,153,U,1
+Yale  vs Harvard,142.5,-3.616667,4,6,0.4,u,151,O,-1
+Miss St vs Ole Miss,145.5,2.2,4,6,0.6,o,168,O,1
+Tulsa vs Wichita St,150.5,-5.083333,3,7,0.4,U,158,O,-1
+Santa Barbra vs Cal Poly,159.5,-0.35,5,5,0.5,NP,168,O,0
+Georgetown vs Uconn,138.5,10.616667,6,4,0.9,O,154,O,1
+Virginia vs Ohio St,148.5,-4.183333,4,6,0.3,u,136,U,1
+Memphis vs Utah St,154.5,0.116667,7,3,0.5,NP,174,O,0
+St Thomas vs Kansas City,152.5,-3.533333,6,4,0.5,u,168,O,-1
+S Dakota St vs Oral Roberts,146.5,1.666667,4,6,0.4,o,156,O,1
+Hawaii vs CSU Northridge,162.5,-2.766667,8,2,0.4,u,144,U,1
+Sac St vs N Arizona,155.5,2.033333,7,3,0.5,o,153,U,-1
+MTSU vs W Kentucky,144.5,2.1,4,6,0.5,o,162,O,1
+Auburn vs Arkansas,165.5,-5.533333,4,6,0.3,u,163,U,1
+Troy vs Southern Miss,144.5,-4.416667,2,8,0.3,U,134,U,1
+Marshall vs GA Southern,162.5,-12.316667,5,5,0.1,U,188,O,-1
+South Carolina vs Alabama,167.5,-3.05,7,3,0.3,u,164,U,1
+Texas  vs Missouri,150.5,6.083333,6,4,0.7,o,153,O,1
+Minnesota vs Washington,138.5,1.733333,4,6,0.5,o,136,U,-1
+Montana St vs Montana,144.5,1.483333,4,6,0.4,o,153,O,1
+CA Baptist vs Utah Tech,142.5,-1.383333,7,3,0.5,u,135,U,1
+Nevada vs San Diego St,139.5,1.583333,5,5,0.5,o,128,U,-1
+Fullerton vs UC Irvine,154.5,-3.6,3,7,0.3,U,151,U,1
+UC Riverside vs UC San Diego,147.5,-4.266667,3,7,0.4,u,138,U,1
+Gonzaga vs Santa Clara,158.5,-6.366667,5,5,0.4,u,180,O,-1
+Saint Marys vs Pacific,135.5,4.133333,3,7,0.6,o,133,U,-1
+UTSA vs Charlotte,147.5,-0.633333,5,5,0.4,NP,167,O,0
+Utah vs Cincinnati,140.5,-2.833333,3,7,0.4,u,134,U,1
+Maryland vs Rutgers,142.5,3.933333,6,4,0.7,o,125,U,-1
+Indiana vs Illinois,151.5,-4.15,5,5,0.4,u,122,U,1
+Holy Cross vs Loyola MD,145.5,-3.45,6,4,0.3,u,156,O,-1
+Denver vs Omaha,160.5,-1.7,6,4,0.5,u,159,U,1
+Youngstown St vs Detroit Mercy,152.5,-0.666667,5,5,0.4,u,146,U,1
+Manhattan vs Canisius,140.5,3.083333,5,5,0.6,o,134,U,-1
+Indiana St vs Valparaiso,142.5,-0.483333,6,4,0.6,NP,151,O,0
+Bradley vs Southern Illinios,145.5,-1.266667,5,5,0.5,NP,130,U,0
+North Texas vs Temple,136.5,6.216667,6,4,0.7,o,127,U,-1
+USF vs FAU,165.5,-6.233333,5,5,0.2,u,164,U,1
+Tulane vs UAB,152.5,-5.383333,4,6,0.4,u,109,U,1
+Rider vs Sacred Heart,146.5,3.25,5,5,0.6,o,161,O,1
+Fairfield vs St. Peter's,142.5,-1.6,4,6,0.4,u,157,O,-1
+Merrimack vs Quinnipiac,142.5,-6.45,3,7,0.2,U,105,U,1
+Oakland vs Robert Morris,156.5,-5.216667,3,7,0.3,U,162,O,-1
+Wright St vs Cleveland St,158.5,-2.75,3,7,0.3,u,192,O,-1
+IU Indy vs Purdue FW,159.5,-7.716667,5,5,0.3,u,161,O,-1
+Iona  vs Niagara,131.5,2.65,4,6,0.6,o,138,O,1
+Siena vs Marist,133.5,3.266667,5,5,0.7,o,130,U,-1
+Drake vs Northern Iowa,136.5,10.066667,7,3,0.7,O,148,O,1
+Illinois St vs UIC,138.5,6.816667,5,5,0.6,o,139,O,1
+Green Bay vs Milwaukee,145.5,5.65,5,5,0.4,o,147,O,1
+Davidson  vs Dayton,139.5,12.066667,6,4,0.7,U,129,U,1
+EKU vs North Alabama,149.5,4.35,5,5,0.6,o,162,O,1
+Charleston vs Campbell,159.5,-11.266667,3,7,0.3,U,119,U,1
+Belmont vs Murray St,167.5,-1,7,3,0.5,u,157,U,1
+San Francisco vs San Diego,145.5,2.433333,6,4,0.7,o,171,O,1
+Seton Hall vs Butler,139.5,4.6,5,5,0.6,o,119,U,-1
+Towson vs Monmouth,136.5,7.65,6,4,0.6,U,143,O,-1
+Oregon St vs Seattle,136.5,-0.633333,4,6,0.6,u,110,U,1
+SE Louisiana vs East TAMU,135.5,2.033333,5,5,0.6,o,123,U,-1
+Louisiana vs Old Dominion,136.5,9.116667,6,4,0.6,U,155,O,-1
+Colgate vs Boston U,143.5,-1.783333,7,3,0.5,u,143,U,1
+Syracuse vs Duke,142.5,-2.2,3,7,0.4,u,165,O,-1
+Wagner vs LIU,136.5,-8.55,3,7,0.3,U,148,O,-1
+Howard vs Delaware St,131.5,1.833333,4,6,0.7,o,150,O,1
+Morgan St vs NC Central,154.5,-6.383333,7,3,0.4,u,156,O,-1
+Miss Valley St vs Alabama St,140.5,-0.7,4,6,0.4,u,147,O,-1
+Bethune-Cookman vs Jackson St,148.5,-6.283333,4,6,0.3,u,177,O,-1
+Grambling vs Prarie View AM,151.5,-5.583333,5,5,0.5,u,131,U,1
+Norfolk St vs MD Eastern,135.5,4.116667,4,6,0.5,o,136,O,1
+Coppin St vs SC State,143.5,-8.3,5,5,0.3,U,116,U,1
+South Alabama vs Marshall,150.5,3.85,7,3,0.6,O,164,O,1
+Lamar  vs UT Rio Grande,142.5,3.85,6,4,0.4,O,135,U,-1
+New Orleans vs Incarnate Word,156.5,-4.35,5,5,0.4,u,142,U,1
+McNeese vs N'Western,137.5,-4.033333,4,6,0.5,u,139,O,-1
+Abiliene Christ vs Tarleton St,135.5,-6.883333,1,9,0.2,U,127,U,1
+Florida A&M vs Alcorn St,137.5,3.5,4,6,0.6,o,164,O,1
+AR Pine Bluff vs Alabama A&M,143.5,-1.783333,4,6,0.4,u,152,O,-1
+Southern  vs Texas Southern,153.5,-1.833333,7,3,0.5,u,147,U,1
+Drexel vs Stony Brook,132.5,6.6,3,7,0.6,o,141,O,1
+SF Austin vs Texas A&M CC,136.5,3.8,6,3,0.7,o,146,O,1
+Nicholls vs Houston Christian,142.5,-1.283333,5,5,0.4,NP,140,U,0
+Houston vs Iowa St,134.5,3.666667,1,8,0.5,o,137,O,1
+Gardner-Webb vs Charleston So,160.5,-2.083333,6,4,0.4,u,141,U,1
+Boston College vs Florida St,148.5,-5.5,5,5,0.4,u,152,O,-1
+Michigan  vs Purdue,157.5,-11.183333,5,5,0.2,U,171,O,-1
+Villanova vs Xavier,151.5,1,8,2,0.6,o,181,O,1
+N Illinois vs Buffalo,147.5,-0.633333,5,5,0.5,NP,142,U,0
+C Michigan vs E Michigan,143.5,3.166667,4,6,0.4,o,120,U,-1
+UNC vs NC State,158.5,0.15,7,3,0.5,NP,140,U,0
+South Carolina vs Florida,153.5,2.616667,4,6,0.5,o,138,U,-1
+Saint Louis vs Rhode Island,152.5,-4.866667,5,5,0.4,u,157,O,-1
+Miami OH vs Umass,163.5,-3.183333,7,3,0.6,u,163,U,1
+Louisville vs SMU,166.5,-4.35,5,5,0.4,u,180,O,-1
+TCU vs UCF,155.5,-3.083333,6,4,0.4,u,153,U,1
+Kent St vs Bowling Green,151.5,-13.85,1,9,0.1,U,149,U,1
+Ball St vs Ohio,143.5,1.333333,3,7,0.4,o,126,U,-1
+Akron vs W Michigan,158.5,-7.55,5,5,0.4,u,163,O,-1
+George Washington vs VCU,162.5,-13.916667,3,7,0.3,U,164,O,-1
+Virginia Tech vs Miami,150.5,-3.416667,6,4,0.4,u,133,U,1
+UCLA vs Michigan St,139.5,9.516667,8,2,0.9,O,141,O,1
+Fresno St vs Wyoming,148.5,2.783333,6,4,0.5,o,174,O,1
+Wisconsin vs Ohio St,157.5,-3.2,5,5,0.5,u,155,U,1
+SEMO vs UT Martin,140.5,-4.116667,4,6,0.4,u,109,U,1
+Nebraska vs Iowa,139.5,4.8,6,4,0.7,o,109,U,-1
+Georgia vs Kentucky,161.5,-2.8,5,5,0.5,u,164,O,-1
+Baylor vs Kansas St,161.5,-12.366667,3,6,0.2,U,164,O,-1
+Air Force vs New Mexico,148.5,3.866667,6,4,0.6,O,159,O,1
+LSU  vs Texas,151.5,0.683333,5,5,0.6,o,173,O,1
+Nevada vs San Jose St,140.5,6.2,6,4,0.6,O,158,O,1
+Grand Canyon vs San Diego St,138.5,3.566667,5,5,0.4,o,136,U,-1
+Minnesota  vs Oregon,135.5,5.866667,5,5,0.5,o,105,U,-1
+Texas Tech vs Arizona St,154.5,-11.383333,1,9,0.4,U,139,U,1
+Rutgers vs Penn State,148.5,1.85,7,3,0.6,o,157,O,1
+Lafayette vs Holy Cross,137.5,-3,4,6,0.4,u,169,O,-1
+VMI vs Wofford,154.5,4.666667,7,3,0.6,O,158,O,1
+Butler vs Goergetown,145.5,-4.466667,4,6,0.4,u,182,O,-1
+Cleveland St vs Youngstown St,156.5,4.183333,5,5,0.5,o,188,O,1
+ETSU vs Furman,141.5,-1.833333,6,4,0.4,u,147,O,-1
+Creighton vs Uconn,142.5,4.65,8,2,0.9,O,175,O,1
+Arkansas vs Alabama,182.5,-13.716667,5,5,0.2,U,232,O,-1
+Northern Iowa vs Indiana St,136.5,6.8,6,4,0.7,o,141,O,1
+Bradley vs Valparaiso,142.5,-0.016667,5,5,0.5,NP,151,O,0
+American vs Bucknell,139.5,-0.516667,5,5,0.3,u,132,U,1
+Saint Josephs vs St Bonnies,146.5,-5.1,3,7,0.5,u,136,U,1
+Loyola Chicago vs Fordham,138.5,2.283333,4,6,0.6,o,121,U,-1
+La Salle vs Duquesne,145.5,-3.183333,2,8,0.3,U,123,U,1
+Dayton vs George Mason,137.5,4.616667,5,5,0.5,o,149,O,1
+Richmond vs Davidson,141.5,7,4,6,0.7,o,128,U,-1
+Wichita St vs East carolina,145.5,5.85,6,4,0.7,o,181,O,1
+UAB vs Temple,146.5,-6.35,2,8,0.3,U,147,O,-1
+Clemson vs Wake Forest,138.5,0.666667,4,6,0.4,NP,162,O,0
+Army vs Loyola MD,146.5,-6.966667,5,5,0.4,NP,164,O,0
+Lehigh vs Navy,139.5,5.683333,9,1,0.6,O,121,U,-1
+Purdue FW vs N Kentucky,151.5,-2.433333,6,4,0.4,u,158,O,-1
+UNC Greensboro vs W Carolina,155.5,-3.6,6,4,0.6,u,168,O,-1
+JMU vs Costal,141.5,-7.833333,4,6,0.2,u,132,U,1
+Ole Miss vs Texas A&M,154.5,5.85,6,4,0.5,O,157,O,1
+Oklahoma  vs Tennessee,149.5,5.883333,4,6,0.5,o,155,O,1
+W Georgia vs E Kentucky,156.5,-1.116667,6,4,0.4,u,161,O,-1
+Jacksonville vs FGCU,137.5,6,4,6,0.6,o,170,O,1
+Queens vs N Alabama,155.5,1.716667,6,4,0.4,o,163,O,1
+Western KY vs Delaware,141.5,0.2,4,6,0.5,NP,175,O,0
+S Illinois vs Drake,149.5,0.016667,7,3,0.5,NP,127,U,0
+Troy vs UL Monroe,153.5,-3.8,3,6,0.4,u,153,U,1
+Lipscomb vs Bellarmine,158.5,2.516667,7,3,0.7,o,147,U,-1
+MTSU vs Sam Houston,152.5,2.05,7,3,0.5,o,148,U,-1
+Jax St vs LA Tech,131.5,9.6,5,5,1,U,148,O,-1
+NC Central  vs SC State,140.5,-11.533333,4,6,0.3,U,157,O,-1
+UIC vs Evansville,138.5,2.216667,4,6,0.6,o,130,U,-1
+FAU vs UTSA,157.5,-0.05,6,4,0.3,NP,112,U,0
+Charlotte vs Tulsa,150.5,-1.583333,5,5,0.5,u,153,O,-1
+Maryland vs Northwestern,143.5,-5.9,4,6,0.5,u,152,O,-1
+DePaul vs Seton Hall,131.5,3.016667,3,7,0.7,o,126,U,-1
+Oral Roberts vs Omaha,150.5,10.683333,6,4,0.7,U,151,O,-1
+N Dakota St vs S Dakota St,147.5,1.066667,4,6,0.6,NP,140,U,0
+Kennesaw St vs Missouri St,153.5,-7.25,6,4,0.3,u,178,O,-1
+Utah vs West Virginia,131.5,-4.066667,1,9,0.5,u,117,U,1
+BYU  vs Arizona,165.5,-4.1,6,4,0.4,u,143,U,1
+Kansas vs Oklahoma St,156.5,-5.683333,4,6,0.5,u,150,U,1
+Virginia vs Georgia Tech,146.5,0,4,6,0.5,NP,162,O,0
+St Johns vs Marquette,157.5,-9.216667,5,5,0.2,U,146,U,1
+Vanderbilt vs Missouri,153.5,0.466667,4,6,0.5,NP,161,O,0
+Murray St vs Illinois St,156.5,-5.4,5,5,0.4,u,139,U,1
+Saint Marys vs Seattle U,136.5,-0.633333,3,7,0.5,u,142,O,-1
+Aurburn vs Mississippi St,154.5,5.183333,4,6,0.7,o,176,O,1
+Pacific vs Washington St,144.5,1.016667,4,6,0.4,NP,157,O,0
+Illinois vs USC,151.5,-4.433333,6,4,0.5,u,166,O,-1
+Pepperdine vs Portland,150.5,-1.766667,7,3,0.5,u,182,O,-1
+Boise St vs Utah St,152.5,6.916667,8,2,0.7,O,131,U,-1
+Gonzaga vs San Fran,149.5,5.233333,6,4,0.6,O,139,U,-1
+Colorado St vs UNLV,148.5,-0.083333,7,3,0.6,NP,177,O,0
+Vermont vs UMBC,141.5,-0.033333,7,3,0.4,NP,137,U,0
+New Hampshire vs UMass Lowell,150.5,-1.533333,6,4,0.4,u,132,U,1
+Binghampton vs Bryant,136.5,7.866667,7,3,0.8,O,146,O,1
+FIU vs Liberty,151.5,-4.866667,6,4,0.3,u,179,O,-1
+SC Upstate vs Winthrop,155.5,-1.366667,7,3,0.4,NP,132,U,0
+Marshall vs App State,143.5,1.533333,6,4,0.6,o,187,O,1
+Memphis vs USF,160.5,-6,6,4,0.3,u,153,U,1
+Alabama St vs Bethune-Cookman,147.5,-7.166667,5,5,0.2,u,153,O,-1
+UNC Ashville vs High Point,151.5,-4.483333,6,4,0.5,u,122,U,1
+Longwood vs Presbyterian,140.5,4.183333,6,4,0.6,O,137,U,-1
+Gardner-Webb vs Radford,162.5,-1.916667,6,4,0.4,u,152,U,1
+IU Indy vs Wright State,162.5,-4.266667,6,4,0.3,u,158,U,1
+Wagner vs Mercyhurst,133.5,7.75,6,4,0.6,U,163,O,-1
+Stonehill vs New Haven,121.5,4.316667,3,7,0.5,o,115,U,-1
+LIU vs St. Francis,147.5,-8.25,5,5,0.5,u,180,O,-1
+Le Moyne vs Central Conn,145.5,-3.4,5,5,0.4,u,155,O,-1
+FDU vs Chicago St,132.5,-1.6,4,6,0.3,u,119,U,1
+UAlbany vs NJIT,143.5,-1.45,4,6,0.5,u,144,O,-1
+Monmouth vs UNCW,143.5,1.266667,6,4,0.5,o,148,O,1
+Drexel vs Northeastern,144.5,5.5,5,5,0.5,o,131,U,-1
+William & Mary vs Campbell,168.5,-11.8,3,7,0.2,U,167,U,1
+Charleston vs NCA&T,147.5,-8.283333,3,7,0.2,U,135,U,1
+Samford vs Citadel,141.5,-1.033333,4,6,0.5,u,153,O,-1
+Chattanooga vs Mercer,152.5,-8.716667,3,7,0.4,U,184,O,-1
+Austin Peay vs North Florida,163.5,-1.766667,7,3,0.3,u,153,U,1
+Kansas City vs North Dakota,149.5,-1.233333,5,5,0.4,NP,155,O,0
+Hampton vs Hofstra,134.5,-2.35,2,8,0.4,u,122,U,1
+Texas St vs South Alabama,137.5,13.583333,6,4,0.8,U,172,O,-1
+Arkansas St vs Louisiana,144.5,0.533333,5,5,0.5,NP,141,U,0
+Georgia Southern vs Georgia St,153.5,-8.616667,4,6,0.2,U,130,U,1
+Central Arkansas vs Stetson,149.5,0.466667,5,5,0.5,NP,164,O,0
+UT Martin vs Little Rock,133.5,0.316667,4,6,0.5,NP,132,U,0
+Cal Baptist vs Utah Valley,141.5,-6.716667,4,6,0.2,u,121,U,1
+Utah Tech vs UT Arlington,139.5,1.45,6,4,0.6,o,113,U,-1
+Southern Utah vs Tarleton St,143.5,-10.616667,3,7,0.3,U,152,O,-1
+Texas Southern vs Arkansas-Pine Bluff,151.5,-6.133333,4,6,0.4,U,147,U,1
+Prarie View A&M vs Miss Valley St,153.5,1.933333,7,3,0.5,o,134,U,-1
+Southern Indiana vs Western Illinois,138.5,2.95,4,6,0.6,o,147,O,1
+SIUE vs Tennessee Tech,134.5,9.8,5,5,0.6,U,114,U,1
+Lindenwood vs Tennessee St,162.5,-9.866667,6,4,0.2,U,169,O,-1
+Morehead St vs Eastern Illinois,137.5,7.566667,5,5,0.7,U,143,O,-1
+Tulane vs North Texas,136.5,3.816667,4,6,0.6,o,148,O,1
+Cal St Northridge vs UCSB,157.5,2.15,6,4,0.6,o,168,O,1
+South Dakota vs Denver,160.5,-11.116667,4,6,0.2,U,160,U,1
+Montana St vs Weber St,148.5,1.716667,4,6,0.6,o,161,O,1
+Montana vs Idaho St,149.5,2.25,7,3,0.7,o,142,U,-1
+Idaho vs Portland St,142.5,2.483333,4,6,0.5,o,144,O,1
+Cal St Bakersfield vs UC Riverside,150.5,2.966667,4,6,0.5,o,158,O,1
+UC Davis vs Cal St Fullerton,156.5,-12.75,2,8,0.2,U,185,O,-1
+UC Irvine vs Long Beach St,144.5,4.45,5,5,0.6,o,127,U,-1
+Eastern Washington vs Sac St,161.5,-3.416667,5,5,0.4,u,196,O,-1
+Cal Poly vs Hawaii,161.5,-3.983333,6,4,0.5,u,161,U,1
+Akron vs Ball State,146.5,-6.35,2,8,0.3,U,143,U,1
+VCU vs Saint Louis,164.5,-10.283333,5,5,0.3,U,163,U,1
+Saint Peters vs Iona,140.5,7.55,7,3,0.7,O,136,U,-1
+Sacred Heart vs Fairfield,159.5,-9.733333,5,5,0.3,U,146,U,1
+Princeton vs Brown,130.5,9.383333,5,5,0.6,U,151,O,-1
+Milwaukee vs Detroit Mercy,152.5,-1.75,4,6,0.3,u,177,O,-1
+Green Bay vs Oakland,153.5,-3.316667,5,5,0.4,u,141,U,1
+Niagara vs Mount St Marys,128.5,2.966667,4,6,0.5,o,139,O,1
+Canisius vs Rider,131.5,4.05,3,7,0.7,o,138,O,1
+Marist vs Manhattan,142.5,-7.2,3,7,0.3,U,154,O,-1
+Indiana vs Purdue,149.5,-2.75,6,4,0.5,u,157,O,-1
+Siena vs Merrimack,132.5,1.583333,4,6,0.7,o,151,O,1
+Bowling Green vs Miami OH,153.5,-5.133333,2,8,0.3,U,168,O,-1
+Florida vs Ole Miss,150.5,8.2,7,3,0.7,O,169,O,1
+Creighton vs St. John's,155.5,-8.166667,5,5,0.2,U,133,U,1
+NC Central vs Howard,143.5,-2.866667,5,5,0.3,u,167,O,-1
+Loyola Chicago vs Saint Joes,141.5,-5.133333,2,8,0.4,u,136,U,1
+ECU vs Charlotte,145.5,6.683333,7,3,0.8,O,124,U,-1
+Rutgers vs Minnesota,133.5,8.733333,6,4,0.6,O,141,O,1
+Wake Forest vs Virginia Tech,149.5,1.633333,6,4,0.6,o,145,U,-1
+Florida State vs Clemson,144.5,1.066667,6,4,0.5,o,135,U,-1
+Cincinnati vs Kansas,139.5,-1.133333,3,7,0.4,u,152,O,-1
+UNC vs Syracuse,154.5,-4.283333,5,5,0.5,u,141,U,1
+Binghampton vs UMass Lowell,146.5,1.266667,7,3,0.4,o,171,O,1
+UAlbany vs UMBC,144.5,-2.85,6,4,0.3,u,128,U,1
+W Carolina vs WMI,154.5,1.05,7,3,0.7,o,143,U,-1
+Chattanooga vs Citadel,142.5,5.516667,5,5,0.6,o,165,O,1
+Texas St vs Louisiana,134.5,11.216667,5,5,0.8,o,121,U,-1
+Marshall vs Coastal Carolina,153.5,0.666667,8,2,0.6,NP,154,O,0
+GA Southern vs App State,146.5,-5.6,4,6,0.3,u,163,O,-1
+Miss St vs South Carolina,151.5,4.533333,5,5,0.7,o,186,O,1
+Xavier vs Butler,159.5,-9.75,7,3,0.3,U,155,U,1
+Navy vs Army,138.5,-0.516667,6,4,0.4,u,144,O,-1
+Penn State vs Nebraska,148.5,-5.35,5,5,0.4,u,151,O,-1
+Miami vs Virginia,145.5,-6.9,3,7,0.3,U,169,O,-1
+Tennessee vs Vanderbilt,151.5,-0.316667,4,6,0.4,NP,134,U,0
+Duquesne vs Dayton,148.5,-0.283333,4,6,0.5,NP,144,U,0
+Davidson vs Fordham,131.5,6.316667,3,7,0.5,o,122,U,-1
+Notre Dame vs Pitt,138.5,5.733333,6,4,0.7,o,141,O,1
+Loyola MD vs Colgate,150.5,-7.233333,6,4,0.3,u,199,O,-1
+Dartmouth vs Columbia,150.5,-6.266667,5,5,0.4,u,127,U,1
+Kansas City vs North Dakota St,147.5,2.166667,6,4,0.7,o,154,O,1
+C Conn vs Chicago St,138.5,0.783333,5,5,0.6,o,121,U,-1
+Harvard vs Cornell,154.5,-12.166667,1,9,0.3,U,127,U,1
+Penn vs Yale,150.5,-6.4,4,6,0.3,u,144,U,1
+Wagner vs Saint Francis,152.5,-2.033333,7,3,0.4,u,121,U,1
+LIU vs Mercyhurst,137.5,-2.483333,5,5,0.5,u,174,O,-1
+Le Moyne vs Stonehill,138.5,-2.7,4,6,0.4,u,145,O,-1
+Hofstra vs Northeastern,145.5,-8.033333,1,9,0.2,U,150,O,-1
+Samford vs Mercer,154.5,-12.383333,4,6,0.2,U,175,O,-1
+C Arkansas vs FGCU,151.5,4.6,6,4,0.6,O,146,U,-1
+SIUE vs Tennessee St,143.5,2,4,6,0.6,o,133,U,-1
+Delaware vs MTSU,136.5,16.35,8,2,0.9,O,144,O,1
+Georgia Tech vs Louisville,165.5,-0.05,7,3,0.5,u,157,U,1
+Kansas St vs Texas Tech,157.5,-13.983333,3,6,0.2,U,172,O,-1
+Rhode Island vs La Salle,136.5,2.616667,3,7,0.6,o,105,U,-1
+Arizona vs Houston,141.5,-0.25,2,8,0.5,NP,139,U,0
+Valparaiso vs UIC,138.5,5.533333,5,5,0.7,o,138,U,-1
+Washington vs Maryland,144.5,-5.4,4,6,0.4,u,124,U,1
+UNLV vs Air Force,151.5,7.583333,10,0,0.8,O,157,O,1
+North Dakota vs S Dakota St,151.5,-4.683333,3,7,0.3,U,174,O,-1
+Ohio vs N Illinois,150.5,-2.116667,4,6,0.3,u,140,U,1
+Arkansas St vs UL Monroe,164.5,-7.45,5,5,0.4,u,196,O,-1
+Old Dominion vs Southern Miss,147.5,1.333333,5,5,0.6,o,167,O,1
+West Georgia vs Queens,161.5,-1.616667,7,3,0.5,u,175,O,-1
+Utah Valley vs UT Arlington,138.5,-2.916667,3,7,0.5,u,120,U,1
+Missouri ST  vs FIU,155.5,-7.766667,7,3,0.2,u,137,U,1
+OK ST  vs Colorado,162.5,-8.766667,3,7,0.2,U,152,U,1
+JMU vs Georgia St,143.5,-8.233333,3,7,0.2,U,145,O,-1
+Texas vs Georgia,163.5,-5.033333,6,4,0.4,u,171,O,-1
+North Florida vs Stetson,162.5,-5.35,5,5,0.5,u,147,U,1
+Jax State vs Sam Houston,147.5,-1.016667,4,6,0.6,u,160,O,-1
+Missouri vs Arkansas,160.5,-0.216667,6,4,0.6,U,180,O,-1
+Evansville vs Murray St,153.5,-7.083333,5,5,0.3,u,161,O,-1
+SC State vs Norfolk St,144.5,-7.016667,4,6,0.3,u,161,O,-1
+Arizona State vs Baylor,157.5,-3.65,2,8,0.4,u,141,U,1
+Oregon  vs USC,147.5,3.8,7,3,0.8,O,141,U,-1
+Winthrop vs High Point,164.5,-8.583333,5,5,0.3,U,176,O,-1
+Longwood vs Charleston Southern,153.5,-2.483333,6,4,0.2,u,213,O,-1
+San Jose State vs Boise State,146.5,10.783333,8,2,0.8,O,153,O,1
+Boston College vs SMU,151.5,1.933333,7,3,0.7,o,164,O,1
+Maine  vs New Hampshire,134.5,9.916667,7,3,0.8,O,119,U,-1
+Monmouth vs Charleston,150.5,-10.083333,4,6,0.2,U,137,U,1
+Hampton vs Stoney Brook,135.5,-0.366667,4,6,0.5,NP,151,O,0
+UNC Wilmington vs Campbell,150.5,-2.85,3,7,0.3,u,141,U,1
+ETSU vs UNC Greensboro,148.5,2.333333,8,2,0.5,o,162,O,1
+Troy vs South Alabama,142.5,7.25,5,5,0.7,o,119,U,-1
+SE Missouri vs Little Rock,143.5,-5.733333,4,6,0.4,u,135,U,1
+Lindenwood vs Tenn Tech,153.5,-9.4,6,4,0.3,U,129,U,1
+Southern Utah  vs Abilene Christian,145.5,-8.233333,4,6,0.4,u,170,O,-1
+Western Kentucky vs Liberty,146.5,2.166667,6,4,0.6,o,167,O,1
+Radford vs UNC Asheville,149.5,-1.2,6,4,0.7,U,147,U,1
+La Salle vs Davidson,134.5,-0.683333,2,8,0.4,NP,135,O,0
+Tulane vs South Florida,155.5,-13.016667,2,8,0.1,U,152,U,1
+North Texas  vs UAB,141.5,-1.066667,5,5,0.6,NP,120,U,0
+Rutgers vs Maryland,141.5,-0.666667,6,4,0.5,u,134,U,1
+UIC vs Indiana St,143.5,-1.066667,5,5,0.5,u,142,U,1
+Quinnipiac vs Canisius,138.5,-8.666667,3,7,0.1,U,130,U,1
+Purdue vs Ohio St,150.5,-5.016667,5,5,0.4,u,156,O,-1
+Murray St vs Bradley,158.5,-11.433333,5,5,0.2,U,165,O,-1
+Rice  vs Temple,141.5,3.7,5,5,0.6,o,154,O,1
+Memphis vs East Carloina,150.5,3.266667,7,3,0.6,O,152,O,1
+Charlotte vs FAU,147.5,-2.05,6,4,0.5,u,153,O,-1
+Rider vs Siena,137.5,-3.216667,3,7,0.3,U,137,U,1
+Mount St Marys vs Fairfield,144.5,-4.716667,4,6,0.5,u,116,U,1
+Merrimack vs Niagara,126.5,7.3,7,3,0.9,O,139,O,1
+Saint Peters vs Marist,133.5,3.5,4,6,0.6,o,119,U,-1
+Iona vs Manhattan,150.5,-11.233333,4,6,0.1,U,134,U,1
+Northern Iowa vs Drake,139.5,5.616667,7,3,0.8,O,128,U,-1
+Michigan St vs Indiana,144.5,0.883333,6,4,0.4,o,141,U,-1
+S Illinois vs Evansville,138.5,1.916667,5,5,0.5,o,148,O,1
+DePaul vs Marquette,142.5,1.75,4,5,0.6,o,113,U,-1
+Belmont vs Illinois St,150.5,0,6,4,0.5,NP,155,O,0
+Charleston vs UNC Wilmington,144.5,-7.15,3,7,0.3,U,155,O,-1
+Witchita St vs UTSA,149.5,1.1,7,3,0.6,NP,151,O,0
+Norfolk St vs Morgan St,155.5,-7.8,6,4,0.3,u,174,O,-1
+Duke vs NC State,148.5,0.016667,4,6,0.6,NP,157,O,0
+IU Indy vs Cleveland St,170.5,-3.516667,6,4,0.3,u,194,O,-1
+SC State vs Delaware St,137.5,6.166667,6,4,0.5,O,120,U,-1
+NC Central vs MD Eastern,133.5,6.183333,5,5,0.6,o,150,O,1
+Coppin St vs Howard,137.5,-5.083333,5,5,0.5,u,160,O,-1
+SF Austin vs Incarnate Word,145.5,-3.15,4,6,0.5,u,144,U,1
+N'western State vs UT Rio Grande Valley,137.5,-5.616667,2,7,0.3,U,136,U,1
+McNeese vs Nicholls,144.5,-5.066667,4,5,0.3,u,140,U,1
+SE Louisiana vs New Orleans,143.5,-5.516667,4,6,0.3,u,160,O,-1
+E Texas A&M vs Texas A&M CC,136.5,0.116667,5,5,0.6,NP,155,O,0
+Montana St vs Nothern Arizona,142.5,6.033333,6,4,0.8,o,141,U,-1
+Montana vs Northern Colorado,154.5,-3.266667,5,5,0.3,u,142,U,1
+Lamar vs Houston Christ,131.5,0.866667,3,7,0.7,NP,128,U,0
+Iowa St vs Arizona,147.5,-5.5,3,7,0.3,U,130,U,1
+Idaho vs Eastern Washington,152.5,-1.133333,3,7,0.4,u,166,O,-1
+Weber St vs Portland St,145.5,1.683333,6,4,0.5,o,144,U,-1
+Idaho St vs Sac St,159.5,0.816667,6,4,0.5,o,148,U,-1
+Tennessee vs South Carolina,143.5,3.666667,2,8,0.4,o,137,U,-1
+Georgia St vs Louisiana,132.5,7.766667,5,5,0.8,U,159,O,-1
+UMass Lowell vs Maine,140.5,-1.916667,4,6,0.4,u,123,U,1
+UMBC vs NJIT,141.5,-6.083333,3,7,0.4,U,143,O,-1
+Bryant vs New Hampshire,135.5,2.95,5,5,0.5,o,171,O,1
+Alabama vs Georgia,179.5,-11.316667,6,4,0.1,U,186,O,-1
+Eastern Michigan vs Buffalo,144.5,1.533333,4,6,0.4,o,139,U,-1
+Towson vs Stony Brook,134.5,0.416667,4,6,0.5,NP,126,U,0
+Wake Forest vs Virginia,148.5,0.25,4,6,0.5,NP,145,U,0
+Georgetown vs St Johns,148.5,-2.833333,3,7,0.3,u,141,U,1
+TCU vs Texas Tech,148.5,1.866667,5,5,0.5,o,138,U,-1
+Clemson vs UNC,142.5,2.933333,5,5,0.5,o,130,U,-1
+Toledo vs Miami OH,162.5,-7.283333,4,6,0.5,U,146,U,1
+Holy Cross vs Lafayette,141.5,6.416667,5,5,0.5,o,159,O,1
+Army  vs Bucknell,145.5,2.733333,7,3,0.6,o,120,U,-1
+George Mason vs VCU,147.5,-1.533333,5,5,0.4,u,135,U,1
+Dayton vs Richmond,146.5,-3.35,3,7,0.3,U,125,U,1
+Oklahoma St vs UCF,168.5,-11.833333,6,4,0.2,U,215,O,-1
+Seton Hall vs Xavier,144.5,5.433333,6,4,0.6,O,145,O,1
+Ohio  vs Umass,156.5,-9.283333,4,6,0.3,U,176,O,-1
+Ball State vs Western Michigan,137.5,3.566667,4,6,0.6,o,145,O,1
+Akron vs Central Michigan,160.5,-4.133333,5,5,0.5,u,141,U,1
+UAlbany vs Vermont,139.5,-1.133333,5,5,0.4,u,125,U,1
+UNC Wilmington vs Elon,146.5,-3.716667,4,6,0.5,u,133,U,1
+North Carolina A&T vs Campbell,156.5,-9.316667,4,6,0.3,U,162,O,-1
+Hampton vs William & Mary,154.5,-0.766667,4,6,0.6,u,179,O,-1
+Drexel vs Hofstra,133.5,0.116667,3,7,0.4,NP,113,U,0
+Monmouth vs Northeastern,149.5,-3.516667,4,6,0.4,u,172,O,-1
+Missouri vs Oklahoma,152.5,4.966667,6,4,0.6,O,144,U,-1
+Kentucky vs Texas A&M,158.5,-1.883333,5,5,0.4,u,181,O,-1
+Miss St vs Florida,160.5,8.433333,6,4,0.7,U,182,O,-1
+Purdue FW vs Green Bay,146.5,6.283333,6,4,0.6,O,120,U,-1
+West Virginia vs Kansas St,142.5,2.066667,5,5,0.6,o,128,U,-1
+Arkansas Pine Bluff vs Jackson St,152.5,-4.516667,3,7,0.2,U,159,O,-1
+Southern vs Alabama St,153.5,-0.033333,7,3,0.4,NP,135,U,0
+Kent State vs Northern Illinois,148.5,0.25,2,8,0.4,NP,178,O,0
+UL Monroe vs Old Dominion,158.5,1.416667,6,4,0.4,o,167,O,1
+Grambling vs Alabama A&M,138.5,7.2,6,4,0.6,U,140,O,-1
+Oregon vs Illinois,146.5,1.116667,5,5,0.6,NP,134,U,0
+Kansas vs Arizona St,151.5,-7.133333,2,8,0.3,U,130,U,1
+BYU vs Cinncinnati,152.5,-0.716667,7,3,0.4,u,158,O,-1
+Syracuse vs Louisville,158.5,-0.616667,5,5,0.3,NP,139,U,0
+Vanderbilt vs Ole Miss,154.5,7.033333,8,2,0.8,O,175,O,1
+Miss Valley St vs Alcorn St,138.5,2.683333,4,6,0.7,o,131,U,-1
+San Jose St vs Fresno St,148.5,7.933333,8,2,0.8,O,150,O,1
+Colorado vs Utah,149.5,-7.75,2,8,0.3,U,170,O,-1
+San Diego St vs Boise St,144.5,-0.516667,5,5,0.5,NP,163,O,0
+Boston College vs Virginia Tech,142.5,6.866667,6,4,0.6,O,135,U,-1
+Grand Canyon vs Air Force,141.5,8.333333,5,5,0.7,U,146,O,-1
+Nevada vs Wyoming,143.5,-0.95,5,5,0.5,NP,156,O,0
+LSU  vs Auburn,155.5,7.4,6,4,0.7,U,162,O,-1
+Nebraska vs UCLA,143.5,-3.25,5,5,0.4,u,124,U,1
+Utah St vs UNLV,155.5,-1.383333,7,3,0.5,u,157,O,-1
+Jacksonville vs Bellarmine,145.5,11.4,5,5,0.7,o,161,O,1
+N Alabama vs FGCU,141.5,2.583333,4,6,0.5,o,127,U,-1
+Stetson vs E Kentucky,156.5,0.7,7,3,0.5,NP,168,O,0
+Louisiana vs JMU,134.5,4.05,3,7,0.7,o,159,O,1
+Creighton vs Butler,154.5,-3.116667,5,5,0.5,u,135,U,1
+Fordham vs La Salle,131.5,0.5,4,6,0.5,NP,171,O,0
+Minnesota vs Indiana,136.5,3.9,4,6,0.7,o,124,U,-1
+Texas vs Arkansas,164.5,6.433333,7,3,0.6,O,190,O,1
+Miami vs SMU,160.5,-5.05,5,5,0.4,u,146,U,1
+E Illinois vs SIUe,126.5,6.633333,4,6,0.8,o,148,O,1
+Stonehill vs Le Moyne,135.5,2.316667,5,5,0.5,o,152,O,1
+FDU vs Mercyhurst,132.5,11.066667,6,4,0.7,o,131,U,-1
+Wagner vs C Conn,138.5,-2.216667,5,5,0.5,u,130,U,1
+Chicago St vs LIU,137.5,4.033333,4,6,0.5,o,154,O,1
+N Kentucky vs Oakland,159.5,-1.733333,5,5,0.5,u,169,O,-1
+Milwaukee vs Detroit Mercy,151.5,3.15,5,5,7.4,o,147,U,-1
+Youngstown vs Robert Morris,141.5,6.983333,4,6,0.8,o,121,U,-1
+Cleveland St vs Wright St,161.5,6.616667,6,4,0.5,O,151,U,-1
+St Bonnies vs George Washington,157.5,-6.1,4,6,0.4,u,173,O,-1
+Duquesne vs Rhode Island,142.5,-5.316667,4,6,0.5,u,116,U,1
+Saint Joseph's vs Davidson,137.5,-7.116667,2,8,0.1,U,137,U,1
+UAB vs Charlotte,144.5,-4.35,5,5,0.5,u,154,O,-1
+Marquette vs Providence,161.5,-10.4,5,5,0.3,U,134,U,1
+California vs Georgia Tech,155.5,-4.416667,4,6,0.5,u,141,U,1
+Gardner-Webb vs SC Upstate,146.5,-3.55,4,6,0.4,u,129,U,1
+N Florida vs W Georgia,158.5,-11.916667,3,7,0.2,U,178,O,-1
+Ohio St vs Penn St,152.5,-8.666667,4,6,0.4,u,156,O,-1
+Loyola Chicago vs Saint Louis,156.5,-10.283333,3,7,0.3,U,144,U,1
+Kansas City vs Oral Roberts,146.5,9.916667,7,3,0.8,O,146,U,-1
+Rice vs North Texas,139.5,6.866667,7,3,0.7,o,120,U,-1
+Maryland  vs Wisconsin,154.5,-9.066667,5,5,0.5,u,123,U,1
+Villanova vs DePaul,135.5,6.4,4,6,0.8,o,133,U,-1
+Purdue vs Northwestern,146.5,0.083333,6,4,0.6,NP,136,U,0
+ODU vs Georgia Southern,158.5,5.15,8,2,0.6,O,172,O,1
+Baylor vs Houston,141.5,8.916667,5,5,0.6,o,141,U,-1
+Florida St vs Pittsburgh,145.5,-1.3,6,4,0.4,u,149,O,-1
+Stanford vs Notre Dame,145.5,4.433333,7,3,0.5,O,164,O,1
+Little Rock vs Lindenwood,148.5,-3.983333,5,5,0.4,u,134,U,1
+Colorado St vs New Mexico,150.5,1.316667,7,3,0.6,o,156,O,1
+USC vs Washington,150.5,-6.066667,5,5,0.4,u,163,O,-1
+Drake vs Southern IL,135.5,-1.916667,3,7,0.4,u,130,U,1
+SC State vs NC Central,145.5,5.133333,5,5,0.7,o,144,U,-1
+JMU vs Southern Miss,142.5,5.916667,5,5,0.6,o,166,O,1
+Sacred Heart vs Iona,147.5,-6.85,4,6,0.2,u,171,O,-1
+Oral Roberts vs North Dakota St,145.5,5.333333,4,6,0.7,o,141,U,-1
+Holy Cross vs Lehigh,141.5,4.55,5,5,0.5,o,135,U,-1
+Loyola MD vs Colgate,151.5,-0.5,6,4,0.6,U,167,O,-1
+American vs Boston U,140.5,-1.75,2,8,0.4,u,148,O,-1
+Bucknell vs Navy,133.5,6.916667,5,5,0.6,o,143,O,1
+E Illinois vs UT Martin,121.5,5.883333,4,6,0.7,o,129,O,1
+Indiana St vs Valparasio,135.5,10.716667,6,4,0.9,O,125,U,-1
+Howard vs Norfolk St,146.5,29.5,6,4,0.6,O,160,O,1
+Tulane  vs Temple,144.5,-1.25,5,5,0.7,NP,149,O,0
+Tulsa vs E Carolina,155.5,-4.966667,6,4,0.4,u,159,O,-1
+Delaware St vs MD Eastern,125.5,9.633333,4,6,0.8,o,113,U,-1
+MTSU vs FIU,154.5,-3.333333,7,3,0.4,u,140,U,1
+LA Tech vs Liberty,138.5,53.283333,6,4,0.8,O,147,O,1
+Sam Houston vs Delaware,147.5,7.483333,8,2,0.7,O,163,O,1
+Bethune Cookman vs Florida A&M,146.5,3.033333,7,3,0.7,o,158,O,1
+Michigan vs Iowa,145.5,-4.4,2,8,0.3,U,139,U,1
+Rutgers vs Michigan St,140.5,2.45,6,4,0.7,o,178,O,1
+Miss Valley St vs Jackson St,144.5,1.5,3,7,0.5,o,162,O,1
+Grambling vs Alabama St,142.5,3.483333,6,4,0.6,O,128,U,-1
+Prarie View A&M vs Texas Southern,155.5,-12.9,2,8,0.1,U,129,U,1
+Coppin St vs Morgan St,151.5,-7.416667,7,3,0.4,u,135,U,1
+UT Arlington vs Tarleton St,136.5,0.233333,5,5,0.5,NP,125,U,0
+W Kentucky vs Missouri St,151.5,7.616667,9,1,0.7,O,161,O,1
+GA Southern vs Arkansas St,168.5,-7.8,6,4,0.4,u,157,U,1
+Manhattan  vs Fairfield,150.5,-8.5,4,6,0.3,U,131,U,1
+Southern vs Alabama A&M,149.5,2.083333,6,4,0.6,o,173,O,1
+Utah Valley vs Southern Utah,151.5,-6.95,7,3,0.3,u,180,O,-1
+Pepperdine vs Portland,152.5,5.416667,7,3,0.7,o,145,U,-1
+South Florida vs Memphis,160.5,-10.433333,2,8,0.2,U,185,O,-1
+AR Pine Bluff vs Alcorn St,148.5,-0.366667,5,5,0.5,u,131,U,1
+Kennesaw St vs UTEP,149.5,-2.083333,4,6,0.4,u,149,U,1
+Jax St vs New Mexico St,142.5,7.45,9,1,0.8,O,148,O,1
+South Dakota St vs St Thomas MN,149.5,3.716667,4,6,0.5,o,147,U,-1
+Lindenwood vs SEMO,149.5,-8.333333,3,7,0.4,U,134,U,1
+Evansville vs Northern Iowa,125.5,19.416667,7,3,0.9,O,127,O,1
+Cal St Northridge vs Cal St Bakersfield,164.5,-7.05,7,3,0.3,u,170,O,-1
+UC Davis vs Long Beach St,150.5,-1.75,5,5,0.5,u,146,U,1
+Cal Poly vs UC Irvine,155.5,-7.116667,2,7,0.3,U,192,O,-1
+UC San Diego vs Cal State Fullerton,156.5,-1.95,5,5,0.4,u,146,U,1
+Abilene Christ vs Cal Baptist,135.5,4.733333,5,5,0.5,o,135,U,-1
+San Diego vs Loyola Marymount,145.5,0.783333,5,5,0.4,NP,128,U,0
+UC Riverside vs Hawaii,148.5,2.566667,7,3,0.6,o,167,O,1
+Gardner Webb vs High Point,158.5,-6.533333,4,5,0.3,u,140,U,1
+Bellarmine vs C Arkansas,156.5,4.7,5,5,0.6,o,159,O,1
+Drake vs Belmont,153.5,-5.95,5,5,0.5,u,179,O,-1
+Northeastern vs North Carolina A&T,153.5,3.733333,6,4,0.5,O,160,O,1
+Charleston Southern vs Winthrop,162.5,1.183333,7,3,0.7,NP,167,O,0
+FGCU vs Lipscomb,149.5,-7.016667,3,7,0.4,U,130,U,1
+UIC vs Murray St,148.5,-1.6,3,7,0.3,u,171,O,-1
+The Citadel vs Chattanooga,145.5,10.933333,8,2,0.8,O,173,O,1
+Stetson vs Austin Peay,150.5,11.683333,6,4,0.7,o,129,U,-1
+Southern Miss vs Texas St,138.5,7.633333,5,5,0.5,o,158,O,1
+Sacred Heart vs Merrimack,142.5,-2.016667,5,5,0.4,u,118,U,1
+Longwood vs UNC Asheville,140.5,2.916667,6,4,0.5,o,167,O,1
+N Illinois vs Akron,154.5,-3.516667,3,7,0.4,u,149,U,1
+Bowling Green vs E Michigan,141.5,5.966667,3,7,0.6,o,146,O,1
+Omaha vs South Dakota,150.5,2.183333,3,7,0.6,o,138,U,-1
+Valparasio vs Bradley,134.5,11.116667,5,5,0.7,o,174,O,1
+VCU vs Dayton,148.5,-3.85,3,7,0.3,U,130,U,1
+UPenn vs Brown,142.5,3.533333,4,6,0.7,o,143,O,1
+W Michigan vs Kent State,158.5,-4.4,6,4,0.5,u,164,O,-1
+C Michigan vs Ball State,136.5,-1.183333,4,6,0.5,u,154,O,-1
+Buffalo vs Toledo,154.5,-6.75,3,7,0.2,U,176,O,-1
+Columbia vs Harvard,133.5,-5.266667,3,7,0.3,U,152,O,-1
+VMI vs UNC Greensboro,154.5,6.433333,7,2,0.8,O,154,U,-1
+W Georgia vs Queens,163.5,0,8,2,0.5,u,134,U,1
+UT Martin vs TN St,138.5,-5.683333,3,7,0.3,U,123,U,1
+UCF vs West Virginia,141.5,8.766667,5,5,0.7,o,139,U,-1
+Georgia Southern vs South Alabama,148.5,3.166667,5,5,0.6,o,179,O,1
+Fairfield vs Saint Peters,137.5,-2.5,2,8,0.4,u,129,U,1
+Presbyterian vs Radford,145.5,0.05,3,6,0.5,NP,176,O,0
+St Johns vs Seton Hall,137.5,-5.383333,2,8,0.5,u,137,U,1
+Miami OH vs Ohio,159.5,-9.6,3,7,0.4,U,218,O,-1
+Portland vs Washington St,152.5,-3.766667,5,5,0.4,u,142,U,1
+Denver vs North Dakota,160.5,-2.683333,4,6,0.3,u,150,U,1
+Nothern Iowa vs Illinois St,125.5,10.7,4,6,0.9,o,126,O,1
+UNLV vs San Diego St,152.5,3.583333,8,2,0.7,O,175,O,1
+SEMO vs Morehead St,141.5,-0.283333,4,6,0.5,u,127,U,1
+San Diego vs Seattle U,140.5,4.033333,6,4,0.6,O,114,U,-1
+Houston vs Oklahoma St,150.5,-1.55,5,5,0.5,NP,157,O,0
+Virginia Tech vs Virginia,143.5,6.416667,4,6,0.7,o,148,O,1
+Arkansas vs Missouri,160.5,9.833333,7,3,0.7,O,171,O,1
+Campbell vs Stony Brook,146.5,-3.566667,4,6,0.4,u,185,O,-1
+The Citadel vs E Tennessee St,139.5,14.2,8,2,0.8,O,159,O,1
+Stonehill vs Mercyhurst,129.5,13.483333,8,2,0.7,O,107,U,-1
+UNC Asheville vs High Point,149.5,0.2,5,4,0.4,NP,146,U,0
+Davidson vs St Bonnies,141.5,-0.716667,5,5,0.3,NP,131,U,0
+Butler  vs DePaul,142.5,-2.25,2,7,0.4,u,152,O,-1
+Xavier vs Villanova,152.5,2.266667,6,4,0.6,o,169,O,1
+Notre Dame vs Boston College,142.5,7.85,7,3,0.6,O,146,O,1
+Georgia Tech vs Clemson,144.5,3.516667,4,6,0.6,o,155,O,1
+Louisiana Tech vs Delaware,133.5,15.116667,9,1,0.8,O,119,U,-1
+Uconn vs Marquette,143.5,-1.766667,4,6,0.4,u,128,U,1
+UAlbany vs Umass Lowell,147.5,-11.433333,3,7,0.1,U,152,O,-1
+New Hampshire vs UMBC,137.5,-3.5,2,8,0.3,U,153.5,O,-1
+La Salle vs Saint Josephs,140.5,-1.466667,5,5,0.3,u,164,O,-1
+South Carolina vs Ole Miss,146.5,9.316667,6,4,0.7,o,125,U,-1
+Arizona St vs Iowa St,148.5,-8.416667,3,7,0.2,U,151,O,-1
+Kansas St vs Kansas,156.5,-9.916667,3,7,0.2,U,189,O,-1
+Louisivlle vs Miami,156.5,-5.866667,4,6,0.3,u,181,O,-1
+Vanderbilt vs Tennessee,147.5,2.05,5,5,0.5,o,168,O,1
+Wagner vs LIU,140.5,2.583333,5,5,0.4,o,120,U,-1
+Bryant vs Vemont,133.5,1.966667,4,6,0.6,o,134,O,1
+Cornell vs Dartmouth,165.5,-16.75,4,6,0.1,U,201,O,-1
+George Washington vs Loyola Chicago,151.5,-8.366667,3,7,0.2,U,130,U,1
+Rhode Island vs Fordham,134.5,-0.5,5,5,0.4,NP,110,U,0
+Richmond vs Duquesne,149.5,-13.05,2,8,0.2,U,156,O,-1
+Cincinnatti vs TCU,140.5,7.45,6,4,0.7,o,136,U,-1
+SMU vs Florida St,160.5,-5.583333,6,4,0.3,u,169,O,-1
+Princeton vs Yale,135.5,4.716667,5,5,0.7,o,131,U,-1
+W Kentucky vs FIU,160.5,-3.116667,8,2,0.5,u,159,U,1
+Sam Houston vs Liberty,155.5,3.016667,8,2,0.7,O,151,U,-1
+Stanford vs NC State,152.5,-1.683333,5,5,0.5,u,169,O,-1
+Northeastern vs Drexel,140.5,2.116667,4,6,0.6,o,161,O,1
+UNC Greensboro vs Wofford,156.5,3.916667,6,3,0.7,o,147,U,-1
+Presbyterian vs Winthrop,146.5,7.05,5,4,0.6,o,144,U,-1
+Middle Tennessee vs Missouri St,145.5,5.65,7,3,0.5,O,138,U,-1
+JAX St vs UTEP,139.5,6.8,8,2,0.6,O,125,U,-1
+Drake vs UIC,144.5,-3.883333,3,7,0.3,U,123,U,1
+Georgia vs Mississippi St,162.5,9.583333,7,3,0.8,O,198,O,1
+Florida vs Kentucky,160.5,3.2,6,4,0.6,O,161,O,1
+Wisconsin vs Purdue,155.5,-1.983333,7,3,0.5,u,190,O,-1
+Saint Louis vs George Mason,148.5,-3.233333,4,6,0.4,u,161,O,-1
+Maine vs NJIT,132.5,-2.383333,2,8,0.4,u,118,U,1
+New Mexico vs Utah St,157.5,-4.866667,7,3,0.3,u,184,O,-1
+FAU vs Wichita St,149.5,-5.066667,6,4,0.4,u,158,O,-1
+Boise St vs Colorado St,143.5,6.5,6,4,0.7,o,145,O,1
+California vs Wake Forest,150.5,-4.35,3,7,0.3,U,153,O,-1
+Kennesaw St vs New Mexico St,154.5,-5.7,7,3,0.3,u,155,O,-1
+Pittsburgh vs Syracuse,141.5,6.516667,6,4,0.6,O,140,U,-1
+FGCU vs Central Arkansas,145.5,1.316667,3,7,0.5,o,136,U,-1
+Wyoming vs San Jose St,148.5,1.6,6,4,0.7,o,166,O,1
+Utah vs Baylor,149.5,-1.716667,4,6,0.4,u,176,O,-1
+Indiana vs Ohio St,148.5,-7.516667,3,7,0.4,U,169,O,-1
+Hampton vs Towson,131.5,8.666667,4,6,0.6,o,142,O,1
+Furman vs Samford,146.5,3.566667,7,3,0.6,O,167,O,1
+Bradley vs Northern Iowa,128.5,6.95,5,5,0.5,o,142,O,1
+Marist vs Quinnipiac,130.5,2.333333,4,6,0.5,o,152,O,1
+Texas A&M vs LSU,159.5,4.166667,7,3,0.6,O,185,O,1
+UNC vs Duke,146.5,0,4,6,0.5,NP,137,U,0
+Southern Miss vs App St,135.5,18.1,7,3,0.7,O,159,O,1
+Cal State Bakersfield vs Cal Poly,172.5,-3.45,8,1,0.3,u,184,O,-1
+UT Arlington vs Abilene Chist,135.5,0.133333,4,6,0.4,NP,121,U,0
+N Arizona vs Idaho St,141.5,9.883333,4,6,0.8,o,138,U,-1
+Queens vs Austin Peay,162.5,-1.816667,5,5,0.6,u,173,O,-1
+Omaha vs North Dakota St,147.5,0.083333,3,7,0.5,NP,124,U,0
+Fresno St vs Grand Canyon,146.5,-0.666667,3,7,0.4,u,145,U,1
+Cal State Fullerton vs Cal State Northridge,171.5,-10.05,6,4,0.3,U,167,U,1
+Providence vs Georgetown,156.5,-7.7,3,7,0.3,U,159,O,-1
+UC Davis vs UC Irvine,145.5,-3.85,4,6,0.4,u,148,O,-1
+Auburn vs Alabama,176.5,-6.416667,7,3,0.2,u,180,O,-1
+Elon vs William & Mary,164.5,-8.833333,3,7,0.4,U,134,U,1
+W Carolina vs Mercer,155.5,1.716667,6,4,0.5,o,150,U,-1
+Mount St Marys vs Siena,131.5,-2.633333,2,8,0.4,u,121,U,1
+Oklahoma vs Texas,154.5,4.666667,5,5,0.6,o,173,O,1
+Cal Baptist vs Southern Utah,147.5,-2.5,5,5,0.6,u,157,O,-1
+Portland vs San Fran,144.5,2.983333,4,6,0.5,o,147,O,1
+GA Southern vs Coastal Carolina,151.5,2.716667,6,4,0.5,o,168,O,1
+Morehead st vs TN St,152.5,-16.15,3,7,0.1,U,160,O,-1
+UCLA vs USC,150.5,-1.683333,6,4,0.4,u,157,O,-1
+Northwestern vs Minnesota,133.5,0.75,3,7,0.6,NP,133,U,0
+UC San Diego vs UC Santa Barbra,139.5,2.733333,4,6,0.6,o,127,U,-1
+Utah Valley vs Utah Tech,147.5,-6.066667,5,5,0.5,u,205,O,-1
+Sac St vs Idaho,158.5,-3.65,4,6,0.4,u,113,U,1
+Air Force vs Nevada,142.5,9.516667,8,2,0.8,O,133,U,-1
+Texas Tech vs BYU,159.5,-8.066667,6,4,0.2,U,158,U,1
+North Dakota vs St Thomas MN,156.5,-3.366667,4,6,0.4,u,133,U,1
+Arizona vs Colorado,155.5,-4.833333,4,6,0.4,u,168,O,-1
+Washington vs Oregon,141.5,-2.1,4,6,0.4,u,164,O,-1
+Seattle U vs Pacific,129.5,6.333333,4,6,0.8,o,119,U,-1
+Long Beach St vs Hawaii,148.5,7.333333,7,3,0.7,O,159,O,1
+Alcorn St vs Alabama St,141.5,-0.9,3,7,0.4,NP,142,O,0
+Campbell vs Monmouth,151.5,-4.9,5,5,0.4,u,138,U,1
+New Orleans vs Texas A&M CC,142.5,-1.033333,5,5,0.5,u,135,U,1
+Georgia Southern vs Troy,152.5,1.9,5,5,0.6,o,138,U,-1
+Furman vs E Tennessee St,139.5,11.233333,6,4,0.8,o,137,U,-1
+N Kentucky vs Wright St,158.5,-0.233333,5,5,0.4,u,193,O,-1
+N Colorado vs Montana,152.5,-5.416667,3,7,0.4,u,184,O,-1
+Towson vs Hofstra,130.5,2,3,7,0.5,o,133,O,1
+Miss Valley State vs Grambling,135.5,4.75,4,6,0.7,o,129,U,-1
+Nicholls vs UT Rio Grande,146.5,-13.516667,2,8,0.2,U,154,O,-1
+Oregon St vs Gonzaga,145.5,0.5,5,5,0.5,o,121,U,-1
+Detroit Mercy vs Robert Morris,147.5,2.466667,4,6,0.4,o,134,U,-1
+Weber St vs Eastern Washington,153.5,-0.7,5,5,0.5,u,163,O,-1
+Santa Clara vs Saint Marys,147.5,4.133333,5,5,0.6,o,147,U,-1
+Baylor vs Arizona St,156.5,-4.95,5,5,0.4,u,162,O,-1
+Alcorn St vs Prarie View,144.5,-7.366667,3,7,0.3,U,121,U,1
+Pitt vs Stanford,138.5,9.15,7,3,0.7,O,127,U,-1
+Utah vs Cinncinnati,139.5,11.5,6,4,0.7,o,139,U,-1
+Syracuse vs SMU,157.5,-3.65,5,5,0.5,u,155,U,1
+Maryland  vs Oregon,139.5,-1.533333,3,7,0.4,u,130,U,1
+Umass Lowell vs UMBC,145.5,-3.95,3,7,0.3,U,160,O,-1
+Missouri St vs FIU,154.5,-4.1,5,5,0.5,u,147,U,1
+Monmouth vs Hofstra,134.5,0.95,5,5,0.5,NP,144,O,0
+Texas A&M CC vs SF Austin,135.5,5.85,5,5,0.6,o,118,U,-1
+Mercyhurst vs LIU,138.5,0.916667,5,5,0.4,NP,149,O,0
+Detroit Mercy vs Wright St,153.5,0.45,4,6,0.3,NP,129,U,0
+Kansas St vs BYU,166.5,-9.933333,5,5,0.3,U,196,O,-1
+NJIT vs Vermont,136.5,-2.666667,2,8,0.3,u,117,U,1
+Wake Forest vs Virginia Tech,151.5,-4.866667,3,7,0.3,U,184,O,-1
+Penn St vs Northwestern,148.5,-5.866667,4,6,0.4,u,142,U,1
+Grambling vs Jackson St,142.5,0.016667,3,7,0.5,NP,133,U,0
+Santa Clara vs Gonzaga,162.5,-18.75,2,8,0.2,U,147,U,1
+Siena  vs Merrimack,127.5,2.766667,2,8,0.7,o,118,U,-1
+New Mexico St vs Jax St,140.5,3.316667,7,3,0.5,O,131,U,-1
+Montana vs Portland St,142.5,7.916667,6,4,0.6,O,147,O,1
+UT Rio Grande vs McNeese,141.5,-1.566667,2,7,0.4,u,164,O,-1
+Oklahoma St vs Colorado,162.6,-2.45,7,3,0.4,u,175,O,-1
+Idaho vs Eastern Washington,153.5,-6.083333,4,6,0.4,u,149,U,1
+St Bonnies vs La Salle,144.5,8.166667,7,3,0.6,O,179,O,1
+Maryland vs Iowa,136.5,0.516667,3,7,0.5,NP,139,O,0
+Pittsburgh vs NC State,144.5,0.75,5,5,0.5,o,186,O,1
+Arizona St vs Iowa St,147.5,-1.15,5,5,0.6,u,133,U,1
+LSU vs Kentucky,151.5,7.15,6,4,0.6,O,169,O,1
+Prarie View vs Bethune Cookman,151.5,-5.216667,6,4,0.5,u,138,U,1
+Loyola Chicago vs Richmond,143.5,-5.016667,2,8,0.3,U,142,U,1
+SMU vs Louisville,163.5,-7.5,5,5,0.3,u,120,U,1
+USC  vs Washington,152.5,0.566667,7,3,0.5,NP,162,O,0
+Mississippi St vs Auburn,159.5,12.983333,7,3,0.8,O,140,U,-1
+Wyoming vs UNLV,154.5,-5.433333,6,4,0.5,u,143,U,1
+Cinncinnati vs UCF,147.5,9.333333,7,3,0.6,O,131,U,-1
+Providence vs Butler,162.5,-9.05,5,5,0.2,U,172,O,-1
+McNeese vs SF Austin,137.5,-1.366667,3,7,0.5,u,135,U,1
+Air Force vs Nevada,139.5,5.8,6,4,0.6,O,125,U,-1
+Delaware St vs Morgan St,143.5,1.15,5,5,0.5,o,145,O,1
+Missouri St vs Liberty,144.5,6.983333,6,4,0.7,o,146,O,1
+Northwestern vs Indiana,141.5,-0.566667,2,8,0.3,u,135,U,1
+Xavier vs Marquette,154.5,-5.533333,4,6,0.4,u,176,O,-1
+Ole Miss vs Texas,145.5,10,7,3,0.8,O,142,U,-1
+Boston U vs Lehigh,139.5,3.833333,4,6,0.6,o,134,U,-1
+BYU vs West Virginia,142.5,10.066667,6,4,0.7,o,116,U,-1
+Tulane vs Memphis,151.5,5.866667,6,4,0.7,o,150,U,-1
+California vs Florida St,152.5,-6.316667,3,7,0.3,U,184,O,-1
+Tarleton St vs Abilene Christ,137.5,10.1,7,3,0.7,O,162,O,1
+Jackson St vs Florida A&M,147.5,-3.316667,4,6,0.5,u,130,U,1
+Fresno St vs Colorado St,145.5,3.2,5,5,0.5,o,130,U,-1
+New Mexico St vs Sam Houston,156.5,-1.5,7,3,0.5,u,130,U,1
+Cal Poly vs UC San Diego,158.5,1.483333,4,5,0.4,o,141,U,-1
+Rutgers vs Minnesota,135.5,6.65,5,5,0.7,o,139,O,1
+Georgetown vs DePaul,131.5,8.866667,3,6,0.8,o,119,U,-1
+Temple vs FAU,144.5,1.133333,8,2,0.7,NP,122,U,0
+South Carolina vs Oklahoma,149.5,27.766667,3,7,0.6,o,160,O,1
+Oklahoma St vs TCU,156.5,-3.966667,6,4,0.5,u,183,O,-1
+Wake Forest vs Clemson,141.5,7.466667,5,5,0.7,o,133,U,-1
+San Jose St vs Boise St,145.5,5.75,7,3,0.7,o,158,O,1
+UC Santa Barbra vs UC Davis,142.5,-3.516667,6,4,0.4,u,152,O,-1
+Idaho  vs Montana,145.5,3.016667,6,4,0.6,O,143,U,-1
+Umass vs Miami OH,164.5,-13.6,5,5,0.3,U,170,O,-1
+George Washington vs Fordham,139.5,1.033333,5,5,0.5,NP,128,U,0
+NC State vs Virginia,151.5,3.3,6,4,0.4,O,155,O,1
+Providence vs St Johns,158.5,-10.4,3,7,0.3,U,157,U,1
+Iowa vs Ohio St,140.5,2.6,5,5,0.3,o,141,O,1
+Iowa St vs Texas Tech,143.5,3.45,5,5,0.6,o,128,U,-1
+Kentucky vs Missouri,150.5,7,5,5,0.6,o,150,U,-1
+Bowling Green vs Toledo,152.5,2.533333,5,5,0.4,o,143,U,-1
+St Bonnies vs George Mason,143.5,1.666667,5,5,0.5,o,120,U,-1

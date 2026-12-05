@@ -6,31 +6,45 @@
 <title>CBB Totals</title>
 <style>
   :root { color-scheme: light dark; --bg:#fff; --fg:#1b1d21; --muted:#6b7280; --line:#e3e5e8; --card:#f7f8fa;
-          --over:#d97706; --o:#15803d; --u:#b91c1c; --np:#6b7280; }
+          --over:#d97706; --o:#15803d; --u:#b91c1c; --np:#6b7280; --star:#d97706; }
   @media (prefers-color-scheme: dark) { :root { --bg:#14161a; --fg:#e8eaed; --muted:#9aa0a6; --line:#2c3037; --card:#1b1e23;
-          --over:#fbbf24; --o:#4ade80; --u:#f87171; --np:#9aa0a6; } }
+          --over:#fbbf24; --o:#4ade80; --u:#f87171; --np:#9aa0a6; --star:#fbbf24; } }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
   main { max-width:980px; margin:0 auto; padding:16px; }
   header { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 16px; margin-bottom:12px; }
   h1 { font-size:20px; margin:0; }
   .updated { color:var(--muted); font-size:13px; }
+  .tabs { display:flex; gap:4px; margin-left:auto; }
+  .tabs a { padding:5px 12px; border-radius:8px; color:var(--fg); text-decoration:none; border:1px solid transparent; }
+  .tabs a.on { border-color:var(--line); background:var(--card); font-weight:600; }
   nav { display:flex; gap:8px; margin:8px 0 14px; align-items:stretch; }
-  nav button, nav select { border:1px solid var(--line); background:var(--card); color:var(--fg); padding:6px 12px; border-radius:8px; font:inherit; }
-  nav button { cursor:pointer; }
+  button, select, input { font:inherit; color:var(--fg); }
+  nav button, nav select, .btn { border:1px solid var(--line); background:var(--card); padding:6px 12px; border-radius:8px; cursor:pointer; }
   nav button:disabled { opacity:.35; cursor:default; }
-  nav select { flex:1; max-width:340px; cursor:pointer; }
+  nav select { flex:1; max-width:340px; }
+  .msg { border:1px solid var(--u); color:var(--u); border-radius:8px; padding:8px 12px; margin-bottom:12px; }
+
+  /* Game cards */
   details { border:1px solid var(--line); border-radius:10px; margin-bottom:8px; background:var(--card); }
-  summary { cursor:pointer; list-style:none; display:grid; grid-template-columns: 1fr auto auto auto; gap:6px 14px; align-items:center; padding:10px 12px; }
+  summary { cursor:pointer; list-style:none; padding:10px 12px; }
   summary::-webkit-details-marker { display:none; }
+  .row1 { display:flex; justify-content:space-between; gap:12px; align-items:baseline; }
+  .row2 { display:flex; flex-wrap:wrap; gap:4px 16px; align-items:center; margin-top:6px; font-size:14px; }
   .teams { font-weight:600; }
   .sub { color:var(--muted); font-size:12px; font-weight:400; }
-  .num { font-variant-numeric: tabular-nums; text-align:right; min-width:52px; }
-  .pick { font-weight:700; min-width:34px; text-align:center; border-radius:6px; padding:2px 8px; border:1px solid currentColor; }
+  .stat-inline { color:var(--muted); font-variant-numeric:tabular-nums; }
+  .stat-inline b { color:var(--fg); font-weight:600; }
+  .pick { font-weight:700; min-width:34px; text-align:center; border-radius:6px; padding:2px 8px; border:1px solid currentColor; display:inline-block; }
   .pick.o { color:var(--o); } .pick.u { color:var(--u); } .pick.NP { color:var(--np); } .pick.none { color:var(--muted); border-style:dashed; font-weight:400; font-size:12px; }
+  .fires { margin-top:8px; display:grid; gap:4px; }
+  .fire { display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:14px; padding:3px 8px; border-radius:6px; background:var(--bg); }
+  .fire .pick { padding:0 8px; min-width:28px; }
+  .more { color:var(--muted); font-size:12px; margin-top:6px; }
   .body { padding:4px 12px 12px; border-top:1px solid var(--line); }
-  .cols { display:grid; grid-template-columns: 1fr 1fr; gap:14px; margin-top:10px; }
-  @media (max-width:640px) { .cols { grid-template-columns:1fr; } summary { grid-template-columns: 1fr auto auto; } .hide-sm { display:none; } }
+  .body h3 { font-size:13px; color:var(--muted); font-weight:600; margin:10px 0 4px; }
+  .cols { display:grid; grid-template-columns: 1fr 1fr; gap:14px; margin-top:10px; align-items:start; }
+  @media (max-width:640px) { .cols { grid-template-columns:1fr; } }
   table { border-collapse:collapse; width:100%; font-variant-numeric: tabular-nums; }
   th, td { padding:3px 6px; text-align:right; border-bottom:1px solid var(--line); font-size:14px; }
   th:first-child, td:first-child { text-align:left; }
@@ -38,9 +52,39 @@
   td.over { color:var(--over); font-weight:700; }
   .opp { color:var(--muted); font-size:12px; }
   .stat td:first-child { color:var(--muted); }
-  .summary { margin-top:12px; max-width:420px; }
+  .summary { margin-top:4px; max-width:520px; }
+  .summary td { vertical-align:top; padding:5px 6px; }
+  .summary td:first-child { color:var(--fg); }
+  .intro { border:1px solid var(--line); border-radius:10px; background:var(--card); padding:10px 14px; margin-bottom:12px; font-size:14px; }
+  .intro p { margin:0 0 8px; }
+  .intro dl { margin:0; display:grid; gap:4px; }
+  .intro dt { display:inline; font-weight:600; }
+  .intro dd { display:inline; margin:0; color:var(--muted); }
   .note { color:var(--muted); margin:10px 0 0; }
   .empty { color:var(--muted); padding:24px 0; }
+
+  /* Criteria screen */
+  .toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px; }
+  .toolbar .sub { margin-left:auto; }
+  .scroll { overflow-x:auto; border:1px solid var(--line); border-radius:10px; }
+  .ctable th, .ctable td { white-space:nowrap; padding:6px 8px; }
+  .ctable td.crit, .ctable th.crit { text-align:left; white-space:normal; min-width:180px; }
+  .ctable th.grp { text-align:center; border-left:1px solid var(--line); }
+  .ctable .sep { border-left:1px solid var(--line); }
+  .ctable tr.hidden td { opacity:.5; }
+  .ctable td.acts { text-align:right; }
+  .good { color:var(--o); } .bad { color:var(--u); }
+  .star { background:none; border:none; cursor:pointer; font-size:18px; line-height:1; color:var(--muted); padding:0 4px; }
+  .star.on { color:var(--star); }
+  .tag { font-size:11px; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 4px; margin-left:6px; }
+  .link { background:none; border:none; color:var(--muted); cursor:pointer; text-decoration:underline; padding:0 4px; font-size:13px; }
+  form.edit { border:1px solid var(--line); border-radius:10px; background:var(--card); padding:12px; margin-bottom:12px; display:grid; gap:10px; max-width:520px; }
+  form.edit label { display:flex; gap:8px; align-items:center; }
+  form.edit .lab { width:110px; color:var(--muted); font-size:14px; }
+  form.edit input, form.edit select { border:1px solid var(--line); background:var(--bg); border-radius:6px; padding:4px 6px; }
+  form.edit input[type=number] { width:90px; }
+  form.edit input[type=text] { flex:1; }
+  form.edit .err { color:var(--u); min-height:1em; font-size:14px; }
 </style>
 </head>
 <body>
@@ -48,25 +92,56 @@
   <header>
     <h1>CBB Totals</h1>
     <span class="updated" id="updated"></span>
+    <div class="tabs">
+      <a href="#games" id="tab-games">Games</a>
+      <a href="#criteria" id="tab-criteria">Criteria</a>
+    </div>
   </header>
-  <nav id="picker" hidden>
-    <button type="button" id="older" aria-label="Previous day">&#9664;</button>
-    <select id="date" aria-label="Pick a day"></select>
-    <button type="button" id="newer" aria-label="Next day">&#9654;</button>
-  </nav>
-  <div id="list"></div>
+  <div id="msg" class="msg" hidden></div>
+
+  <section id="games-view">
+    <nav id="picker" hidden>
+      <button type="button" id="older" aria-label="Previous day">&#9664;</button>
+      <select id="date" aria-label="Pick a day"></select>
+      <button type="button" id="newer" aria-label="Next day">&#9654;</button>
+    </nav>
+    <div id="list"></div>
+  </section>
+
+  <section id="criteria-view" hidden>
+    <div id="intro-slot"></div>
+    <div class="toolbar">
+      <button type="button" class="btn" id="add">+ Add criteria</button>
+      <button type="button" class="btn" id="export">Export</button>
+      <button type="button" class="btn" id="import">Import</button>
+      <input type="file" id="import-file" accept="application/json,.json" hidden>
+      <span class="sub" id="where"></span>
+    </div>
+    <div id="form-slot"></div>
+    <div id="ctable"></div>
+    <p class="note">Games = matched games with an O/U result (pushes left out). Units = (((0.85 &times; win%) &minus; (1 &minus; win%)) / 0.85) &times; 100.
+      vs BE = win% minus 52.38% (break-even at &minus;110). &#9733; = shows on the game card; others show when a card is opened; hidden ones never show on cards.</p>
+  </section>
 </main>
 
+<script src="criteria.js"></script>
 <script>
 (function () {
   "use strict";
+
+  // Shared criteria server (Cloudflare Worker, see worker/README.md). Empty = criteria are saved in this browser only.
+  // For local testing, "?api=http://localhost:8787" in the page URL overrides it.
+  var CRITERIA_API = "https://cbb-criteria.cbb-criteria.workers.dev";
+
+  var C = window.Criteria;
 
   // Tiny DOM helper; everything goes in as text, never as HTML.
   function h(tag, attrs, kids) {
     var el = document.createElement(tag);
     if (attrs) for (var k in attrs) {
       if (k === "class") el.className = attrs[k];
-      else if (attrs[k] !== null && attrs[k] !== undefined) el.setAttribute(k, attrs[k]);
+      else if (k.slice(0, 2) === "on" && typeof attrs[k] === "function") el.addEventListener(k.slice(2), attrs[k]);
+      else if (attrs[k] !== null && attrs[k] !== undefined && attrs[k] !== false) el.setAttribute(k, attrs[k] === true ? "" : attrs[k]);
     }
     (kids || []).forEach(function (c) {
       if (c === null || c === undefined) return;
@@ -75,7 +150,8 @@
     return el;
   }
   function f(n, d) { return (n === null || n === undefined) ? "–" : Number(n).toFixed(d === undefined ? 2 : d); }
-  function signed(n) { return (n === null || n === undefined) ? "–" : (n > 0 ? "+" : "") + Number(n).toFixed(2); }
+  function signed(n, d) { return (n === null || n === undefined) ? "–" : (n > 0 ? "+" : "") + Number(n).toFixed(d === undefined ? 2 : d); }
+  function pct(n, d) { return (n === null || n === undefined) ? "–" : (n * 100).toFixed(d === undefined ? 1 : d) + "%"; }
   function tipTime(iso) {
     return new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
   }
@@ -87,7 +163,68 @@
   function dayLabel(date) {
     return new Date(date + "T12:00:00").toLocaleDateString([], { weekday: "short", month: "numeric", day: "numeric" });
   }
+  function getJSON(url) {
+    return fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  var msgEl = document.getElementById("msg");
+  function showMsg(text) { msgEl.textContent = text; msgEl.hidden = !text; }
 
+  // ---------------------------------------------------------------- criteria storage
+  // Same interface either way: get() -> list or null (never saved yet); put(item), remove(id), replace(list) -> list.
+  var apiBase = new URLSearchParams(location.search).get("api") || CRITERIA_API;
+  apiBase = apiBase.replace(/\/+$/, "");
+
+  var store = apiBase ? {
+    where: "Shared: everyone using the site sees these.",
+    call: function (method, path, body) {
+      return fetch(apiBase + "/criteria" + path, {
+        method: method, cache: "no-store",
+        headers: body ? { "Content-Type": "application/json" } : {},
+        body: body ? JSON.stringify(body) : undefined
+      }).then(function (r) {
+        return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j.items; });
+      });
+    },
+    get: function () { return this.call("GET", ""); },
+    put: function (c) { return this.call("PUT", "/" + encodeURIComponent(c.id), { item: c }); },
+    remove: function (id) { return this.call("DELETE", "/" + encodeURIComponent(id)); },
+    replace: function (list) { return this.call("PUT", "", { items: list }); }
+  } : {
+    where: "Saved in this browser only.",
+    key: "cbb.criteria.v1",
+    read: function () { var s = localStorage.getItem(this.key); return s ? JSON.parse(s) : null; },
+    write: function (list) { localStorage.setItem(this.key, JSON.stringify(list)); return Promise.resolve(list); },
+    get: function () { return Promise.resolve(this.read()); },
+    put: function (c) {
+      var list = (this.read() || []).slice(), i = list.findIndex(function (x) { return x.id === c.id; });
+      if (i >= 0) list[i] = c; else list.push(c);
+      return this.write(list);
+    },
+    remove: function (id) { return this.write((this.read() || []).filter(function (x) { return x.id !== id; })); },
+    replace: function (list) { return this.write(list); }
+  };
+
+  var criteria = [];   // current list
+  function setCriteria(list) {
+    criteria = list || [];
+    renderGamesAgain();
+    if (currentView() === "criteria") renderCriteria();
+    return criteria;
+  }
+  function save(promise) {
+    return promise.then(function (list) { showMsg(""); return setCriteria(list); })
+      .catch(function (e) { showMsg("Couldn't save criteria: " + e.message); throw e; });
+  }
+
+  // First visit (nothing saved yet anywhere): start from the sheet's criteria.
+  var criteriaReady = store.get().then(function (list) {
+    if (list) return list;
+    return getJSON("data/criteria_default.json").then(function (d) { return store.replace(d); });
+  }).then(setCriteria).catch(function (e) {
+    showMsg("Couldn't load criteria (" + e.message + "). Games still show; criteria won't until this is fixed.");
+  });
+
+  // ---------------------------------------------------------------- game cards
   // Over/under record vs each game's own saved line: ou = [over, under, games with a line, games counted]
   function ouRow(ou) {
     var label = "O/U last 5", value;
@@ -111,7 +248,7 @@
       ]));
     });
     if (t.ok) {
-      [["min", t.min], ["max", t.max], ["L3", t.l3], ["L5", t.l5], ["L3 avg", f(t.l3a)], ["L5 avg", f(t.l5a)], ["Standard Dev.", f(t.sd)]]
+      [["L3 avg", f(t.l3a)], ["L5 avg", f(t.l5a)]]
         .forEach(function (r) {
           rows.push(h("tr", { class: "stat" }, [h("td", null, [r[0]]), h("td"), h("td", null, [r[1]])]));
         });
@@ -119,31 +256,85 @@
     return h("table", null, rows);
   }
 
-  function summaryTable(g) {
-    var rows = [];
-    if (g.pick) {
-      rows.push(["2 team L3", f(g.k3)], ["2 team L5", f(g.k4)], ["Pick", g.pick],
-                ["diff", signed(g.diff)], ["A.S.D", f(g.asd)], ["L10 vs line (o%)", f(g.l10)]);
-    }
-    rows.push(["Games over", g.g_known ? g.g_over : "–"], ["Games under", g.g_known ? g.g_under : "–"]);
-    return h("table", { class: "summary" }, rows.map(function (r) {
-      return h("tr", { class: "stat" }, [h("td", null, [r[0]]), h("td", null, [r[1]])]);
+  // The three things a criteria looks at. Same wording on the Criteria screen and in game details.
+  var FIELD_INFO = [
+    { field: "diff", name: "diff", cell: "K8",
+      text: "The model's edge. Average of both teams' L3 avg and L5 avg, minus the line. Positive leans over, negative leans under." },
+    { field: "l10_over_count", name: "Games over", cell: "K11",
+      text: "Of the two teams' last 5 games (10 total), how many went over that game's own line. Shown as N/10." },
+    { field: "l10_over_pct", name: "L10 o%", cell: "K10",
+      text: "Of those same 10 totals, the share that are above this game's line." }
+  ];
+
+  function inputsTable(g) {
+    var inp = C.gameInputs(g);
+    var shown = {
+      diff: signed(inp.diff),
+      l10_over_count: g.g_known ? g.g_over + "/10" : "–",
+      l10_over_pct: pct(inp.l10_over_pct, 0)
+    };
+    return h("table", { class: "summary" }, FIELD_INFO.map(function (x) {
+      return h("tr", { class: "stat" }, [
+        h("td", null, [x.name, h("div", { class: "sub" }, [x.text])]),
+        h("td", null, [shown[x.field]])
+      ]);
+    }));
+  }
+
+  function criteriaIntro() {
+    return h("div", { class: "intro" }, [
+      h("p", null, ["A criteria is a rule built from up to three numbers for each game. When all of its conditions hold, it fires and recommends its bet (O or U). Example: ",
+        h("b", null, [">7, >=7/10, >=70% → O"]), " means diff above 7, at least 7 of 10 games over, and L10 o% of 70% or more."]),
+      h("dl", null, FIELD_INFO.map(function (x) {
+        return h("div", null, [h("dt", null, [x.name + " "]), h("dd", null, [x.text + " (sheet " + x.cell + ")"])]);
+      }))
+    ]);
+  }
+
+  function fireList(list) {
+    return h("div", { class: "fires" }, list.map(function (c) {
+      return h("div", { class: "fire" }, [
+        h("span", null, [(c.status === "starred" ? "★ " : "") + C.label(c)]),
+        h("span", { class: "pick " + c.direction.toLowerCase() }, [c.direction])
+      ]);
     }));
   }
 
   function gameEl(g) {
-    var title = g.away.name + " vs " + g.home.name;
+    var inputs = C.gameInputs(g);
+    var fired = criteria.filter(function (c) { return c.status !== "hidden" && C.matches(c, inputs); });
+    var starred = fired.filter(function (c) { return c.status === "starred"; });
+    var others = fired.filter(function (c) { return c.status !== "starred"; });
+
     var pick = g.pick ? h("span", { class: "pick " + g.pick }, [g.pick]) : h("span", { class: "pick none" }, ["–"]);
+    var row2 = [pick];
+    if (g.pick) {
+      row2.push(
+        h("span", { class: "stat-inline" }, ["diff ", h("b", null, [signed(g.diff)])]),
+        h("span", { class: "stat-inline" }, ["L10 ", h("b", null, [pct(g.l10, 0)])]),
+        h("span", { class: "stat-inline" }, ["Games over ", h("b", null, [g.g_known ? g.g_over + "/10" : "–"])])
+      );
+    } else if (g.reason) {
+      row2.push(h("span", { class: "sub" }, [g.reason]));
+    }
     var sum = h("summary", null, [
-      h("div", null, [h("div", { class: "teams" }, [title]), h("div", { class: "sub" }, [statusText(g)])]),
-      h("div", { class: "num hide-sm" }, [g.line === null ? "no line" : "Line " + g.line]),
-      h("div", { class: "num hide-sm" }, [g.diff === undefined ? "" : "diff " + signed(g.diff)]),
-      pick
+      h("div", { class: "row1" }, [
+        h("div", null, [h("span", { class: "teams" }, [g.away.name + " vs " + g.home.name]), " ", h("span", { class: "sub" }, [statusText(g)])]),
+        h("div", { class: "stat-inline" }, [g.line === null ? "no line" : "Line " + g.line])
+      ]),
+      h("div", { class: "row2" }, row2),
+      starred.length ? fireList(starred) : null,
+      others.length ? h("div", { class: "more" }, ["+" + others.length + " more criteria (open to see)"]) : null
     ]);
+
     var body = h("div", { class: "body" }, [
+      others.length ? h("h3", null, ["Other criteria"]) : null,
+      others.length ? fireList(others) : null,
+      h("h3", null, ["Details"]),
       h("div", { class: "sub" }, [g.line === null ? "No line saved" : "Game line " + g.line + (g.book ? " (" + g.book + ")" : "")]),
       h("div", { class: "cols" }, [teamTable(g.away), teamTable(g.home)]),
-      summaryTable(g)
+      h("h3", null, ["Criteria inputs"]),
+      inputsTable(g)
     ]);
     if (g.reason) {
       var why = g.reason === "need 5 games for each team"
@@ -152,9 +343,9 @@
       body.appendChild(h("p", { class: "note" }, [why]));
     }
     if (g.g_known > 0 && g.g_known < g.g_n) {
-      body.appendChild(h("p", { class: "note" }, ["Games over/under counted from " + g.g_known + " of " + g.g_n + " games with a saved line."]));
+      body.appendChild(h("p", { class: "note" }, ["Games over counted from " + g.g_known + " of " + g.g_n + " games with a saved line."]));
     }
-    return h("details", null, [sum, body]);
+    return h("details", { "data-id": g.id }, [sum, body]);
   }
 
   var list = document.getElementById("list");
@@ -166,9 +357,23 @@
 
   function loadDay(date) {
     if (cache[date]) return Promise.resolve(cache[date]);
-    return fetch("data/days/" + date + ".json", { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { cache[date] = d; return d; });
+    return getJSON("data/days/" + date + ".json").then(function (d) { cache[date] = d; return d; });
+  }
+
+  function renderDay(day) {
+    var open = {};   // keep opened cards open when criteria change
+    Array.prototype.forEach.call(list.querySelectorAll("details[open]"), function (d) { open[d.getAttribute("data-id")] = true; });
+    list.textContent = "";
+    if (!day.games.length) { list.appendChild(h("div", { class: "empty" }, ["No games on this date."])); return; }
+    day.games.forEach(function (g) {
+      var el = gameEl(g);
+      if (open[g.id]) el.open = true;
+      list.appendChild(el);
+    });
+  }
+
+  function renderGamesAgain() {
+    if (select.value && cache[select.value]) renderDay(cache[select.value]);
   }
 
   function show(date) {
@@ -178,18 +383,16 @@
     newerBtn.disabled = i <= 0;
     list.textContent = "";
     list.appendChild(h("div", { class: "empty" }, ["Loading…"]));
-    loadDay(date).then(function (day) {
+    Promise.all([loadDay(date), criteriaReady]).then(function (r) {
       if (select.value !== date) return;   // user already moved on
-      list.textContent = "";
-      if (!day.games.length) { list.appendChild(h("div", { class: "empty" }, ["No games on this date."])); return; }
-      day.games.forEach(function (g) { list.appendChild(gameEl(g)); });
+      renderDay(r[0]);
     }).catch(function () {
       list.textContent = "";
       list.appendChild(h("div", { class: "empty" }, ["Couldn't load that day."]));
     });
   }
 
-  function init(index) {
+  function initGames(index) {
     document.getElementById("updated").textContent =
       "Updated " + new Date(index.generated_at).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
     if (!index.dates.length) {
@@ -212,12 +415,182 @@
     show(start);
   }
 
-  fetch("data/index.json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(init)
-    .catch(function () {
-      list.appendChild(h("div", { class: "empty" }, ["Couldn't load data yet."]));
+  getJSON("data/index.json").then(initGames).catch(function () {
+    list.appendChild(h("div", { class: "empty" }, ["Couldn't load data yet."]));
+  });
+
+  // ---------------------------------------------------------------- criteria screen
+  var perfData = null;   // { last: history_25_26.json, now: results.json }
+  var perfReady = null;
+  var formSlot = document.getElementById("form-slot");
+  var ctable = document.getElementById("ctable");
+  document.getElementById("where").textContent = store.where;
+  document.getElementById("intro-slot").appendChild(criteriaIntro());
+
+  function loadPerf() {
+    if (!perfReady) {
+      perfReady = Promise.all([getJSON("data/history_25_26.json"), getJSON("data/results.json")])
+        .then(function (r) { perfData = { last: r[0], now: r[1] }; })
+        .catch(function (e) { perfReady = null; throw e; });
+    }
+    return perfReady;
+  }
+
+  function perfCells(p) {
+    var cls = function (v) { return v === null ? "" : (v > 0 ? "good" : (v < 0 ? "bad" : "")); };
+    return [
+      h("td", { class: "sep" }, [p.games]),
+      h("td", null, [p.games ? p.won + "–" + p.lost : "–"]),
+      h("td", null, [pct(p.pct)]),
+      h("td", { class: cls(p.units) }, [f(p.units)]),
+      h("td", { class: cls(p.vsBreakEven) }, [signed(p.vsBreakEven === null ? null : p.vsBreakEven * 100, 1) + (p.vsBreakEven === null ? "" : "%")])
+    ];
+  }
+
+  function renderCriteria() {
+    ctable.textContent = "";
+    if (!perfData) {
+      ctable.appendChild(h("div", { class: "empty" }, ["Loading…"]));
+      loadPerf().then(renderCriteria).catch(function () {
+        ctable.textContent = "";
+        ctable.appendChild(h("div", { class: "empty" }, ["Couldn't load game results."]));
+      });
+      return;
+    }
+    if (!criteria.length) {
+      ctable.appendChild(h("div", { class: "empty" }, ["No criteria yet. Add one, or Import a file."]));
+      return;
+    }
+    var heads = ["G", "W–L", "Win%", "Units", "vs BE"];
+    var thead = h("thead", null, [
+      h("tr", null, [h("th", { colspan: 3 }), h("th", { class: "grp", colspan: 5 }, ["Last season (" + perfData.last.season + ")"]),
+                     h("th", { class: "grp", colspan: 5 }, ["This season (" + perfData.now.season + ")"]), h("th")]),
+      h("tr", null, [h("th"), h("th", { class: "crit" }, ["Criteria"]), h("th", null, ["Bet"])]
+        .concat(heads.map(function (t, i) { return h("th", { class: i === 0 ? "sep" : "" }, [t]); }))
+        .concat(heads.map(function (t, i) { return h("th", { class: i === 0 ? "sep" : "" }, [t]); }))
+        .concat([h("th")]))
+    ]);
+    var rows = criteria.map(function (c) {
+      var starOn = c.status === "starred";
+      return h("tr", { class: c.status === "hidden" ? "hidden" : "" }, [
+        h("td", null, [h("button", {
+          type: "button", class: "star" + (starOn ? " on" : ""), title: starOn ? "Unstar" : "Star (show on game cards)",
+          onclick: function () { save(store.put(Object.assign({}, c, { status: starOn ? "normal" : "starred" }))); }
+        }, [starOn ? "★" : "☆"])]),
+        h("td", { class: "crit" }, [
+          C.label(c),
+          c.name ? h("div", { class: "sub" }, [C.text(c)]) : null,
+          c.status === "hidden" ? h("span", { class: "tag" }, ["hidden"]) : null,
+          c.note ? h("span", { class: "tag" }, ["sheet: " + c.note]) : null
+        ]),
+        h("td", null, [h("span", { class: "pick " + c.direction.toLowerCase() }, [c.direction])])
+      ].concat(perfCells(C.performance(c, perfData.last)))
+       .concat(perfCells(C.performance(c, perfData.now)))
+       .concat([h("td", { class: "acts" }, [
+         h("button", { type: "button", class: "link", onclick: function () { openForm(c); } }, ["Edit"]),
+         h("button", { type: "button", class: "link", onclick: function () {
+           if (confirm("Delete \"" + C.label(c) + "\"?" + (apiBase ? " This deletes it for everyone." : ""))) save(store.remove(c.id));
+         } }, ["Delete"])
+       ])]));
     });
+    ctable.appendChild(h("div", { class: "scroll" }, [h("table", { class: "ctable" }, [thead, h("tbody", null, rows)])]));
+  }
+
+  var FIELD_LABELS = { diff: "diff", l10_over_count: "Games over", l10_over_pct: "L10 o%" };
+  var FIELD_SUFFIX = { diff: "", l10_over_count: "/10", l10_over_pct: "%" };
+
+  function openForm(c) {
+    var editing = !!c;
+    c = c || { id: "c-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name: "", direction: "O", status: "starred", note: null, conditions: [] };
+    var name = h("input", { type: "text", maxlength: 80, placeholder: "optional", value: c.name || "" });
+    var dir = h("select", null, [h("option", { value: "O" }, ["O (over)"]), h("option", { value: "U" }, ["U (under)"])]);
+    dir.value = c.direction;
+    var status = h("select", null, [
+      h("option", { value: "starred" }, ["★ Starred: on the game card"]),
+      h("option", { value: "normal" }, ["Normal: when the card is opened"]),
+      h("option", { value: "hidden" }, ["Hidden: never on cards"])
+    ]);
+    status.value = c.status;
+    var rows = C.FIELDS.map(function (field) {
+      var k = c.conditions.filter(function (x) { return x.field === field; })[0];
+      var op = h("select", null, [h("option", { value: "" }, ["(none)"])].concat(C.OPS.map(function (o) { return h("option", { value: o }, [o]); })));
+      op.value = k ? k.op : "";
+      var shown = k ? (field === "l10_over_pct" ? Math.round(k.value * 1e6) / 1e4 : k.value) : "";
+      var val = h("input", { type: "number", step: "any", value: shown });
+      return { field: field, op: op, val: val,
+               el: h("label", null, [h("span", { class: "lab" }, [FIELD_LABELS[field]]), op, val, h("span", { class: "sub" }, [FIELD_SUFFIX[field]])]) };
+    });
+    var err = h("div", { class: "err" });
+
+    var form = h("form", { class: "edit" }, [
+      h("strong", null, [editing ? "Edit criteria" : "New criteria"]),
+      h("label", null, [h("span", { class: "lab" }, ["Name"]), name]),
+      h("label", null, [h("span", { class: "lab" }, ["Bet"]), dir]),
+      h("label", null, [h("span", { class: "lab" }, ["Show"]), status])
+    ].concat(rows.map(function (r) { return r.el; })).concat([
+      err,
+      h("div", null, [
+        h("button", { type: "submit", class: "btn" }, ["Save"]), " ",
+        h("button", { type: "button", class: "btn", onclick: function () { formSlot.textContent = ""; } }, ["Cancel"])
+      ])
+    ]));
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var conditions = [];
+      rows.forEach(function (r) {
+        if (!r.op.value) return;
+        var v = r.val.value.trim() === "" ? NaN : Number(r.val.value);
+        if (r.field === "l10_over_pct") v = v / 100;
+        conditions.push({ field: r.field, op: r.op.value, value: v });
+      });
+      var next = { id: c.id, name: name.value.trim(), direction: dir.value, status: status.value, note: c.note || null, conditions: conditions };
+      var problem = C.validate(next);
+      if (problem) { err.textContent = problem; return; }
+      save(store.put(next)).then(function () { formSlot.textContent = ""; }, function (e) { err.textContent = e.message; });
+    });
+    formSlot.textContent = "";
+    formSlot.appendChild(form);
+    form.scrollIntoView({ block: "nearest" });
+  }
+
+  document.getElementById("add").addEventListener("click", function () { openForm(null); });
+
+  document.getElementById("export").addEventListener("click", function () {
+    var blob = new Blob([JSON.stringify(criteria, null, 1)], { type: "application/json" });
+    var a = h("a", { href: URL.createObjectURL(blob), download: "criteria-" + new Date().toISOString().slice(0, 10) + ".json" });
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+
+  var fileInput = document.getElementById("import-file");
+  document.getElementById("import").addEventListener("click", function () { fileInput.click(); });
+  fileInput.addEventListener("change", function () {
+    var file = fileInput.files[0];
+    fileInput.value = "";
+    if (!file) return;
+    file.text().then(function (t) {
+      var items = JSON.parse(t);
+      if (!Array.isArray(items)) throw new Error("expected a list of criteria");
+      items.forEach(function (c, i) {
+        var p = (!c || typeof c.id !== "string" || !c.id) ? "missing id" : C.validate(c);
+        if (p) throw new Error("item " + (i + 1) + ": " + p);
+      });
+      if (!confirm("Replace all " + criteria.length + " criteria with the " + items.length + " in this file?" + (apiBase ? " This changes them for everyone." : ""))) return;
+      return save(store.replace(items));
+    }).catch(function (e) { showMsg("Import failed: " + e.message); });
+  });
+
+  // ---------------------------------------------------------------- tabs
+  function currentView() { return location.hash === "#criteria" ? "criteria" : "games"; }
+  function route() {
+    var v = currentView();
+    document.getElementById("games-view").hidden = v !== "games";
+    document.getElementById("criteria-view").hidden = v !== "criteria";
+    document.getElementById("tab-games").className = v === "games" ? "on" : "";
+    document.getElementById("tab-criteria").className = v === "criteria" ? "on" : "";
+    if (v === "criteria") criteriaReady.then(renderCriteria);
+  }
+  window.addEventListener("hashchange", route);
+  route();
 })();
 </script>
 </body>

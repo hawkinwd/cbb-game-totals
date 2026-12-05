@@ -1,0 +1,524 @@
+[
+ {
+  "text": ">7, >=7/10, >=70%",
+  "direction": "O",
+  "sheet_note": null,
+  "sheet_row": 3,
+  "sheet_games": 100,
+  "sheet_won": 59,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 7.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 7
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.7
+   }
+  ],
+  "recomputed_games": 100,
+  "recomputed_won": 59
+ },
+ {
+  "text": "<-8, >=4/10, <=30%",
+  "direction": "U",
+  "sheet_note": null,
+  "sheet_row": 4,
+  "sheet_games": 131,
+  "sheet_won": 73,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -8.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 4
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.3
+   }
+  ],
+  "recomputed_games": 131,
+  "recomputed_won": 73
+ },
+ {
+  "text": ">3, >=6/10, <=60%",
+  "direction": "O",
+  "sheet_note": null,
+  "sheet_row": 5,
+  "sheet_games": 196,
+  "sheet_won": 110,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 6
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.6
+   }
+  ],
+  "recomputed_games": 196,
+  "recomputed_won": 110
+ },
+ {
+  "text": "<-5, <=3/10, <=40%",
+  "direction": "U",
+  "sheet_note": "Remove",
+  "sheet_row": 6,
+  "sheet_games": 218,
+  "sheet_won": 118,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -5.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": "<=",
+    "value": 3
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.4
+   }
+  ],
+  "recomputed_games": 218,
+  "recomputed_won": 118
+ },
+ {
+  "text": ">7, <=6/10, >=60%",
+  "direction": "U",
+  "sheet_note": "Remove",
+  "sheet_row": 7,
+  "sheet_games": 170,
+  "sheet_won": 93,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 7.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": "<=",
+    "value": 6
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.6
+   }
+  ],
+  "recomputed_games": 170,
+  "recomputed_won": 93
+ },
+ {
+  "text": "<-6, <=4/10, >=40%",
+  "direction": "U",
+  "sheet_note": "Promote",
+  "sheet_row": 8,
+  "sheet_games": 59,
+  "sheet_won": 37,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -6.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": "<=",
+    "value": 4
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.4
+   }
+  ],
+  "recomputed_games": 59,
+  "recomputed_won": 37
+ },
+ {
+  "text": "<-9",
+  "direction": "U",
+  "sheet_note": "Demote",
+  "sheet_row": 9,
+  "sheet_games": 198,
+  "sheet_won": 112,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -9.0
+   }
+  ],
+  "recomputed_games": 198,
+  "recomputed_won": 112
+ },
+ {
+  "text": "<-6, <=3/10, <=40%",
+  "direction": "U",
+  "sheet_note": "Demote",
+  "sheet_row": 10,
+  "sheet_games": 184,
+  "sheet_won": 101,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -6.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": "<=",
+    "value": 3
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.4
+   }
+  ],
+  "recomputed_games": 184,
+  "recomputed_won": 101
+ },
+ {
+  "text": "<-3, <=3/10, <=30%",
+  "direction": "U",
+  "sheet_note": "Demote",
+  "sheet_row": 11,
+  "sheet_games": 218,
+  "sheet_won": 120,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": "<=",
+    "value": 3
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.3
+   }
+  ],
+  "recomputed_games": 218,
+  "recomputed_won": 120
+ },
+ {
+  "text": ">3, >=7/10, >=80%",
+  "direction": "O",
+  "sheet_note": null,
+  "sheet_row": 12,
+  "sheet_games": 58,
+  "sheet_won": 36,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 7
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.8
+   }
+  ],
+  "recomputed_games": 58,
+  "recomputed_won": 36
+ },
+ {
+  "text": ">3, >=8/10",
+  "direction": "O",
+  "sheet_note": "Demote",
+  "sheet_row": 13,
+  "sheet_games": 80,
+  "sheet_won": 49,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 8
+   }
+  ],
+  "recomputed_games": 80,
+  "recomputed_won": 49
+ },
+ {
+  "text": "<-3, <=10%",
+  "direction": "U",
+  "sheet_note": "Demote",
+  "sheet_row": 14,
+  "sheet_games": 43,
+  "sheet_won": 27,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -3.0
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.1
+   }
+  ],
+  "recomputed_games": 43,
+  "recomputed_won": 27
+ },
+ {
+  "text": ">6, >=8/10, >=60%",
+  "direction": "O",
+  "sheet_note": null,
+  "sheet_row": 15,
+  "sheet_games": 50,
+  "sheet_won": 34,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 6.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 8
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.6
+   }
+  ],
+  "recomputed_games": 50,
+  "recomputed_won": 34
+ },
+ {
+  "text": "<-3, <=4/10, <=10%",
+  "direction": "U",
+  "sheet_note": "Demote",
+  "sheet_row": 16,
+  "sheet_games": 34,
+  "sheet_won": 22,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": "<=",
+    "value": 4
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.1
+   }
+  ],
+  "recomputed_games": 34,
+  "recomputed_won": 22
+ },
+ {
+  "text": ">3, >=8/10, >=80%",
+  "direction": "O",
+  "sheet_note": null,
+  "sheet_row": 17,
+  "sheet_games": 32,
+  "sheet_won": 24,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 8
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.8
+   }
+  ],
+  "recomputed_games": 32,
+  "recomputed_won": 24
+ },
+ {
+  "text": ">3, >=6/10, >=90%",
+  "direction": "O",
+  "sheet_note": null,
+  "sheet_row": 18,
+  "sheet_games": 18,
+  "sheet_won": 14,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 6
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.9
+   }
+  ],
+  "recomputed_games": 18,
+  "recomputed_won": 14
+ },
+ {
+  "text": ">15, >=6/10, >60%",
+  "direction": "O",
+  "sheet_note": "Changed",
+  "sheet_row": 19,
+  "sheet_games": 13,
+  "sheet_won": 10,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 15.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 6
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.6
+   }
+  ],
+  "recomputed_games": 13,
+  "recomputed_won": 10,
+  "text_override": "sheet text says >60%, but the sheet counts only match >=60% (confirmed with Will)"
+ },
+ {
+  "text": "<-3, <=3/10, <=10%",
+  "direction": "U",
+  "sheet_note": null,
+  "sheet_row": 20,
+  "sheet_games": 25,
+  "sheet_won": 18,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": -3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": "<=",
+    "value": 3
+   },
+   {
+    "field": "l10_over_pct",
+    "op": "<=",
+    "value": 0.1
+   }
+  ],
+  "recomputed_games": 25,
+  "recomputed_won": 18
+ },
+ {
+  "text": ">3, >=9/10, >=60%",
+  "direction": "O",
+  "sheet_note": "Demote",
+  "sheet_row": 21,
+  "sheet_games": 16,
+  "sheet_won": 11,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": ">",
+    "value": 3.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 9
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.6
+   }
+  ],
+  "recomputed_games": 16,
+  "recomputed_won": 11
+ },
+ {
+  "text": "<0,>=6/10, >60%",
+  "direction": "U",
+  "sheet_note": "Add in yellow",
+  "sheet_row": 22,
+  "sheet_games": 45,
+  "sheet_won": 27,
+  "conditions": [
+   {
+    "field": "diff",
+    "op": "<",
+    "value": 0.0
+   },
+   {
+    "field": "l10_over_count",
+    "op": ">=",
+    "value": 6
+   },
+   {
+    "field": "l10_over_pct",
+    "op": ">=",
+    "value": 0.6
+   }
+  ],
+  "recomputed_games": 45,
+  "recomputed_won": 27,
+  "text_override": "sheet text says >60%, but the sheet counts only match >=60% (confirmed with Will)"
+ }
+]

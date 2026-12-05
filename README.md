@@ -41,6 +41,23 @@ The page opens on today. Use the arrows or the dropdown to jump to any earlier d
 
 Checked against your workbook: the same math reproduces the saved results on 3,067 of 3,075 game blocks (the rest look like hand-edited cells).
 
+## Criteria
+
+The **Criteria** tab lists every criteria (e.g. `>7, >=7/10, >=70%` → O) with its record last season (the
+workbook's Database sheet, 2,938 games) and this season (games the app has logged), side by side, never merged:
+games, W–L, win %, recommended units and win % vs break-even (52.38%). Last season's numbers match the
+"Criteria Performance" sheet exactly.
+
+- A criteria is up to three conditions, all of which must hold: diff (K8), Games over N/10 (K11), L10 o% (K10),
+  plus the bet (O or U), which is stored rather than taken from diff's sign.
+- **★ starred** criteria that fire show on the game card. **Normal** ones show when the card is opened.
+  **Hidden** ones never show on cards but stay on the Criteria tab.
+- The list starts from the sheet (`seed/criteria_seed.json`): "Remove" rows are hidden, "Demote" rows are normal,
+  and the rest are starred.
+- Storage: one shared list on a free Cloudflare Worker (see `worker/README.md`). Anyone can edit it. Until the
+  Worker URL is set in `docs/index.html`, criteria are saved in each browser. Export/Import back up or restore the list.
+- If none of a game's ten previous games had a saved line, its "Games over" is unknown, so criteria that use it don't fire.
+
 ## Rules and limits to know about
 
 - **Fewer than 5 games:** the game is listed with whatever games exist and the note "Need 5 games for each team." No pick is shown.
@@ -65,5 +82,7 @@ python -m unittest discover -s tests  # tests
 - `cbb/store.py` is the game log and the line-freezing rules.
 - `cbb/model.py` is the sheet math and the day-by-day site build.
 - `cbb/config.py` has settings (season start, games per team, etc.).
-- `docs/index.html` is the site.
+- `docs/index.html` is the site; `docs/criteria.js` is the criteria matching and performance math.
+- `cbb/seed.py` turns `seed/` (from the workbook) into the site's default criteria and last season's games.
+- `worker/` is the optional criteria server.
 - `.github/workflows/update.yml` is the hourly job.
