@@ -23,6 +23,10 @@
   nav button, nav select, .btn { border:1px solid var(--line); background:var(--card); padding:6px 12px; border-radius:8px; cursor:pointer; }
   nav button:disabled { opacity:.35; cursor:default; }
   nav select { flex:1; max-width:340px; }
+  .login { display:flex; flex-wrap:wrap; gap:8px; align-items:center; border:1px solid var(--line); border-radius:10px; background:var(--card); padding:10px 12px; margin-bottom:12px; }
+  .login[hidden] { display:none; }
+  .login input { border:1px solid var(--line); background:var(--bg); border-radius:6px; padding:5px 8px; }
+  .login .err { color:var(--u); font-size:14px; }
   .msg { border:1px solid var(--u); color:var(--u); border-radius:8px; padding:8px 12px; margin-bottom:12px; }
 
   /* Game cards */
@@ -95,9 +99,17 @@
     <div class="tabs">
       <a href="#games" id="tab-games">Games</a>
       <a href="#criteria" id="tab-criteria">Criteria</a>
+      <button type="button" class="link" id="logout" hidden>Log out</button>
     </div>
   </header>
   <div id="msg" class="msg" hidden></div>
+  <form id="login" class="login" hidden>
+    <strong>Log in to see criteria</strong>
+    <input type="text" id="login-user" placeholder="Username" autocomplete="username" required>
+    <input type="password" id="login-pass" placeholder="Password" autocomplete="current-password" required>
+    <button type="submit" class="btn">Log in</button>
+    <span class="err" id="login-err"></span>
+  </form>
 
   <section id="games-view">
     <nav id="picker" hidden>
@@ -174,15 +186,29 @@
   var apiBase = new URLSearchParams(location.search).get("api") || CRITERIA_API;
   apiBase = apiBase.replace(/\/+$/, "");
 
+  // Shared login for the criteria server: kept in this browser once entered, sent with every request.
+  var AUTH_KEY = "cbb.auth";
+  function authHeader() { return localStorage.getItem(AUTH_KEY); }
+  function basic(user, pass) {
+    var bytes = new TextEncoder().encode(user + ":" + pass), bin = "";
+    bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+    return "Basic " + btoa(bin);
+  }
+
   var store = apiBase ? {
     where: "Shared: everyone using the site sees these.",
     call: function (method, path, body) {
+      var headers = {};
+      if (body) headers["Content-Type"] = "application/json";
+      if (authHeader()) headers.Authorization = authHeader();
       return fetch(apiBase + "/criteria" + path, {
-        method: method, cache: "no-store",
-        headers: body ? { "Content-Type": "application/json" } : {},
+        method: method, cache: "no-store", headers: headers,
         body: body ? JSON.stringify(body) : undefined
       }).then(function (r) {
-        return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j.items; });
+        return r.json().then(function (j) {
+          if (!r.ok) { var e = new Error(j.error || r.status); e.status = r.status; throw e; }
+          return j.items;
+        });
       });
     },
     get: function () { return this.call("GET", ""); },
@@ -211,17 +237,54 @@
     if (currentView() === "criteria") renderCriteria();
     return criteria;
   }
+  var needLogin = false;
+  var loginForm = document.getElementById("login");
+  var loginErr = document.getElementById("login-err");
+  var logoutBtn = document.getElementById("logout");
+  function askLogin(wrong) {
+    needLogin = true;
+    if (wrong) localStorage.removeItem(AUTH_KEY);
+    loginErr.textContent = wrong ? "Wrong username or password." : "";
+    loginForm.hidden = false;
+    logoutBtn.hidden = true;
+    showMsg("");
+    setCriteria([]);
+  }
+
   function save(promise) {
     return promise.then(function (list) { showMsg(""); return setCriteria(list); })
-      .catch(function (e) { showMsg("Couldn't save criteria: " + e.message); throw e; });
+      .catch(function (e) {
+        if (e.status === 401) askLogin(!!authHeader()); else showMsg("Couldn't save criteria: " + e.message);
+        throw e;
+      });
   }
 
   // First visit (nothing saved yet anywhere): start from the sheet's criteria.
-  var criteriaReady = store.get().then(function (list) {
-    if (list) return list;
-    return getJSON("data/criteria_default.json").then(function (d) { return store.replace(d); });
-  }).then(setCriteria).catch(function (e) {
-    showMsg("Couldn't load criteria (" + e.message + "). Games still show; criteria won't until this is fixed.");
+  function loadCriteria() {
+    return store.get().then(function (list) {
+      if (list) return list;
+      return getJSON("data/criteria_default.json").then(function (d) { return store.replace(d); });
+    }).then(function (list) {
+      needLogin = false;
+      loginForm.hidden = true;
+      logoutBtn.hidden = !apiBase;
+      setCriteria(list);
+    }).catch(function (e) {
+      if (e.status === 401) { askLogin(!!authHeader()); return; }
+      showMsg("Couldn't load criteria (" + e.message + "). Games still show; criteria won't until this is fixed.");
+    });
+  }
+  var criteriaReady = loadCriteria();
+
+  loginForm.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    localStorage.setItem(AUTH_KEY, basic(document.getElementById("login-user").value.trim(), document.getElementById("login-pass").value));
+    loginErr.textContent = "";
+    criteriaReady = loadCriteria();
+  });
+  logoutBtn.addEventListener("click", function () {
+    localStorage.removeItem(AUTH_KEY);
+    askLogin(false);
   });
 
   // ---------------------------------------------------------------- game cards
@@ -457,6 +520,10 @@
       });
       return;
     }
+    if (needLogin) {
+      ctable.appendChild(h("div", { class: "empty" }, ["Log in above to see criteria."]));
+      return;
+    }
     if (!criteria.length) {
       ctable.appendChild(h("div", { class: "empty" }, ["No criteria yet. Add one, or Import a file."]));
       return;
@@ -475,7 +542,7 @@
       return h("tr", { class: c.status === "hidden" ? "hidden" : "" }, [
         h("td", null, [h("button", {
           type: "button", class: "star" + (starOn ? " on" : ""), title: starOn ? "Unstar" : "Star (show on game cards)",
-          onclick: function () { save(store.put(Object.assign({}, c, { status: starOn ? "normal" : "starred" }))); }
+          onclick: function () { save(store.put(Object.assign({}, c, { status: starOn ? "normal" : "starred" }))).catch(function () {}); }
         }, [starOn ? "★" : "☆"])]),
         h("td", { class: "crit" }, [
           C.label(c),
@@ -489,7 +556,7 @@
        .concat([h("td", { class: "acts" }, [
          h("button", { type: "button", class: "link", onclick: function () { openForm(c); } }, ["Edit"]),
          h("button", { type: "button", class: "link", onclick: function () {
-           if (confirm("Delete \"" + C.label(c) + "\"?" + (apiBase ? " This deletes it for everyone." : ""))) save(store.remove(c.id));
+           if (confirm("Delete \"" + C.label(c) + "\"?" + (apiBase ? " This deletes it for everyone." : ""))) save(store.remove(c.id)).catch(function () {});
          } }, ["Delete"])
        ])]));
     });

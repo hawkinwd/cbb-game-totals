@@ -1,4 +1,8 @@
-// Shared criteria list for the CBB Totals site. Anyone with the site can edit (no passwords, by choice).
+// Shared criteria list for the CBB Totals site.
+//
+// Every request needs the shared login: header "Authorization: Basic base64(user:pass)", checked against the
+// AUTH_USER / AUTH_PASS secrets (set with `npx wrangler secret put`, never in the repo). No secrets set -> everything
+// is refused, so a fresh deploy is never left open.
 //
 //   GET    /criteria        -> { items: [...] }   (items is null until the site seeds it)
 //   PUT    /criteria        body { items: [...] } replace the whole list (seeding / import)
@@ -36,6 +40,19 @@ function clean(c) {
   return { id: c.id, name: c.name || "", direction: c.direction, conditions, status: c.status, note: c.note ?? null };
 }
 
+// Constant-time check of the Authorization header (hashes first, so lengths don't leak).
+async function authorized(req, env) {
+  if (!env.AUTH_USER || !env.AUTH_PASS) return false;
+  const given = req.headers.get("Authorization") || "";
+  const want = "Basic " + btoa(String.fromCharCode(...new TextEncoder().encode(env.AUTH_USER + ":" + env.AUTH_PASS)));
+  const enc = new TextEncoder();
+  const [a, b] = await Promise.all([given, want].map((x) => crypto.subtle.digest("SHA-256", enc.encode(x))));
+  const x = new Uint8Array(a), y = new Uint8Array(b);
+  let diff = 0;
+  for (let i = 0; i < x.length; i++) diff |= x[i] ^ y[i];
+  return diff === 0;
+}
+
 function cleanList(items) {
   if (!Array.isArray(items) || items.length > MAX_ITEMS) throw new Error("items must be a list of up to " + MAX_ITEMS);
   const ids = new Set();
@@ -54,13 +71,16 @@ export default {
     const cors = {
       "Access-Control-Allow-Origin": allowed.includes(origin) ? origin : (allowed[0] || ""),
       "Access-Control-Allow-Methods": "GET, PUT, DELETE, OPTIONS",
-      "Access-Control-Allow-Headers": "Content-Type",
+      "Access-Control-Allow-Headers": "Content-Type, Authorization",
       "Vary": "Origin",
     };
     const reply = (body, status = 200) =>
       new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "no-store" } });
 
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+
+    // No WWW-Authenticate header on purpose: the site shows its own login box instead of the browser's popup.
+    if (!(await authorized(req, env))) return reply({ error: "login required" }, 401);
 
     const parts = new URL(req.url).pathname.split("/").filter(Boolean);
     if (parts[0] !== "criteria" || parts.length > 2) return reply({ error: "not found" }, 404);
